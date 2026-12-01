@@ -4,7 +4,8 @@
 export const PRICES_CHECKED = "2026-11-18";
 // NAT instance scenario fields (natHour, nanoHour, gp3Gb, ipv4Hour) and natGb / interAz re-checked on this date
 // in the AWS pricing feeds (natgateway.json, ec2-ondemand Linux, ebs.json) and the VPC pricing page
-export const NAT_PRICES_CHECKED = "2026-11-22";
+// (first checked 2026-11-22, all unchanged on 2026-12-01)
+export const NAT_PRICES_CHECKED = "2026-12-01";
 export const HOURS_PER_MONTH = 730;
 
 export const REGIONS = [
@@ -58,3 +59,20 @@ export const SOURCES = [
   { label: "EC2 general purpose instance specifications (t4g network bandwidth)", href: "https://docs.aws.amazon.com/ec2/latest/instancetypes/gp.html" },
   { label: "Compare NAT gateways and NAT instances", href: "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-comparison.html" },
 ];
+
+// a scenario with its own page lists only its own sources there (CloudCosts `only`); the hub keeps SOURCES
+export const SCENARIO_SOURCES = {
+  "nat-instance": [
+    { label: "Amazon VPC pricing (NAT Gateway, Regional NAT Gateway, public IPv4)", href: "https://aws.amazon.com/vpc/pricing/" },
+    { label: "Pricing for NAT gateways", href: "https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html" },
+    { label: "Compare NAT gateways and NAT instances", href: "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-comparison.html" },
+    { label: "Regional NAT gateways for automatic multi-AZ expansion", href: "https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateways-regional.html" },
+    { label: "NAT instances", href: "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_NAT_Instance.html" },
+    { label: "EC2 on-demand pricing & data transfer within a Region", href: "https://aws.amazon.com/ec2/pricing/on-demand/" },
+    { label: "Amazon EBS pricing (gp3)", href: "https://aws.amazon.com/ebs/pricing/" },
+    { label: "EC2 general purpose instance specifications (t4g network bandwidth)", href: "https://docs.aws.amazon.com/ec2/latest/instancetypes/gp.html" },
+    { label: "Gateway endpoints (no additional charge)", href: "https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html" },
+    { label: "fck-nat documentation (features, limitations, AMI support policy)", href: "https://github.com/AndrewGuenther/fck-nat/tree/main/docs" },
+    { label: "fck-nat public AMI Regions", href: "https://github.com/AndrewGuenther/fck-nat/blob/main/packer/fck-nat-public-all-regions.pkrvars.hcl" },
+  ],
+};

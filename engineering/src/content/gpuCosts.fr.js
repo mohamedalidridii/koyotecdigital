@@ -99,6 +99,7 @@ const gpuCostsFr = {
       links: [
         ["L’étude de cas sur les coûts GPU", "/devops/gpu-cost-optimization"],
         ["Tendances DevOps 2027–2028", "/devops-trends-2027"],
+        ["Nous comparons les coûts NAT Gateway et instance NAT par Région", "/cloud-costs/nat-instance"],
       ],
     },
     sources: {

@@ -34,6 +34,7 @@ const devopsTrendsFr = {
       links: [
         ["Le guide complet : coûts GPU sur Kubernetes", "/cloud-costs/kubernetes-gpu"],
         ["L’étude de cas sur les coûts GPU", "/devops/gpu-cost-optimization"],
+        ["Nous comparons les coûts NAT Gateway et instance NAT par Région", "/cloud-costs/nat-instance"],
       ],
     },
     labels: {

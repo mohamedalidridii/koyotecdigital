@@ -8,7 +8,7 @@ import { FiArrowRight } from "react-icons/fi";
 
 import { useLang } from "@/lib/useLang";
 import { CLOUD_COSTS } from "@/content/cloudCosts";
-import { PRICES, PRICES_CHECKED, NAT_PRICES_CHECKED, REGIONS, SOURCES, natInstanceCosts } from "@/content/cloudPrices";
+import { PRICES, PRICES_CHECKED, NAT_PRICES_CHECKED, REGIONS, SOURCES, SCENARIO_SOURCES, natInstanceCosts } from "@/content/cloudPrices";
 
 const track = (name, data) => {
   try {
@@ -165,6 +165,8 @@ export default function CloudCosts({ only } = {}) {
   const checked = c.scenarios.some((s) => s.id === "nat-instance")
     ? only ? NAT_PRICES_CHECKED : `${PRICES_CHECKED} / ${NAT_PRICES_CHECKED}`
     : PRICES_CHECKED;
+  // a dedicated page shows its scenario's sources only; the hub shows the full list
+  const sources = (only && SCENARIO_SOURCES[only]) || SOURCES;
   const [region, setRegion] = useState(REGIONS[0].id);
   const leadRef = useRef(null);
   const auditRef = useRef(null);
@@ -282,7 +284,7 @@ export default function CloudCosts({ only } = {}) {
           <p>{c.disclaimer.replace("{date}", checked)}</p>
           <p className="mono sm">{c.sourcesTitle}</p>
           <ul>
-            {SOURCES.map((s) => (
+            {sources.map((s) => (
               <li key={s.href}>
                 <a href={s.href} target="_blank" rel="noreferrer">
                   {s.label}

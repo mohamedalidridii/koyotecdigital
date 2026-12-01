@@ -1,6 +1,7 @@
 "use client";
 
 import styles from "./NatArticle.module.css";
+import bylineStyles from "@/components/TrendsArticle/TrendsArticle.module.css";
 
 import { useMemo } from "react";
 import Link from "next/link";
@@ -9,7 +10,7 @@ import Copy from "@/components/Copy";
 import SectionHeader from "@/components/SectionHeader";
 
 import { useLang } from "@/lib/useLang";
-import { PRICES, REGIONS, HOURS_PER_MONTH, NAT_INSTANCE_DISK_GB, natInstanceCosts } from "@/content/cloudPrices";
+import { PRICES, REGIONS, HOURS_PER_MONTH, NAT_INSTANCE_DISK_GB, NAT_PRICES_CHECKED, natInstanceCosts } from "@/content/cloudPrices";
 
 // The NAT Gateway vs NAT instance guide. Text comes from content/natInstance.{fr,en}.js; every figure is
 // computed here from content/cloudPrices.js, so a price update changes the article and the calculator together.
@@ -17,6 +18,8 @@ import { PRICES, REGIONS, HOURS_PER_MONTH, NAT_INSTANCE_DISK_GB, natInstanceCost
 const EXAMPLE = { region: "eu-west-3", zones: 3, gb: 500 };
 const ACCOUNT_STEPS = [1, 10, 30];
 const ACCOUNT_REGIONS = ["eu-west-3", "eu-central-1", "me-central-1"];
+const AUTHOR = "Mohamed Ali Dridi";
+const COMPARISON_URL = "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-comparison.html";
 
 const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (_, k) => (k in vars ? vars[k] : `{${k}}`));
 
@@ -39,9 +42,9 @@ function Table({ cols, rows, strongLast = false }) {
   );
 }
 
-function Block({ title, children }) {
+function Block({ id, title, children }) {
   return (
-    <div className={styles.block}>
+    <div id={id} className={styles.block}>
       <Copy>
         <h2 className={styles.h2}>{title}</h2>
       </Copy>
@@ -96,6 +99,22 @@ export default function NatArticle() {
   const accountRows = ACCOUNT_STEPS.map((n) => [String(n), ...ACCOUNT_REGIONS.map((id) => money.whole(yearly(id, n)))]);
   const vars = { region: label(EXAMPLE.region), gb: EXAMPLE.gb, zones: z };
 
+  // one plain pricing sentence, N. Virginia and Paris
+  const us = PRICES["us-east-1"];
+  const rates = fill(s.today.rates, {
+    us: label("us-east-1"), usHour: money.rate(us.natHour), usGb: money.rate(us.natGb),
+    paris: label("eu-west-3"), parisHour: money.rate(p.natHour), parisGb: money.rate(p.natGb),
+  });
+  // Regional NAT Gateway configured in z zones: same hourly and per-GB rates as zonal (hourly fees only, no IPv4)
+  const regionalCost = fill(s.regional.cost, {
+    region: label(EXAMPLE.region), zones: z, rate: money.rate(p.natHour), h,
+    hours: money.two(z * p.natHour * h), gb: money.rate(p.natGb), box: money.two(ex.box),
+  });
+  const checkedRaw = new Intl.DateTimeFormat(lang === "fr" ? "fr-FR" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })
+    .format(new Date(`${NAT_PRICES_CHECKED}T00:00:00Z`));
+  // French ordinal for the first of the month: "1er déc. 2026"
+  const checked = lang === "fr" ? checkedRaw.replace(/^1 /, "1er ") : checkedRaw;
+
   return (
     <article className={styles.article} data-umami-section="nat-article">
       <Copy variant="flicker">
@@ -105,10 +124,29 @@ export default function NatArticle() {
         <Copy>
           <p className={styles.lede}>{a.title}</p>
         </Copy>
+        <p className={`mono sm ${bylineStyles.byline}`}>
+          {a.byline.by}{" "}
+          <Link href={href("/medalydridi")} className={bylineStyles.bylineName}>
+            {AUTHOR}
+          </Link>
+          {" · "}{fill(a.byline.checked, { date: checked })}
+        </p>
         {a.intro.map((x) => <p key={x.slice(0, 32)} className={styles.para}>{x}</p>)}
 
-        <Block title={s.today.title}>
+        <Block id="short-answer" title={s.short.title}>
+          {s.short.paras.map((x) => <p key={x.slice(0, 32)} className={styles.para}>{x}</p>)}
+        </Block>
+
+        <Block id="comparison" title={s.glance.title}>
+          <Table cols={s.glance.cols} rows={s.glance.rows} />
+          <p className={styles.para}>
+            <a href={COMPARISON_URL} target="_blank" rel="noreferrer">{s.glance.source}</a>
+          </p>
+        </Block>
+
+        <Block id="pricing" title={s.today.title}>
           {s.today.paras.map((x) => <p key={x.slice(0, 32)} className={styles.para}>{x}</p>)}
+          <p className={styles.para}>{rates}</p>
           <Table cols={s.today.cols} rows={todayRows} />
         </Block>
 
@@ -126,6 +164,18 @@ export default function NatArticle() {
           {s.accounts.paras.map((x) => <p key={x.slice(0, 32)} className={styles.para}>{fill(x, vars)}</p>)}
           <Table cols={[s.accounts.colAccounts, ...ACCOUNT_REGIONS.map((id) => `${label(id)}, ${s.accounts.perYear}`)]} rows={accountRows} />
           <p className={styles.para}>{fill(s.accounts.note, { us: money.whole(yearly("us-east-1", 10)) })}</p>
+        </Block>
+
+        <Block id="regional-nat-gateway" title={s.regional.title}>
+          {s.regional.paras.map((x) => <p key={x.slice(0, 32)} className={styles.para}>{x}</p>)}
+          <ul className={styles.list}>{s.regional.items.map((x) => <li key={x.slice(0, 40)}>{x}</li>)}</ul>
+          <p className={styles.result}>{regionalCost}</p>
+          <p className={styles.para}>{s.regional.note}</p>
+        </Block>
+
+        <Block id="fck-nat" title={s.fckNat.title}>
+          {s.fckNat.paras.map((x) => <p key={x.slice(0, 32)} className={styles.para}>{x}</p>)}
+          <ul className={styles.list}>{s.fckNat.items.map((x) => <li key={x.slice(0, 40)}>{x}</li>)}</ul>
         </Block>
 
         <Block title={s.fit.title}>

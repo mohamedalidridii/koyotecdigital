@@ -38,7 +38,7 @@ export const CLOUD_COSTS = {
       "Try your own figures below, or let us find these leaks in your account: a two-week audit that ends with a prioritised list of savings.",
     leadJump: "Jump to",
     jump: { "s3-nat": "S3 through NAT", "cross-az": "Cross-AZ traffic", "spot-ebs": "Spot for batch", dynamodb: "DynamoDB hot key", "nat-instance": "NAT in dev & staging" },
-    moreLabel: "Full guide, worked example and gotchas",
+    moreLabel: "NAT Gateway vs NAT instance: cost by Region, full guide",
     scenarioCta: "Check my AWS account for this",
     stickyCta: "Request a cloud cost audit",
     heroJump: "The five settings on this page",
@@ -61,6 +61,8 @@ export const CLOUD_COSTS = {
           "The NAT Gateway hourly fee remains if other traffic still needs it.",
         ],
         fields: { gb: "Data read from S3 through the NAT Gateway (GB / month)" },
+        // no `page`: CloudCosts renders `more` as is
+        more: { href: "/en/cloud-costs/nat-instance", label: "NAT Gateway pricing by Region" },
       },
       {
         id: "cross-az",
@@ -182,7 +184,7 @@ export const CLOUD_COSTS = {
       "Testez vos chiffres ci-dessous, ou laissez-nous trouver ces fuites dans votre compte AWS : audit en deux semaines, économies priorisées.",
     leadJump: "Aller à",
     jump: { "s3-nat": "S3 via NAT", "cross-az": "Trafic inter-zones", "spot-ebs": "Spot pour le batch", dynamodb: "DynamoDB : clé chaude", "nat-instance": "NAT en dev et staging" },
-    moreLabel: "Guide complet, exemple chiffré et pièges",
+    moreLabel: "NAT Gateway ou instance NAT : coût par Région, guide complet",
     scenarioCta: "Vérifier mon compte AWS",
     stickyCta: "Demander un audit cloud",
     heroJump: "Les cinq réglages de cette page",
@@ -205,6 +207,8 @@ export const CLOUD_COSTS = {
           "Les frais horaires de la NAT Gateway restent si d'autres flux en ont besoin.",
         ],
         fields: { gb: "Données lues sur S3 via la NAT Gateway (Go / mois)" },
+        // pas de `page` : CloudCosts affiche `more` tel quel
+        more: { href: "/cloud-costs/nat-instance", label: "Prix des NAT Gateways par Région" },
       },
       {
         id: "cross-az",

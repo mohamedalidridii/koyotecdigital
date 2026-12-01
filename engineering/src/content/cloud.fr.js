@@ -49,6 +49,7 @@ const cloudFr = {
       proofLinks: [
         { route: "/cloud-costs", label: "Calculateur de coûts AWS", copy: "Cinq réglages qui gonflent une facture AWS, chiffrés avec les vrais prix." },
         { route: "/architecture", label: "Plateforme cloud en 3D", copy: "Explorez, couche par couche, une infrastructure comme celles que nous construisons." },
+        { route: "/cloud-costs/nat-instance", label: "NAT Gateway ou instance NAT", copy: "Nous comparons les coûts NAT Gateway et instance NAT par Région." },
         { route: "/devops", label: "Études de cas DevOps", copy: "Autoscaling, CI/CD, astreinte : contexte, architecture et résultats." },
       ],
       partner: "KOYOTEC est partenaire AWS enregistré.",

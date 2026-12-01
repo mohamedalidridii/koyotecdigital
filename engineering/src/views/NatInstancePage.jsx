@@ -11,6 +11,8 @@ import { ORG_ID, pageUrl } from "@/lib/schema";
 import { NAT_PRICES_CHECKED } from "@/content/cloudPrices";
 
 const ROUTE = "/cloud-costs/nat-instance";
+// first published with the prices of 22 Nov; dateModified follows the last price check and content edit
+const PUBLISHED = "2026-11-22";
 
 // NAT Gateways vs NAT instances in non-production accounts: the guide, then the calculator for this
 // scenario only (same component and prices as the /cloud-costs hub), then its FAQ
@@ -24,7 +26,7 @@ export default function NatInstancePage({ lang }) {
     description: t.natInstance.articleDescription,
     inLanguage: lang,
     url: pageUrl(lang, ROUTE),
-    datePublished: NAT_PRICES_CHECKED,
+    datePublished: PUBLISHED,
     dateModified: NAT_PRICES_CHECKED,
     author: { "@type": "Person", name: "Mohamed Ali Dridi", url: pageUrl(lang, "/medalydridi") },
     publisher: { "@id": ORG_ID },

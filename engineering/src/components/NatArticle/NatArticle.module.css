@@ -93,6 +93,54 @@
   border-bottom: 2px solid var(--base-500);
 }
 
+/* phones: fit 3-4 columns in ~358px so the monthly total is on screen; wider
+   tables still scroll, with a pinned first column and a right-edge shadow as the hint */
+@media (max-width: 599px) {
+  .tableWrap {
+    background:
+      linear-gradient(to left, var(--base-100) 30%, rgba(255, 255, 255, 0)) right / 2rem 100% no-repeat local,
+      radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, 0.16), rgba(0, 0, 0, 0)) right / 0.75rem 100% no-repeat scroll;
+  }
+
+  .table {
+    min-width: 0;
+    font-size: 0.82rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.6rem 0.45rem;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+  .table th:first-child,
+  .table td:first-child {
+    padding-left: 0;
+  }
+
+  .table th:last-child,
+  .table td:last-child {
+    padding-right: 0;
+  }
+
+  .table thead th {
+    font-size: 0.62rem;
+    letter-spacing: 0.02em;
+    line-height: 1.3;
+    vertical-align: bottom;
+  }
+
+  /* row labels stay readable while the rest scrolls (only matters when a table still overflows) */
+  .table tr > :first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    max-width: 8.5rem;
+    background: var(--base-100);
+  }
+}
+
 .questions,
 .list {
   margin-top: 1.25rem;
