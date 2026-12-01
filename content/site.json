@@ -26,6 +26,7 @@
     "longitude": "10.1714",
     "founded": "2022",
     "priceFrom": "800",
+    "priceFromUsd": "500",
     "year": "2026",
     "ogImage": "/og/koyotec.jpg",
     "whatsapp": "21652405699",
@@ -856,6 +857,106 @@
       ],
       "cta_h": "Lançons votre boutique en ligne"
     },
+    "lp_outsource": {
+      "title": "Sous-traitance web en marque blanche, depuis Tunis – KOYOTEC",
+      "desc": "Nous concevons et développons sites web, identités visuelles et SEO pour des agences et des entreprises partout dans le monde. Devis détaillé sous 24 h.",
+      "label": "Sous-traitance web",
+      "h1": "Votre équipe web en renfort, en marque blanche ou en direct",
+      "sub": "Design, développement et SEO livrés à vos délais, à vos heures de bureau et dans votre langue.",
+      "cta": "Parler de votre projet",
+      "intro": "Vous êtes une agence qui manque de bras sur un pic de projets, ou une entreprise qui veut un site sur mesure sans le budget d'une équipe locale ? KOYOTEC est une agence web installée à Ennasr, Tunis. Depuis 2022, nous avons livré plus de 50 projets, pour des clients en Tunisie, en France, en Allemagne et au Canada, et nous travaillons à distance avec des équipes en Europe, dans le Golfe et au-delà.",
+      "sections": [
+        [
+          "Pour les agences : la marque blanche",
+          "Vous gardez la relation client, nous produisons. Maquettes, intégration, développement et SEO technique : nous livrons sous votre nom, sans contact direct avec votre client si vous le souhaitez.\n\n- un accord de confidentialité (NDA) signé avant tout échange de fichiers ou d'accès ;\n- aucune mention de KOYOTEC sur le site livré ;\n- nous nous adaptons à vos outils et à votre façon de travailler ;\n- un interlocuteur unique, du brief à la mise en ligne."
+        ],
+        [
+          "Pour les entreprises : un site sur mesure, en direct",
+          "Site vitrine, site d'entreprise, boutique en ligne ou plateforme : nous partons de votre activité, pas d'un thème acheté. Chaque site est rapide, lisible sur mobile et pensé pour Google dès la première ligne de code.\n\nVous recevez un devis détaillé, ligne par ligne, sous 24 h. Le code et le nom de domaine restent à vous."
+        ],
+        [
+          "Pourquoi une équipe à Tunis",
+          "- Vos horaires : 0 à 1 h de décalage avec l'Europe, 2 à 3 h avec le Golfe. Les réunions et les mises en ligne se font pendant vos heures de bureau.\n- Votre langue : nous travaillons en français, en anglais et en arabe, et nous rédigeons vos contenus dans ces trois langues.\n- Votre budget : un coût inférieur à celui d'une équipe équivalente en Europe de l'Ouest ou dans le Golfe, avec les mêmes pratiques (Git, revue de code, recette sur plusieurs appareils).\n- Un seul partenaire : web, branding et SEO chez KOYOTEC, et cloud, DevOps et IA avec KOYOTEC Engineering si votre projet en a besoin."
+        ],
+        [
+          "Ce que nous prenons en charge",
+          "- Design UI/UX : maquettes mobile et desktop, prototypes ;\n- Développement : sites sur mesure, intégration de vos maquettes, boutiques en ligne, plateformes ;\n- Identité visuelle : logo, charte graphique et déclinaisons ;\n- SEO : structure, SEO technique, données structurées, contenus, versions multilingues avec hreflang ;\n- Maintenance et évolutions après la mise en ligne."
+        ]
+      ],
+      "process_h": "Comment nous travaillons à distance",
+      "process": [
+        [
+          "1. Brief",
+          "Un appel en visio pour comprendre le projet, l'échéance et qui fait quoi."
+        ],
+        [
+          "2. Devis",
+          "Un prix fixe, détaillé ligne par ligne, envoyé sous 24 h."
+        ],
+        [
+          "3. Maquettes",
+          "Validées avec vous, et avec votre client si vous le souhaitez."
+        ],
+        [
+          "4. Développement et recette",
+          "Un environnement de préproduction accessible à chaque étape, des tests sur plusieurs appareils."
+        ],
+        [
+          "5. Livraison",
+          "Fichiers, accès et documentation remis. Le code et le domaine sont à vous."
+        ]
+      ],
+      "examples_h": "Exemples de concepts",
+      "examples_lead": "Quelques concepts de L'Art de la différence, notre série de 30 sites imaginés pour des entreprises et des marques personnelles. Chacun a sa propre voix.",
+      "examples": [
+        "maison-zephyr",
+        "ines-morel",
+        "nur-objects",
+        "forme-nouvelle",
+        "perpetua-sneakers",
+        "maison-aurele"
+      ],
+      "faq_h": "Questions sur la sous-traitance web",
+      "faq": [
+        [
+          "Combien coûte la sous-traitance d'un site web ?",
+          "Un prix fixe par projet, défini dans un devis détaillé après un premier échange. Il dépend du nombre de pages, du design, des fonctionnalités et des langues. Vous recevez le devis sous 24 h."
+        ],
+        [
+          "Signez-vous un accord de confidentialité ?",
+          "Oui, avant tout échange de fichiers ou d'accès. En marque blanche, KOYOTEC n'apparaît nulle part sur le site livré."
+        ],
+        [
+          "Travaillez-vous avec des clients hors de Tunisie ?",
+          "Oui. Nous avons des clients en France, en Allemagne et au Canada, et nous travaillons à distance, avec des réunions en visio à vos horaires."
+        ],
+        [
+          "Pouvez-vous reprendre un site existant ?",
+          "Oui. Nous faisons d'abord un état des lieux (code, performance, SEO), puis nous proposons de corriger, de faire évoluer ou de refaire."
+        ],
+        [
+          "Dans quelles langues livrez-vous ?",
+          "En français, en anglais et en arabe, y compris les versions arabes de droite à gauche, avec les balises hreflang pour Google."
+        ]
+      ],
+      "related_h": "À lire ensuite",
+      "posts": [],
+      "cta_h": "Parlons de votre prochain projet",
+      "hero_note": "Devis détaillé sous 24 h · NDA signé avant tout échange",
+      "area": [
+        "France",
+        "Canada",
+        "Germany",
+        "Belgium",
+        "Switzerland",
+        "United Kingdom",
+        "United States",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Qatar",
+        "Tunisia"
+      ]
+    },
     "founder": {
       "title": "Mohamed Ali Dridi (Med Ali Dridi) · Fondateur de KOYOTEC",
       "desc": "Mohamed Ali Dridi (Med Ali Dridi) : ingénieur cloud, DevOps et industrie 4.0, stratège business IA et cloud, fondateur de KOYOTEC et de Localhost.",
@@ -1488,7 +1589,7 @@
       "faq": [
         [
           "How much does a website cost?",
-          "Websites start from 800 TND. The final price depends on the type of site, the number of pages and the features: describe your project and we will send you a free, detailed quote."
+          "Websites start from $500. The final price depends on the type of site, the number of pages and the features: describe your project and we will send you a free, detailed quote."
         ],
         [
           "How long does it take to build a website?",
@@ -1528,13 +1629,13 @@
         "cta": "See the careers page"
       },
       "keywords": "web design agency Tunis, website design Tunisia, brand identity, branding, digital strategy, cloud engineering, AWS consultant Tunisia, cloud migration, DevOps, artificial intelligence, Koyotec Engineering, KOYOTEC",
-      "hero_note": "Websites from 800 TND · free quote within 24 h",
+      "hero_note": "Websites from $500 · free quote within 24 h",
       "doors": {
         "h1": "Web design and branding, cloud, DevOps and AI",
         "web": {
           "kicker": "Digital agency · Tunis",
           "h": "Websites & branding",
-          "note": "Websites from 800 TND · free quote within 24 h"
+          "note": "Websites from $500 · free quote within 24 h"
         },
         "eng": {
           "kicker": "KOYOTEC Engineering · worldwide",
@@ -1555,8 +1656,8 @@
       }
     },
     "services": {
-      "title": "Websites from 800 TND, Branding & SEO in Tunis – KOYOTEC",
-      "desc": "We build websites from 800 TND, logos, brand identities and SEO from Tunis for clients worldwide. Free, itemised quote within 24 hours.",
+      "title": "Websites from $500, Branding & SEO in Tunis – KOYOTEC",
+      "desc": "We build websites from $500, logos, brand identities and SEO from Tunis for clients worldwide. Free, itemised quote within 24 hours.",
       "h1": "Our web design and branding services in Tunis",
       "sub": "From logo to website: everything you need for a professional online presence.",
       "h2": "Digital agency in Tunis: from logo to website",
@@ -1603,7 +1704,7 @@
       ],
       "cta_h": "A web or branding project in Tunis?",
       "cta": "Get a free quote",
-      "hero_note": "Websites from 800 TND · free quote within 24 h"
+      "hero_note": "Websites from $500 · free quote within 24 h"
     },
     "contact": {
       "title": "Free Website Design Quote in Tunis | Contact – KOYOTEC",
@@ -1669,7 +1770,7 @@
         ],
         [
           "How much does a website cost?",
-          "Websites start from 800 TND. The final price depends on the number of pages, custom design, features, languages and copy to write. The quote itemises each part; our guide to website costs in Tunisia, on the blog, also helps you plan your budget."
+          "Websites start from $500. The final price depends on the number of pages, custom design, features, languages and copy to write. The quote itemises each part; our guide to website costs in Tunisia, on the blog, also helps you plan your budget."
         ]
       ]
     },
@@ -1824,7 +1925,7 @@
         "article-2"
       ],
       "cta_h": "Let's talk about your new website",
-      "hero_note": "Websites from 800 TND · free quote within 24 h"
+      "hero_note": "Websites from $500 · free quote within 24 h"
     },
     "lp_branding": {
       "title": "Logo and Brand Identity Design in Tunisia – KOYOTEC",
@@ -2118,6 +2219,106 @@
         "article-1"
       ],
       "cta_h": "Let's launch your online store"
+    },
+    "lp_outsource": {
+      "title": "Outsource Web Design & White Label Development – KOYOTEC",
+      "desc": "We design and build websites, brand identities and SEO for agencies and companies worldwide, white label or direct. Websites from $500, quote in 24 h.",
+      "label": "Outsourced web design",
+      "h1": "Your extra web team, white label or direct",
+      "sub": "Design, development and SEO delivered on your deadlines, in your office hours and in your language.",
+      "cta": "Talk about your project",
+      "intro": "Are you an agency short of hands during a busy quarter, or a company that wants a custom website without the budget of a local team? KOYOTEC is a web agency based in Ennasr, Tunis. Since 2022 we have delivered 50+ projects, for clients in Tunisia, France, Germany and Canada, and we work remotely with teams in Europe, the Gulf and beyond.",
+      "sections": [
+        [
+          "For agencies: white label",
+          "You keep the client relationship; we produce. Mock-ups, front-end, development and technical SEO, delivered under your name, with no direct contact with your client unless you want it.\n\n- an NDA signed before any files or access are shared;\n- no KOYOTEC credit on the delivered site;\n- we adapt to your tools and the way you work;\n- one point of contact from brief to launch."
+        ],
+        [
+          "For companies: a custom website, direct",
+          "Showcase site, company website, online store or platform: we start from your business, not from a bought theme. Every site is fast, readable on a phone and built for Google from the first line of code.\n\nWebsites start from $500, and you get an itemised quote within 24 hours. The code and the domain stay yours."
+        ],
+        [
+          "Why a team in Tunis",
+          "- Your hours: 0 to 1 hour from Europe, 2 to 3 hours from the Gulf. Meetings and releases happen in your office hours.\n- Your language: we work in English, French and Arabic, and we write your content in all three.\n- Your budget: a lower cost than an equivalent team in Western Europe or the Gulf, with the same practices (Git, code review, testing on several devices).\n- One partner: web, branding and SEO at KOYOTEC; cloud, DevOps and AI with KOYOTEC Engineering when your project needs them."
+        ],
+        [
+          "What we take on",
+          "- UI/UX design: mobile and desktop mock-ups, prototypes;\n- Development: custom websites, front-end from your designs, online stores, platforms;\n- Brand identity: logo, brand guidelines and applications;\n- SEO: structure, technical SEO, structured data, content, multilingual versions with hreflang;\n- Maintenance and new features after launch."
+        ]
+      ],
+      "process_h": "How we work remotely",
+      "process": [
+        [
+          "1. Brief",
+          "A video call to understand the project, the deadline and who does what."
+        ],
+        [
+          "2. Quote",
+          "A fixed price, itemised line by line, sent within 24 hours."
+        ],
+        [
+          "3. Mock-ups",
+          "Approved with you, and with your client if you wish."
+        ],
+        [
+          "4. Build and testing",
+          "A staging site you can open at every stage, tested on several devices."
+        ],
+        [
+          "5. Handover",
+          "Files, access and documentation handed over. The code and the domain are yours."
+        ]
+      ],
+      "examples_h": "Concept examples",
+      "examples_lead": "A few concepts from The Art of Difference, our series of 30 websites imagined for businesses and personal brands. Each one has its own voice.",
+      "examples": [
+        "maison-zephyr",
+        "ines-morel",
+        "nur-objects",
+        "forme-nouvelle",
+        "perpetua-sneakers",
+        "maison-aurele"
+      ],
+      "faq_h": "Outsourcing FAQ",
+      "faq": [
+        [
+          "How much does it cost to outsource a website?",
+          "Websites start from $500. Each project has a fixed price, set in an itemised quote after a first call; it depends on the number of pages, the design, the features and the languages. You get the quote within 24 hours."
+        ],
+        [
+          "Do you sign an NDA?",
+          "Yes, before any files or access are shared. In white label, KOYOTEC appears nowhere on the delivered site."
+        ],
+        [
+          "Do you work with clients outside Tunisia?",
+          "Yes. We have clients in France, Germany and Canada, and we work remotely, with video calls in your office hours."
+        ],
+        [
+          "Can you take over an existing website?",
+          "Yes. We first review the code, speed and SEO, then suggest fixing, extending or rebuilding it."
+        ],
+        [
+          "Can you build Arabic (right-to-left) websites?",
+          "Yes. We build Arabic right-to-left versions alongside English and French, with hreflang tags for Google."
+        ]
+      ],
+      "related_h": "Read next",
+      "posts": [],
+      "cta_h": "Let's talk about your next project",
+      "hero_note": "Websites from $500 · itemised quote within 24 h",
+      "area": [
+        "France",
+        "Canada",
+        "Germany",
+        "Belgium",
+        "Switzerland",
+        "United Kingdom",
+        "United States",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Qatar",
+        "Tunisia"
+      ]
     },
     "founder": {
       "title": "Mohamed Ali Dridi (Med Ali Dridi) · Founder of KOYOTEC",

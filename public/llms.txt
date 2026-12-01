@@ -10,7 +10,7 @@ KOYOTEC is a digital agency based in Tunis. We build fast, custom websites, memo
 - 50+ projects delivered with KOYOTEC
 - 38 startups supported
 - Languages: French, Arabic, English
-- Pricing: websites from 800 TND, free quote within 24 hours
+- Pricing: websites from 800 TND in Tunisia, from $500 for clients abroad, free quote within 24 hours
 - Services: Website design & development, Brand identity & logo, SEO, UI/UX design, Online store, Digital strategy
 - Engineering arm (Koyotec Engineering): Artificial intelligence, Cloud, DevOps, Cybersecurity, Business intelligence
 - Contact: contact@koyotec.digital, +216 52 405 699, https://www.koyotec.digital/en/contact
@@ -21,7 +21,7 @@ Full text of the main pages: https://www.koyotec.digital/llms-full.txt
 ## Pages (English)
 
 - [Web Design & Branding Agency in Tunis, Tunisia](https://www.koyotec.digital/en/): KOYOTEC, digital agency and engineering studio in Tunis: custom websites, branding, and Koyotec Engineering for AWS cloud, DevOps and AI, worldwide.
-- [Websites from 800 TND, Branding & SEO in Tunis](https://www.koyotec.digital/en/services): We build websites from 800 TND, logos, brand identities and SEO from Tunis for clients worldwide. Free, itemised quote within 24 hours.
+- [Websites from $500, Branding & SEO in Tunis](https://www.koyotec.digital/en/services): We build websites from $500, logos, brand identities and SEO from Tunis for clients worldwide. Free, itemised quote within 24 hours.
 - [Mohamed Ali Dridi (Med Ali Dridi) · Founder of KOYOTEC](https://www.koyotec.digital/en/medalydridi): Mohamed Ali Dridi (Med Ali Dridi): cloud, DevOps and Industry 4.0 engineer, AI/cloud business strategist, founder of KOYOTEC and Localhost.
 - [Free Website Design Quote in Tunis | Contact](https://www.koyotec.digital/en/contact): Request a free quote for a website, logo, SEO or online store in Tunis, Tunisia. Reply within 24 hours. KOYOTEC, Ennasr: +216 52 405 699.
 - [Careers: join KOYOTEC Digital & Engineering in Tunis](https://www.koyotec.digital/en/careers): Spontaneous application to KOYOTEC, Tunis: web development, design, SEO, AI, cloud, DevOps, cybersecurity, data. Full-time, internship, freelance or work-study.
@@ -35,11 +35,12 @@ Full text of the main pages: https://www.koyotec.digital/llms-full.txt
 - [Logo and Brand Identity Design in Tunisia](https://www.koyotec.digital/en/logo-brand-identity-design): Logo design, brand identity and brand guidelines in Tunis, Tunisia: a consistent, recognisable brand online and in print. Get a free quote.
 - [SEO Agency in Tunis, Tunisia | SEO Services](https://www.koyotec.digital/en/seo-agency-tunisia): SEO agency in Tunis, Tunisia: audits, technical SEO, content, local SEO and Google Business Profile to reach the first page of Google.
 - [E-commerce Website Design in Tunisia](https://www.koyotec.digital/en/ecommerce-website-tunisia): E-commerce website design in Tunisia: custom online stores with card or cash-on-delivery payment, order management and SEO. Free quote from our Tunis agency.
+- [Outsource Web Design & White Label Development](https://www.koyotec.digital/en/outsource-web-design): We design and build websites, brand identities and SEO for agencies and companies worldwide, white label or direct. Websites from $500, quote in 24 h.
 
 ### Articles
 
 - [Free AWS certification in 2026: the official programs that give you a voucher](https://www.koyotec.digital/en/blog/free-aws-certification-voucher): How to take an AWS certification for free or at 50% off in 2026: AWS Educate, Student Rewards, re/Start, Skill Builder. Eligibility checked, including from Tunisia.
-- [Website Cost in Tunisia in 2026: How Much Does a Website Cost?](https://www.koyotec.digital/en/blog/website-design-cost-tunisia): How much does a website cost in Tunisia in 2026? Ours start from 800 TND. What moves the price, yearly costs, timelines, and a free quote within 24 h.
+- [Website Cost in Tunisia in 2026: How Much Does a Website Cost?](https://www.koyotec.digital/en/blog/website-design-cost-tunisia): How much does a website cost in Tunisia in 2026? Ours start from $500. What moves the price, yearly costs, timelines, and a free quote within 24 h.
 - [SEO in Tunis: How to Rank on Google](https://www.koyotec.digital/en/blog/seo-tunis-rank-on-google): SEO basics for a business in Tunis: keywords, content, Google Business Profile, speed and links. A practical step-by-step guide.
 - [Logo and Brand Identity: Why It Matters for Your Business](https://www.koyotec.digital/en/blog/logo-brand-identity-guide): Logo, colors, typography, brand guidelines: what a brand identity includes and why it helps your business stand out and build trust.
 
@@ -64,6 +65,7 @@ Full text of the main pages: https://www.koyotec.digital/llms-full.txt
 - [Création de Logo et Identité Visuelle à Tunis](https://www.koyotec.digital/creation-logo-identite-visuelle): Création de logo, identité visuelle et charte graphique à Tunis : une marque cohérente et reconnaissable, en ligne comme sur vos supports imprimés. Devis gratuit.
 - [Référencement SEO à Tunis | Agence SEO](https://www.koyotec.digital/referencement-seo-tunis): Agence de référencement naturel (SEO) à Tunis : audit, SEO technique, contenus, SEO local et Google Business Profile pour apparaître sur la première page de Google.
 - [Création de Site E-commerce en Tunisie](https://www.koyotec.digital/creation-site-e-commerce-tunisie): Création de site e-commerce en Tunisie : boutique en ligne sur mesure, paiement en ligne ou à la livraison, gestion des commandes et SEO. Devis gratuit à Tunis.
+- [Sous-traitance web en marque blanche, depuis Tunis](https://www.koyotec.digital/sous-traitance-web): Nous concevons et développons sites web, identités visuelles et SEO pour des agences et des entreprises partout dans le monde. Devis détaillé sous 24 h.
 
 ### Articles
 

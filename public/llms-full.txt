@@ -284,6 +284,56 @@ Oui. La boutique peut proposer plusieurs langues, plusieurs devises et un paieme
 **Mon site vitrine actuel peut-il devenir une boutique ?**
 Souvent, oui. Selon la technologie de votre site, nous ajoutons une boutique ou nous proposons une refonte complète, en conservant votre référencement.
 
+## Sous-traitance web en marque blanche, depuis Tunis
+URL: https://www.koyotec.digital/sous-traitance-web
+
+Vous êtes une agence qui manque de bras sur un pic de projets, ou une entreprise qui veut un site sur mesure sans le budget d'une équipe locale ? KOYOTEC est une agence web installée à Ennasr, Tunis. Depuis 2022, nous avons livré plus de 50 projets, pour des clients en Tunisie, en France, en Allemagne et au Canada, et nous travaillons à distance avec des équipes en Europe, dans le Golfe et au-delà.
+
+### Pour les agences : la marque blanche
+
+Vous gardez la relation client, nous produisons. Maquettes, intégration, développement et SEO technique : nous livrons sous votre nom, sans contact direct avec votre client si vous le souhaitez.
+- un accord de confidentialité (NDA) signé avant tout échange de fichiers ou d'accès ;
+- aucune mention de KOYOTEC sur le site livré ;
+- nous nous adaptons à vos outils et à votre façon de travailler ;
+- un interlocuteur unique, du brief à la mise en ligne.
+
+### Pour les entreprises : un site sur mesure, en direct
+
+Site vitrine, site d'entreprise, boutique en ligne ou plateforme : nous partons de votre activité, pas d'un thème acheté. Chaque site est rapide, lisible sur mobile et pensé pour Google dès la première ligne de code.
+Vous recevez un devis détaillé, ligne par ligne, sous 24 h. Le code et le nom de domaine restent à vous.
+
+### Pourquoi une équipe à Tunis
+
+- Vos horaires : 0 à 1 h de décalage avec l'Europe, 2 à 3 h avec le Golfe. Les réunions et les mises en ligne se font pendant vos heures de bureau.
+- Votre langue : nous travaillons en français, en anglais et en arabe, et nous rédigeons vos contenus dans ces trois langues.
+- Votre budget : un coût inférieur à celui d'une équipe équivalente en Europe de l'Ouest ou dans le Golfe, avec les mêmes pratiques (Git, revue de code, recette sur plusieurs appareils).
+- Un seul partenaire : web, branding et SEO chez KOYOTEC, et cloud, DevOps et IA avec KOYOTEC Engineering si votre projet en a besoin.
+
+### Ce que nous prenons en charge
+
+- Design UI/UX : maquettes mobile et desktop, prototypes ;
+- Développement : sites sur mesure, intégration de vos maquettes, boutiques en ligne, plateformes ;
+- Identité visuelle : logo, charte graphique et déclinaisons ;
+- SEO : structure, SEO technique, données structurées, contenus, versions multilingues avec hreflang ;
+- Maintenance et évolutions après la mise en ligne.
+
+### Questions sur la sous-traitance web
+
+**Combien coûte la sous-traitance d'un site web ?**
+Un prix fixe par projet, défini dans un devis détaillé après un premier échange. Il dépend du nombre de pages, du design, des fonctionnalités et des langues. Vous recevez le devis sous 24 h.
+
+**Signez-vous un accord de confidentialité ?**
+Oui, avant tout échange de fichiers ou d'accès. En marque blanche, KOYOTEC n'apparaît nulle part sur le site livré.
+
+**Travaillez-vous avec des clients hors de Tunisie ?**
+Oui. Nous avons des clients en France, en Allemagne et au Canada, et nous travaillons à distance, avec des réunions en visio à vos horaires.
+
+**Pouvez-vous reprendre un site existant ?**
+Oui. Nous faisons d'abord un état des lieux (code, performance, SEO), puis nous proposons de corriger, de faire évoluer ou de refaire.
+
+**Dans quelles langues livrez-vous ?**
+En français, en anglais et en arabe, y compris les versions arabes de droite à gauche, avec les balises hreflang pour Google.
+
 ## Certification AWS gratuite en 2026 : les programmes officiels pour obtenir un voucher
 URL: https://www.koyotec.digital/blog/certification-aws-gratuite
 Date: 2026-11-14
@@ -561,7 +611,7 @@ Our team works from Ennasr, Tunis, with Tunisian and international companies, in
 ### Frequently asked questions
 
 **How much does a website cost?**
-Websites start from 800 TND. The final price depends on the type of site, the number of pages and the features: describe your project and we will send you a free, detailed quote.
+Websites start from $500. The final price depends on the type of site, the number of pages and the features: describe your project and we will send you a free, detailed quote.
 
 **How long does it take to build a website?**
 It depends on the size of the project and how quickly content is approved. We give a precise schedule in the quote.
@@ -816,6 +866,56 @@ Yes. The store can offer several languages, currencies and international payment
 **Can my current showcase website become a store?**
 Often, yes. Depending on your site's technology, we add a store or propose a full redesign, keeping your search rankings.
 
+## Outsource Web Design & White Label Development
+URL: https://www.koyotec.digital/en/outsource-web-design
+
+Are you an agency short of hands during a busy quarter, or a company that wants a custom website without the budget of a local team? KOYOTEC is a web agency based in Ennasr, Tunis. Since 2022 we have delivered 50+ projects, for clients in Tunisia, France, Germany and Canada, and we work remotely with teams in Europe, the Gulf and beyond.
+
+### For agencies: white label
+
+You keep the client relationship; we produce. Mock-ups, front-end, development and technical SEO, delivered under your name, with no direct contact with your client unless you want it.
+- an NDA signed before any files or access are shared;
+- no KOYOTEC credit on the delivered site;
+- we adapt to your tools and the way you work;
+- one point of contact from brief to launch.
+
+### For companies: a custom website, direct
+
+Showcase site, company website, online store or platform: we start from your business, not from a bought theme. Every site is fast, readable on a phone and built for Google from the first line of code.
+Websites start from $500, and you get an itemised quote within 24 hours. The code and the domain stay yours.
+
+### Why a team in Tunis
+
+- Your hours: 0 to 1 hour from Europe, 2 to 3 hours from the Gulf. Meetings and releases happen in your office hours.
+- Your language: we work in English, French and Arabic, and we write your content in all three.
+- Your budget: a lower cost than an equivalent team in Western Europe or the Gulf, with the same practices (Git, code review, testing on several devices).
+- One partner: web, branding and SEO at KOYOTEC; cloud, DevOps and AI with KOYOTEC Engineering when your project needs them.
+
+### What we take on
+
+- UI/UX design: mobile and desktop mock-ups, prototypes;
+- Development: custom websites, front-end from your designs, online stores, platforms;
+- Brand identity: logo, brand guidelines and applications;
+- SEO: structure, technical SEO, structured data, content, multilingual versions with hreflang;
+- Maintenance and new features after launch.
+
+### Outsourcing FAQ
+
+**How much does it cost to outsource a website?**
+Websites start from $500. Each project has a fixed price, set in an itemised quote after a first call; it depends on the number of pages, the design, the features and the languages. You get the quote within 24 hours.
+
+**Do you sign an NDA?**
+Yes, before any files or access are shared. In white label, KOYOTEC appears nowhere on the delivered site.
+
+**Do you work with clients outside Tunisia?**
+Yes. We have clients in France, Germany and Canada, and we work remotely, with video calls in your office hours.
+
+**Can you take over an existing website?**
+Yes. We first review the code, speed and SEO, then suggest fixing, extending or rebuilding it.
+
+**Can you build Arabic (right-to-left) websites?**
+Yes. We build Arabic right-to-left versions alongside English and French, with hreflang tags for Google.
+
 ## Free AWS certification in 2026: the official programs that give you a voucher
 URL: https://www.koyotec.digital/en/blog/free-aws-certification-voucher
 Date: 2026-11-14
@@ -889,11 +989,11 @@ Information checked on AWS's official pages on 14 November 2026. Programs change
 URL: https://www.koyotec.digital/en/blog/website-design-cost-tunisia
 Date: 2026-11-18
 
-At KOYOTEC, websites in Tunisia start from 800 TND. The final price depends mostly on the type of site (showcase, online store, custom platform), the number of pages, the level of custom design, the features, the languages and how much copy needs writing. This guide explains each cost item, the costs to plan for after launch and how to read a quote, so you can compare offers without surprises.
+At KOYOTEC, websites in Tunisia start from $500. The final price depends mostly on the type of site (showcase, online store, custom platform), the number of pages, the level of custom design, the features, the languages and how much copy needs writing. This guide explains each cost item, the costs to plan for after launch and how to read a quote, so you can compare offers without surprises.
 
 ### Website cost in Tunisia at a glance
 
-- Starting point at KOYOTEC: websites from 800 TND.
+- Starting point at KOYOTEC: websites from $500.
 - Final price: set in a free, itemised quote with no commitment.
 - Reply time: within 24 hours. For a complex project, we first suggest a short call to understand your needs.
 - What raises the budget: number of pages, custom design, online payment, languages, copywriting and specific features.
@@ -939,7 +1039,7 @@ If a quote mentions none of this, ask why. To go further, read our guide to [ran
 
 ### Price by type of website: showcase, e-commerce, custom, redesign
 
-Here is what each type of project usually covers, and what makes its price vary. The starting point at KOYOTEC is 800 TND for a website; for each project, the exact amount is set in the quote.
+Here is what each type of project usually covers, and what makes its price vary. The starting point at KOYOTEC is $500 for a website; for each project, the exact amount is set in the quote.
 - Showcase website: a few pages presenting your business, services, references and contact details, with a contact or quote form. This is the most affordable format. The price varies with the number of pages, the design and the languages.
 - Company website: a fuller site with a page per service, references, a blog and several forms. The volume of pages and copy makes the difference.
 - E-commerce website: catalogue, cart, online or cash-on-delivery payment, order and delivery management. The price depends on the catalogue, payment options and features.

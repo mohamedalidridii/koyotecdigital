@@ -13,7 +13,11 @@ export const LANDINGS = {
   lp_branding: ["/creation-logo-identite-visuelle", "/en/logo-brand-identity-design"],
   lp_seo: ["/referencement-seo-tunis", "/en/seo-agency-tunisia"],
   lp_ecommerce: ["/creation-site-e-commerce-tunisie", "/en/ecommerce-website-tunisia"],
+  // for clients abroad: agencies (white label) and companies outsourcing their website
+  lp_outsource: ["/sous-traitance-web", "/en/outsource-web-design"],
 };
+// landings whose x-default is the English page (written for clients abroad)
+const EN_DEFAULT = new Set(["lp_outsource"]);
 // landing page of each service, in the order of home.cards / services.blocks (null: no page of its own)
 const SERVICE_LANDING = ["lp_web", "lp_branding", "lp_seo", null, "lp_ecommerce", null];
 
@@ -159,7 +163,7 @@ export function generate(root = ROOT, content = loadContent(root), { write = tru
       image: SITE + G.ogImage,
       email: G.email,
       telephone: G.phone,
-      priceRange: G.priceFrom ? `${G.priceFrom} TND+` : "$$",
+      priceRange: lang === "en" && G.priceFromUsd ? `$${G.priceFromUsd}+` : G.priceFrom ? `${G.priceFrom} TND+` : "$$",
       address: {
         "@type": "PostalAddress",
         ...(G.street && { streetAddress: G.street }),
@@ -185,7 +189,7 @@ export function generate(root = ROOT, content = loadContent(root), { write = tru
     itemListElement: items.map(([name, item], n) => ({ "@type": "ListItem", position: n + 1, name, item })),
   });
 
-  function headTag({ lang, title, desc, keywords, canon, altFr, altEn, ld, ogType = "website", theme = "#f3f1ec", htmlClass = "" }) {
+  function headTag({ lang, title, desc, keywords, canon, altFr, altEn, xDefault, ld, ogType = "website", theme = "#f3f1ec", htmlClass = "" }) {
     return `<!DOCTYPE html>
 <html lang="${lang}" class="no-js${htmlClass ? " " + htmlClass : ""}">
   <head>
@@ -195,7 +199,7 @@ export function generate(root = ROOT, content = loadContent(root), { write = tru
     <meta name="description" content="${esc(desc)}" />
 ${keywords ? `    <meta name="keywords" content="${esc(keywords)}" />\n` : ""}    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${esc(SITE + canon)}" />
-${altFr ? `    <link rel="alternate" hreflang="fr" href="${esc(SITE + altFr)}" />\n` : ""}${altEn ? `    <link rel="alternate" hreflang="en" href="${esc(SITE + altEn)}" />\n` : ""}    <link rel="alternate" hreflang="x-default" href="${esc(SITE + (altFr || canon))}" />
+${altFr ? `    <link rel="alternate" hreflang="fr" href="${esc(SITE + altFr)}" />\n` : ""}${altEn ? `    <link rel="alternate" hreflang="en" href="${esc(SITE + altEn)}" />\n` : ""}    <link rel="alternate" hreflang="x-default" href="${esc(SITE + (xDefault || altFr || canon))}" />
     <meta property="og:type" content="${ogType}" />
     <meta property="og:site_name" content="${esc(G.name)}" />
     <meta property="og:title" content="${esc(title)}" />
@@ -263,7 +267,7 @@ ${G.analytics?.id ? `    <script defer src="${esc(G.analytics.src)}" data-websit
   };
   const piece = (slug) => art.find((p) => p.slug === slug);
   // the concept shown beside each service hero: a first screen that shows the kind of work at a glance
-  const HERO_PIECE = { services: "selma-haddad", lp_web: "rivage-immobilier", lp_branding: "maison-aurele", lp_seo: "dar-zitouna", lp_ecommerce: "perpetua-sneakers" };
+  const HERO_PIECE = { services: "selma-haddad", lp_web: "rivage-immobilier", lp_branding: "maison-aurele", lp_seo: "dar-zitouna", lp_ecommerce: "perpetua-sneakers", lp_outsource: "maison-zephyr" };
   const liftHero = ({ kicker, h1, sub, cta, secondary, note, proof = [], visual = "", cls = "" }) => `      <section class="page-hero lift${cls ? " " + cls : ""}">
         <div class="shell lift-grid">
           <div class="lift-main">
@@ -745,7 +749,7 @@ ${ctaSection(lang, { h: s.cta_h, button: s.cta })}`;
       org(lang),
       {
         "@type": "Service", name: l.h1, serviceType: l.label, description: l.desc, url: SITE + own, inLanguage: lang,
-        provider: { "@id": SITE + "/#organization" }, areaServed: [{ "@type": "Country", name: "Tunisia" }],
+        provider: { "@id": SITE + "/#organization" }, areaServed: (l.area || ["Tunisia"]).map((name) => ({ "@type": "Country", name })),
       },
       faqLd(l.faq),
       crumbs([ui.nav.home, url("home", lang)], [ui.nav.services, url("services", lang)], [l.label, SITE + own]),
@@ -793,7 +797,8 @@ ${related}
       </section>
 
 ${ctaSection(lang, { h: l.cta_h, button: l.cta, topic: l.label })}`;
-    const head = headTag({ lang, title: l.title, desc: l.desc, canon: own, altFr: PATHS[key][0], altEn: PATHS[key][1], ld });
+    // pages written for clients abroad default to English for searchers in other languages
+    const head = headTag({ lang, title: l.title, desc: l.desc, canon: own, altFr: PATHS[key][0], altEn: PATHS[key][1], xDefault: EN_DEFAULT.has(key) ? PATHS[key][1] : null, ld });
     return page({ head, lang, ns: "services", pageKey: "services", switchTo: PATHS[key][idx(lang === "fr" ? "en" : "fr")], main });
   }
 
@@ -822,10 +827,12 @@ ${ctaSection(lang, { h: l.cta_h, button: l.cta, topic: l.label })}`;
           worksFor: { "@id": SITE + "/#organization" }, founder: { "@id": SITE + "/#organization" },
           homeLocation: { "@type": "Place", name: "Tunis, Tunisia" },
           knowsAbout: f.topics, sameAs: [...f.links.map(([, href]) => href), ...(f.profiles || [])],
-          ...(f.talks ? { performerIn: f.talks.map(([, ev, what, href, iso]) => ({ "@type": "Event", name: ev, description: what, ...(iso ? { startDate: iso } : {}), ...(href ? { url: href } : {}) })) } : {}),
         },
       },
       crumbs([ui.nav.home, url("home", lang)], [f.h1, SITE + own]),
+      // past talks: CreativeWork, not Event. Google's event markup is for pages about one bookable event;
+      // Event nodes here made Search Console count the talks as event rich-result items
+      ...(f.talks || []).map(([, ev, what, href, iso]) => ({ "@type": "CreativeWork", name: what, description: ev, creator: { "@id": SITE + "/medalydridi#person" }, ...(iso ? { dateCreated: iso } : {}), ...(href ? { url: href } : {}) })),
     );
     const marquee = (dir) => `<div class="fm-row" data-dir="${dir}"><div class="fm-track">${[0, 1].map(() => f.topics.map((t) => `<span>${esc(t)}</span><i aria-hidden="true">✳</i>`).join("")).join("")}</div></div>`;
     const main = `      <section class="fh" data-gl="off" data-cursor="Hey">
@@ -1347,7 +1354,7 @@ ${bodyTracked}
   function sitemap(files) {
     const entries = [];
     for (const page of ["home", "services", ...Object.keys(LANDINGS).filter((k) => site.fr[k] && site.en[k]), "art", "mesh", "blog", "contact", "careers", "founder"]) {
-      entries.push({ fr: PATHS[page][0], en: PATHS[page][1] });
+      entries.push({ fr: PATHS[page][0], en: PATHS[page][1], ...(EN_DEFAULT.has(page) && { xdef: "en" }) });
     }
     for (const p of art) {
       if (hasCase("fr", p) || hasCase("en", p)) entries.push({ fr: hasCase("fr", p) ? casePath("fr", p) : null, en: hasCase("en", p) ? casePath("en", p) : null });
@@ -1411,7 +1418,7 @@ ${bodyTracked}
       `Founder: ${plain(f.h1)}, ${plain(f.role)} (${url("founder", "en")})`,
       ...f.stats.filter(([, l]) => /project|startup/i.test(l)).map(([n, l]) => `${n} ${l}`),
       "Languages: French, Arabic, English",
-      ...(G.priceFrom ? [`Pricing: websites from ${G.priceFrom} TND, free quote within 24 hours`] : []),
+      ...(G.priceFrom ? [`Pricing: websites from ${G.priceFrom} TND in Tunisia${G.priceFromUsd ? `, from $${G.priceFromUsd} for clients abroad` : ""}, free quote within 24 hours`] : []),
       `Services: ${e.home.cards.map(([n]) => n).join(", ")}`,
       `Engineering arm (Koyotec Engineering): ${e.home.engineering.items.map(([n]) => n).join(", ")}`,
       `Contact: ${G.email}, ${G.phoneDisplay}, ${url("contact", "en")}`,

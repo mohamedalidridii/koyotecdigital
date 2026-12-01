@@ -51,6 +51,14 @@
       "destination": "/en/web-design-tunisia.html"
     },
     {
+      "source": "/sous-traitance-web",
+      "destination": "/sous-traitance-web.html"
+    },
+    {
+      "source": "/en/outsource-web-design",
+      "destination": "/en/outsource-web-design.html"
+    },
+    {
       "source": "/creation-logo-identite-visuelle",
       "destination": "/creation-logo-identite-visuelle.html"
     },
@@ -219,12 +227,12 @@
       "permanent": true
     },
     {
-      "source": "/:page(services|medalydridi|contact|carrieres|art-de-la-difference|creation-site-web-tunis|creation-logo-identite-visuelle|referencement-seo-tunis|creation-site-e-commerce-tunisie).html",
+      "source": "/:page(services|medalydridi|contact|carrieres|art-de-la-difference|creation-site-web-tunis|creation-logo-identite-visuelle|referencement-seo-tunis|creation-site-e-commerce-tunisie|sous-traitance-web).html",
       "destination": "/:page",
       "permanent": true
     },
     {
-      "source": "/en/:page(services|medalydridi|contact|careers|art-of-difference|web-design-tunisia|logo-brand-identity-design|seo-agency-tunisia|ecommerce-website-tunisia).html",
+      "source": "/en/:page(services|medalydridi|contact|careers|art-of-difference|web-design-tunisia|logo-brand-identity-design|seo-agency-tunisia|ecommerce-website-tunisia|outsource-web-design).html",
       "destination": "/en/:page",
       "permanent": true
     },
