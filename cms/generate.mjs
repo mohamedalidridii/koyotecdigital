@@ -1353,7 +1353,8 @@ ${bodyTracked}
       if (hasCase("fr", p) || hasCase("en", p)) entries.push({ fr: hasCase("fr", p) ? casePath("fr", p) : null, en: hasCase("en", p) ? casePath("en", p) : null });
     }
     for (const r of ENGINEERING_ROUTES) {
-      entries.push({ fr: PATHS.engineering[0] + (r && `${r}/`), en: PATHS.engineering[1] + (r && `${r}/`) });
+      // Engineering sells worldwide in English: its x-default is the English page (agency pages keep French)
+      entries.push({ fr: PATHS.engineering[0] + (r && `${r}/`), en: PATHS.engineering[1] + (r && `${r}/`), xdef: "en" });
     }
     const seen = new Set();
     for (const lang of LANGS) {
@@ -1375,7 +1376,7 @@ ${bodyTracked}
         x += `  <url>\n    <loc>${esc(SITE + u)}</loc>\n    <lastmod>${esc(e.lastmod || lastmod(files, fileOf(files, u)))}</lastmod>\n`;
         if (e.fr) x += `    <xhtml:link rel="alternate" hreflang="fr" href="${esc(SITE + e.fr)}"/>\n`;
         if (e.en) x += `    <xhtml:link rel="alternate" hreflang="en" href="${esc(SITE + e.en)}"/>\n`;
-        x += `    <xhtml:link rel="alternate" hreflang="x-default" href="${esc(SITE + (e.fr || e.en))}"/>\n  </url>\n`;
+        x += `    <xhtml:link rel="alternate" hreflang="x-default" href="${esc(SITE + (e.xdef === "en" && e.en ? e.en : e.fr || e.en))}"/>\n  </url>\n`;
       }
     }
     return x + "</urlset>\n";

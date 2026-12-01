@@ -3,7 +3,7 @@
 // so unlike the showcase pieces its output needs no rebasing.
 // Usage: node scripts/engineering/build.mjs
 import { execSync } from "node:child_process";
-import { existsSync, rmSync, cpSync } from "node:fs";
+import { existsSync, rmSync, cpSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve, dirname, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -18,4 +18,19 @@ sh("npx next build");
 
 rmSync(DEST, { recursive: true, force: true });
 cpSync(join(SRC, "out"), DEST, { recursive: true, filter: (f) => !f.endsWith(".DS_Store") });
-console.log(`✓ engineering -> ${relative(ROOT, DEST)}`);
+// The static export has a single root layout, which renders <html lang="fr">. English pages only fix it
+// in the browser (HtmlLang), so crawlers would read French: set lang="en" in the shipped HTML of /en/.
+let relang = 0;
+const walk = (dir) => {
+  for (const e of readdirSync(dir, { withFileTypes: true })) {
+    const p = join(dir, e.name);
+    if (e.isDirectory()) walk(p);
+    else if (e.name.endsWith(".html")) {
+      const html = readFileSync(p, "utf8");
+      const fixed = html.replace(/<html lang="fr"/, '<html lang="en"');
+      if (fixed !== html) { writeFileSync(p, fixed); relang++; }
+    }
+  }
+};
+walk(join(DEST, "en"));
+console.log(`✓ engineering -> ${relative(ROOT, DEST)} (lang="en" set on ${relang} English pages)`);

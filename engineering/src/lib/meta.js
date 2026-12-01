@@ -19,7 +19,7 @@ export function meta(lang, page, opts = {}) {
     description,
     alternates: {
       canonical: url(lang, route),
-      languages: { fr: url("fr", route), en: url("en", route), "x-default": url("fr", route) },
+      languages: { fr: url("fr", route), en: url("en", route), "x-default": url("en", route) },
     },
     openGraph: {
       title,
@@ -41,7 +41,7 @@ export function metaFor(lang, route, title, rawDescription) {
     description,
     alternates: {
       canonical: url(lang, route),
-      languages: { fr: url("fr", route), en: url("en", route), "x-default": url("fr", route) },
+      languages: { fr: url("fr", route), en: url("en", route), "x-default": url("en", route) },
     },
     openGraph: {
       title,
