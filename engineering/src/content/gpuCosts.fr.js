@@ -97,7 +97,7 @@ const gpuCostsFr = {
       cta: "Demander une revue des coûts GPU et Kubernetes",
       note: "Accès en lecture seule · rapport écrit · réponse sous 24 heures ouvrées",
       links: [
-        ["L’étude de cas sur les coûts GPU", "/devops/gpu-cost-optimization"],
+        ["Le cas illustratif sur les coûts GPU", "/devops/gpu-cost-optimization"],
         ["Tendances DevOps 2027–2028", "/devops-trends-2027"],
         ["Nous comparons les coûts NAT Gateway et instance NAT par Région", "/cloud-costs/nat-instance"],
       ],

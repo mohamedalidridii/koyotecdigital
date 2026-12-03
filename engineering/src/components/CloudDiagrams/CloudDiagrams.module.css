@@ -441,6 +441,22 @@
   .node {
     max-width: 40%;
   }
+  /* a node near the right edge (UAE, at 88%) puts its label left of the dot: "AWS Émirats" ran 10 px past a 390 px
+     screen and the page scrolled sideways. The others wrap inside the map. */
+  .nodeEnd {
+    /* its own width, not the space left of the map's edge (an absolute box shrinks to that and wrapped "ap-southeast-1") */
+    width: max-content;
+    transform: translate(calc(7px - 100%), -7px);
+    grid-template-columns: auto 14px;
+  }
+  .nodeEnd i {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .nodeEnd p {
+    grid-column: 1;
+    text-align: right;
+  }
   .node p:global(.mono) {
     font-size: 0.7rem;
   }

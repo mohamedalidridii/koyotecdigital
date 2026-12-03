@@ -73,6 +73,13 @@ function shapeCheck(next, ref, path = "") {
   }
   if (Array.isArray(ref)) {
     if (!Array.isArray(next)) throw new Error(`${path}: liste attendue`);
+    // a list that is empty in the current file (e.g. a landing page with no related articles) may stay
+    // empty; if filled, its items must be plain text such as article identifiers
+    if (ref.length === 0) {
+      if (next.length > 40) throw new Error(`${path}: trop d'éléments`);
+      next.forEach((item, i) => { if (typeof item !== "string" || item.length > MAX_STR) throw new Error(`${path}[${i}]: texte attendu`); });
+      return;
+    }
     if (next.length < 1) throw new Error(`${path}: la liste ne peut pas être vide`);
     if (next.length > 40) throw new Error(`${path}: trop d'éléments`);
     // tuples such as [heading, text] must keep their exact length
@@ -111,14 +118,21 @@ function validateBlog(next) {
   const cur = JSON.parse(readFileSync(BLOG_FILE, "utf8"));
   if (!next || typeof next !== "object" || Object.keys(next).sort().join() !== "en,fr") throw new Error("Structure du blog invalide");
   const base = { id: "", slug: "", date: "", title: "", desc: "", h1: "", intro: "", sections: [["", ""]] };
+  // optional fields the generator reads (cms/generate.mjs article()), each checked against its shape
+  const OPTIONAL = {
+    seo_title: "", faq_h: "", faq: [["", ""]], cta_h: "", cta_links: [["", ""]],
+    answer: { kicker: "", text: "", button: "" },
+  };
   for (const lang of ["fr", "en"]) {
     if (!Array.isArray(next[lang]) || next[lang].length > 200) throw new Error(`${lang}: liste d'articles invalide`);
     const ids = new Set(); const slugs = new Set();
     for (const a of next[lang]) {
-      const allowed = Object.keys(base).concat("updated").sort().join();
-      const keys = Object.keys(a).sort().join();
-      if (keys !== Object.keys(base).sort().join() && keys !== allowed) throw new Error(`Article « ${a.title || "?"} » : champs invalides`);
+      const known = new Set([...Object.keys(base), "updated", ...Object.keys(OPTIONAL)]);
+      const missing = Object.keys(base).filter((k) => !(k in a));
+      const unknown = Object.keys(a).filter((k) => !known.has(k));
+      if (missing.length || unknown.length) throw new Error(`Article « ${a.title || "?"} » : champs invalides (${[...missing, ...unknown].join(", ")})`);
       shapeCheck(Object.fromEntries(Object.keys(base).map((k) => [k, a[k]])), base, `article ${a.slug}`);
+      for (const k of Object.keys(OPTIONAL)) if (k in a) shapeCheck(a[k], OPTIONAL[k], `article ${a.slug}.${k}`);
       if (a.updated !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(a.updated)) throw new Error("Date de mise à jour invalide");
       if (!SLUG_RE.test(a.slug) || a.slug.length > 80) throw new Error(`Slug invalide « ${a.slug} » : minuscules, chiffres et tirets seulement`);
       if (a.slug === "index") throw new Error("Le slug « index » est réservé");

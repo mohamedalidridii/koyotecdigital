@@ -1,0 +1,58 @@
+/* the facts in one row with thin rules between them, the founder line below; colours follow the parent block */
+.trust {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid currentColor;
+  border-top-color: color-mix(in srgb, currentColor 35%, transparent);
+}
+
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0;
+  list-style: none;
+}
+
+.items li {
+  padding-right: 0.9rem;
+  margin-right: 0.9rem;
+  border-right: 1px solid currentColor;
+  border-right-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+
+.items li:last-child {
+  padding-right: 0;
+  margin-right: 0;
+  border-right: 0;
+}
+
+.founder {
+  max-width: 46ch;
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.link {
+  color: inherit;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+/* phones: one fact per line, so a long one never breaks mid-row */
+@media (max-width: 768px) {
+  .items {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .items li {
+    padding-right: 0;
+    margin-right: 0;
+    border-right: 0;
+  }
+}

@@ -1,0 +1,107 @@
+/* positioned: its SectionHeader label sits at the top of the section, the heading starts below it */
+.team {
+  position: relative;
+  width: 100%;
+  padding-bottom: clamp(3.5rem, 7vw, 6rem);
+  background-color: var(--base-200);
+  color: var(--base-500);
+}
+
+.head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  row-gap: 1.25rem;
+  align-items: end;
+  padding-top: clamp(5rem, 9vw, 8rem);
+}
+
+.title {
+  grid-column: 1 / span 7;
+  max-width: 18ch;
+  font-size: clamp(2rem, 1rem + 2.6vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+
+.intro {
+  grid-column: 9 / -1;
+  font-size: 1.1rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.modelsHead {
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+  padding-bottom: 1rem;
+}
+
+.h3 {
+  font-size: clamp(1.3rem, 0.9rem + 1vw, 1.8rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.after {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding-top: 1.5rem;
+}
+
+.para {
+  max-width: 44rem;
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: #2c2c2a;
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.cols .para {
+  margin-top: 0.75rem;
+}
+
+.chart {
+  margin-top: 1.75rem;
+}
+
+.list {
+  margin-top: 1.25rem;
+  list-style: none;
+  border-top: 1px solid var(--line-strong);
+}
+
+.list li {
+  position: relative;
+  padding: 0.95rem 0 0.95rem 1.25rem;
+  border-bottom: 1px solid var(--line-strong);
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.5rem;
+  width: 6px;
+  height: 6px;
+  background: var(--base-300);
+}
+
+@media (max-width: 999px) {
+  .title,
+  .intro {
+    grid-column: 1 / -1;
+  }
+
+  .cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

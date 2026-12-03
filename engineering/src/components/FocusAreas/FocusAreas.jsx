@@ -15,9 +15,10 @@ const LOOKS = [
 ];
 
 // offset: start the colour sequence later (under a red hero, start with the white card)
-export default function FocusAreas({ items, offset = 0 }) {
+// from: skip the first cards (the nearshore page shows the engagements after its own audit offer)
+export default function FocusAreas({ items, offset = 0, from = 0 }) {
   const { t } = useLang();
-  const CARDS = (items ? t[items] : t.focus).map((card, i) => ({
+  const CARDS = (items ? t[items] : t.focus).slice(from).map((card, i) => ({
     ...card,
     ...LOOKS[(i + offset) % LOOKS.length],
     index: String(i + 1).padStart(2, "0"),

@@ -1,0 +1,13 @@
+/* a link inside running text: the colour of the text, a thin underline, the brand red on hover */
+.link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 0.2s ease;
+}
+
+.link:hover,
+.link:focus-visible {
+  color: var(--base-300);
+}

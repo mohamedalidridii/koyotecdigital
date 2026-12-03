@@ -15,6 +15,8 @@ const cloudFr = {
       ctaAudit: "Demander un audit",
       ctaWhatsapp: "Nous écrire sur WhatsApp",
       whatsappText: "Bonjour KOYOTEC, je voudrais parler de mon projet cloud.",
+      // délai de réponse sous les boutons du haut (les 24 h et 48 h déjà promis dans l'offre d'audit et la FAQ)
+      heroReply: "Réponse sous 24 h ouvrées · appel gratuit de 30 minutes · proposition sous 48 h ouvrées",
       scroll: "Défiler",
       sceneLabel: "Animation décorative",
       relatedTitle: "Les autres pages cloud",
@@ -50,7 +52,7 @@ const cloudFr = {
         { route: "/cloud-costs", label: "Calculateur de coûts AWS", copy: "Cinq réglages qui gonflent une facture AWS, chiffrés avec les vrais prix." },
         { route: "/architecture", label: "Plateforme cloud en 3D", copy: "Explorez, couche par couche, une infrastructure comme celles que nous construisons." },
         { route: "/cloud-costs/nat-instance", label: "NAT Gateway ou instance NAT", copy: "Nous comparons les coûts NAT Gateway et instance NAT par Région." },
-        { route: "/devops", label: "Études de cas DevOps", copy: "Autoscaling, CI/CD, astreinte : contexte, architecture et résultats." },
+        { route: "/devops", label: "Cas DevOps illustratifs", copy: "Autoscaling, CI/CD et astreinte, avec contexte et architecture." },
       ],
       partner: "KOYOTEC est partenaire AWS enregistré.",
       founder: {
@@ -162,6 +164,7 @@ const cloudFr = {
           paras: [
             "AWS exploite des centres de données dans des régions partout dans le monde. Nous plaçons vos données dans la région qui convient à vos clients et à votre régulateur : Paris ou Francfort pour l'Europe, Bahreïn ou les Émirats pour le Golfe, Singapour pour l'Asie, la Virginie du Nord pour l'Amérique du Nord.",
             "Nos ingénieurs travaillent depuis Tunis avec des accès contrôlés et tracés. Vos données ne partent pas en Tunisie. Si la loi impose de garder les données dans un pays sans région AWS, la Tunisie comprise, nous utilisons un hébergeur local ou une solution hybride. Notre rôle est de vous dire honnêtement où les mettre, puis de construire l'ensemble.",
+            "Au quotidien, nous travaillons avec vous en équipe [DevOps nearshore](/nearshore) : de 0 à 1 heure de décalage avec l'Europe, de 2 à 3 heures avec le Golfe, au plus près de vos horaires.",
           ],
           diagram: "data",
         },
@@ -264,12 +267,15 @@ const cloudFr = {
         subtitle: "depuis Tunis, à votre heure",
         lead: "Nous travaillons avec des entreprises en France et partout dans le monde comme une équipe interne : horaires proches, même langue, mêmes outils. La différence se voit sur la facture, pas sur la qualité.",
         clocks: { paris: "Paris", tunis: "Tunis", note: "Heure en direct" },
+        // premier écran : le délai de réponse sous les boutons, puis la ligne de preuves (LIFT urgence et anxiété)
+        heroTrust: true,
         explain: {
           header: ["01", "Le nearshore, simplement"],
           title: "Le nearshore, c'est une équipe proche, pas une équipe lointaine.",
           paras: [
             "Offshore, c'est travailler avec une équipe à l'autre bout du monde : décalage horaire, réunions à 6 heures du matin, malentendus. Nearshore, c'est travailler avec une équipe proche, dans votre fuseau horaire et votre langue.",
             "Tunis est à environ deux heures d'avion de Paris, avec 0 heure de décalage en hiver et 1 heure en été. Nous travaillons aux mêmes heures que vous, en français, avec les mêmes outils que votre équipe.",
+            "Notre offre [DevOps nearshore](/nearshore) commence par un audit de deux semaines à prix fixe, pour juger sur pièces.",
           ],
           diagram: "nearshore",
         },
@@ -280,7 +286,7 @@ const cloudFr = {
             { title: "Migration vers AWS Paris", copy: "Vos applications déplacées vers la région AWS de Paris, vos données restent en France." },
             { title: "Renfort de votre équipe", copy: "Nous rejoignons vos rituels (Slack, Jira, revues de code) comme des membres de l'équipe." },
             { title: "Plateforme Kubernetes", copy: "Un socle commun pour déployer toutes vos applications de la même façon." },
-            { title: "Réduction de la facture AWS", copy: "Un audit chiffré à partir de votre facture réelle, puis les corrections dans le code." },
+            { title: "Réduction de la facture AWS", copy: "Un audit chiffré à partir de votre facture réelle, puis les corrections dans le code.", link: { route: "/cloud-costs/aws-cost-audit", label: "Comment se passe l'audit des coûts AWS" } },
             { title: "Sécurité et conformité", copy: "Accès, chiffrement, journaux et sauvegardes, alignés sur vos exigences RGPD." },
             { title: "Documentation et transfert", copy: "Tout est documenté pour que votre équipe reste autonome. Vous ne dépendez jamais de nous." },
           ],
@@ -290,7 +296,7 @@ const cloudFr = {
           title: "Vos équipes où que vous soyez, nos ingénieurs à Tunis.",
           paras: [
             "Vos données peuvent rester dans la région AWS de Paris (eu-west-3) : seuls les ingénieurs sont à Tunis, pas vos données. C'est la configuration la plus simple pour respecter le RGPD.",
-            "Tunis est à 0 à 1 heure de l'Europe et à 2 ou 3 heures du Golfe. La Tunisie forme de nombreux ingénieurs, qui travaillent en français, en anglais et en arabe. Pour vous, ce sont des ingénieurs expérimentés pour un coût inférieur à celui de profils équivalents à Paris, Dubaï ou Singapour.",
+            "Tunis a 0 à 1 heure de décalage avec l'Europe et 2 ou 3 heures avec le Golfe. La Tunisie forme de nombreux ingénieurs, qui travaillent en français, en anglais et en arabe. Pour vous, ce sont des ingénieurs expérimentés pour un coût inférieur à celui de profils équivalents à Paris, Dubaï ou Singapour.",
           ],
           diagram: "data",
         },

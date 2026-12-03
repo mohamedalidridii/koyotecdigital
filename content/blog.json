@@ -94,7 +94,7 @@
       "id": "article-1",
       "slug": "cout-creation-site-web-tunisie",
       "date": "2026-10-17",
-      "updated": "2026-11-18",
+      "updated": "2026-12-02",
       "title": "Prix d'un site web en Tunisie en 2026 : combien coûte la création ?",
       "seo_title": "Prix d'un site web en Tunisie (2026) : dès 800 DT – KOYOTEC",
       "desc": "Combien coûte un site web en Tunisie en 2026 ? Chez nous, dès 800 DT. Ce qui fait varier le prix, frais annuels, délais, et un devis gratuit sous 24 h.",
@@ -183,7 +183,12 @@
           "/creation-site-web-tunis",
           "Création de site web à Tunis"
         ]
-      ]
+      ],
+      "answer": {
+        "kicker": "La réponse courte",
+        "text": "Chez KOYOTEC, un site web démarre à partir de 800 DT. Le prix exact figure dans un devis gratuit et détaillé, que nous envoyons sous 24 h.",
+        "button": "Demander un devis gratuit"
+      }
     },
     {
       "id": "article-2",
@@ -352,7 +357,7 @@
       "id": "article-1",
       "slug": "website-design-cost-tunisia",
       "date": "2026-10-17",
-      "updated": "2026-11-18",
+      "updated": "2026-12-02",
       "title": "Website Cost in Tunisia in 2026: How Much Does a Website Cost?",
       "seo_title": "Website Cost in Tunisia (2026): From $500 – KOYOTEC",
       "desc": "How much does a website cost in Tunisia in 2026? Ours start from $500. What moves the price, yearly costs, timelines, and a free quote within 24 h.",
@@ -404,6 +409,10 @@
           "The timeline depends mostly on three things: the number of pages, the features and how quickly content is approved on your side. A store with online payment also needs time to set up the gateway with your bank. At KOYOTEC, a project runs in five steps:\n\n- Brief: understanding your business, customers, competitors and goals.\n- Structure and content: site map, pages, keywords and copy.\n- Mock-ups: design of the key pages, on mobile and desktop, refined with you until approved.\n- Development: build, forms, admin, speed, technical SEO and testing on several devices.\n- Launch and follow-up: domain, hosting, Search Console, training, then support.\n\nWe give you a detailed schedule with the quote, step by step, and keep it updated during the project. The best way to move fast: prepare your copy, photos and approvals in advance."
         ],
         [
+          "Buying a website from abroad",
+          "We also work with clients outside Tunisia, in Canada, France and Germany. Websites start from $500, and you get an itemised quote within 24 hours, as for any project.\n\n- Hours: 0 to 1 hour from Europe, 2 to 3 hours from the Gulf.\n- Languages: we work in English, French and Arabic.\n- Agencies: white label is welcome. We sign an NDA before any files or access are shared, and KOYOTEC is not credited on the delivered site.\n- Ownership: the domain stays in your name.\n\nSee how we work with companies and agencies abroad on our [outsourced web design](/en/outsource-web-design) page."
+        ],
+        [
           "Get a free quote for your website",
           "To get an accurate quote, a few details are enough: your business, the kind of site you want (showcase, e-commerce, platform), key features, a few websites you like and your ideal timing. You don't need a full specification: we build it with you.\n\nThe process is simple: you describe your project, we get back to you to clarify your goals and the features you need, then you receive a free, itemised quote with no commitment. We can meet in Ennasr, Tunis, or talk by phone or video call if you are elsewhere in Tunisia or abroad.\n\nRequest your [free quote](/en/contact): we reply within 24 hours."
         ]
@@ -441,7 +450,12 @@
           "/en/web-design-tunisia",
           "Web design in Tunisia"
         ]
-      ]
+      ],
+      "answer": {
+        "kicker": "The short answer",
+        "text": "At KOYOTEC, websites start from $500. The exact price is set in a free, itemised quote that we send within 24 hours.",
+        "button": "Get a free quote"
+      }
     },
     {
       "id": "article-2",

@@ -4,6 +4,7 @@ import enFounder from "./founder.en";
 import enNatInstance from "./natInstance.en";
 import enDevopsTrends from "./devopsTrends.en";
 import enGpuCosts from "./gpuCosts.en";
+import enCostAudit from "./costAudit.en";
 
 const en = {
   lang: "en",
@@ -20,26 +21,27 @@ const en = {
       studio: "The studio | Koyotec Engineering",
       engagements: "Ways to engage | Koyotec Engineering",
       contact: "Contact | Koyotec Engineering",
-      nearshore: "Nearshore DevOps & Cloud in Tunisia | Koyotec",
+      nearshore: "Nearshore DevOps & Cloud Audit in 2 Weeks | Koyotec",
       "cloud": "Cloud in Tunisia & France: AWS cloud engineer | Koyotec",
       "cloud/consultant-aws-tunisie": "AWS Consultant in Tunisia · Cloud Engineer | Koyotec",
       "cloud/migration-cloud-tunisie": "Cloud Migration in Tunisia to AWS | Koyotec",
-      "cloud/consultant-aws-france": "AWS Cloud Consultant for France, nearshore | Koyotec",
+      "cloud/consultant-aws-france": "AWS Consultant for France, nearshore | Koyotec",
       medalydridi: "Med Ali Dridi, founder and AI/cloud strategist | Koyotec",
       "cloud-costs": "AWS cost scenarios: NAT, cross-AZ, Spot | Koyotec",
       "cloud-costs/nat-instance": "NAT Gateway vs NAT instance: real cost by AWS Region",
       "cloud-costs/kubernetes-gpu": "Kubernetes GPU cost optimization: MIG, time-slicing, DRA",
+      "cloud-costs/aws-cost-audit": "AWS Cost Optimization Audit in 2 Weeks | Koyotec",
       "devops-trends-2027": "DevOps trends 2027–2028: 6 changes to plan for now",
       architecture: "Cloud reference architecture in 3D | Koyotec",
     },
     descriptions: {
       expertise:
-        "Five disciplines in one team: AI and RAG, cloud and Kubernetes, DevOps and SRE, cybersecurity, data and BI. How Koyotec Engineering builds systems that last.",
+        "Five disciplines in one team: AI and RAG, cloud and Kubernetes, DevOps and SRE, cybersecurity, data and BI. How we build systems that last.",
       systems:
         "What we build and run: AI assistants, cloud platforms, CI/CD and observability, data platforms and industrial IoT, from the first audit to production.",
-      ai: "AI case studies: RAG assistants, agents, document extraction and evaluation, each with the context, the architecture, the results and the delivery plan.",
+      ai: "Illustrative AI cases: RAG assistants, agents, document extraction and evaluation, each with the context, the architecture and the delivery plan.",
       devops:
-        "DevOps case studies: on-call copilot, self-healing CI/CD, predictive autoscaling, GPU cost optimisation and developer platform, with architecture and results.",
+        "Illustrative DevOps cases: on-call copilot, self-healing CI/CD, predictive autoscaling, GPU costs and a developer platform, with their architecture.",
       work: "Solution blueprints: RAG assistant, cloud migration, CI/CD on Kubernetes, security audit and BI dashboards. Reference designs we adapt to your stack.",
       studio:
         "Meet the Koyotec Engineering studio in Tunis: how we work, what matters to us, and the engineers we are looking for to join the team.",
@@ -57,6 +59,8 @@ const en = {
         "DevOps trends 2027–2028 with dates and sources: Kubernetes GPU costs (DRA), workload identity, post-quantum TLS, CEL policies, eBPF, confidential computing.",
       "cloud-costs/nat-instance":
         "NAT Gateways in dev and staging accounts vs a t4g.nano NAT instance: verified prices for 5 AWS Regions, a worked example, a calculator and the gotchas.",
+      "cloud-costs/aws-cost-audit":
+        "A 2-week AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access, fixed price.",
       nearshore:
         "A nearshore DevOps and cloud team in Tunis for companies worldwide: Europe, the Gulf, Asia, Africa. Start with a fixed-price two-week DevOps & Cloud audit.",
       "cloud":
@@ -121,6 +125,7 @@ const en = {
     "/cloud-costs": "Cloud costs",
     "/cloud-costs/nat-instance": "NAT instance",
     "/cloud-costs/kubernetes-gpu": "GPU costs",
+    "/cloud-costs/aws-cost-audit": "AWS cost audit",
     "/devops-trends-2027": "DevOps trends 2027–2028",
     "/contact": "Let’s talk",
   },
@@ -140,6 +145,9 @@ const en = {
     aboutHeader: ["Who we are", "The technical arm"],
     about:
       "Koyotec Engineering is the technical arm of Koyotec. We design, ship and secure the systems a business runs on: AI models, cloud infrastructure, delivery pipelines, data and dashboards.",
+    // body link to the nearshore page with the words people search ([label](/route), rendered by RichText)
+    aboutMore:
+      "We work as a [nearshore DevOps](/nearshore) team for companies worldwide: 0 to 1 hour from Europe and 2 to 3 hours from the Gulf, in English, French or Arabic.",
   },
 
   focus: [
@@ -209,9 +217,16 @@ const en = {
       subtitle: "vs NAT instance",
       description: "What NAT Gateways cost in every dev and staging account, what a small NAT instance costs instead, and when not to switch. Prices for five AWS Regions.",
     },
+    "cloud-costs/aws-cost-audit": {
+      title: "AWS cost optimization audit,",
+      subtitle: "in 2 weeks",
+      description: "From your own Cost and Usage Report: a prioritised list of savings, with the effort, the risk and the expected monthly amount for each.",
+    },
+    // the H1 says what the title tag says, search words first; the place goes in the kicker
     nearshore: {
-      title: "DevOps & cloud audit",
-      subtitle: "nearshore, in 2 weeks",
+      kicker: "From Tunis · 0–1 h from Europe, 2–3 h from the Gulf",
+      title: "Nearshore DevOps & cloud audit,",
+      subtitle: "in 2 weeks",
       description: "A DevOps and cloud team in Tunis, for companies worldwide. We start with a fixed-price, two-week audit.",
     },
     contact: {
@@ -321,7 +336,7 @@ const en = {
       "A review of your cloud, CI/CD pipelines, security, costs and monitoring, with read-only access.",
       "A prioritised report: risks, quick wins, estimated savings and a 90-day roadmap.",
       "A walkthrough with your team. The report is yours, with no commitment afterwards.",
-      "Fixed price, agreed before we start: quote within 24 business hours.",
+      "Fixed price, agreed before we start: a reply within 24 business hours, then a proposal within 48 business hours of a free 30-minute call.",
     ],
     cta: "Request the audit",
     wa: "Or message us on WhatsApp",
@@ -356,6 +371,32 @@ const en = {
       copy: "A presentation to your team, and the report stays with you. Run the plan yourselves, or with us as a project or monthly support. No commitment.",
     },
   ],
+
+  // proof row under the hero (LIFT anxiety): facts the founder confirmed or the site already states, and the founder
+  trustRow: {
+    label: "Proof",
+    items: ["Registered AWS Partner", "50+ projects since 2022", "38 startups supported with the Westerwelle Foundation", "KOYOTEC clients in France, Germany and Canada"],
+    founder: "Founded in 2022 by Med Ali Dridi, double engineer in computer science and electromechanics.",
+    founderLink: "The founder",
+  },
+
+  // nearshore page: how the team works with yours once the audit is done (engagement models, hours, data)
+  nearshoreTeam: {
+    header: ["Nearshore DevOps team", "After the audit"],
+    title: "How our nearshore DevOps team works with yours",
+    intro: "The audit is the first step. Then you choose how we work together, and the start date is agreed with you in the proposal.",
+    modelsTitle: "Ways to work together",
+    embedded: "Or a dedicated DevOps engineer embedded in your team, in your tools and meetings: Slack or Teams, Jira, GitHub or GitLab.",
+    costLink: "Only need a smaller AWS bill? See our [AWS cost optimization audit](/cloud-costs/aws-cost-audit).",
+    hoursTitle: "Close to your working hours",
+    hoursCopy: "0 to 1 hour from Europe, 2 to 3 hours from the Gulf: your meetings and releases happen during your office hours.",
+    dataTitle: "Your data stays in your Region",
+    data: [
+      "Your data stays in your cloud Region: our engineers work on it remotely, with controlled, logged access.",
+      "An NDA before any access, on named accounts with multi-factor authentication.",
+      "A data processing agreement with the Standard Contractual Clauses if personal data is involved.",
+    ],
+  },
 
   cloudCostsFaq: {
     header: ["FAQ / 03", "Cloud costs"],
@@ -394,6 +435,20 @@ const en = {
     header: ["FAQ / 02", "Nearshore"],
     title: "Working with us remotely",
     items: [
+      {
+        question: "What is nearshore DevOps?",
+        answer: [
+          "Nearshore DevOps means working with a DevOps team close to you: in or near your time zone, often in a language you share, working remotely on your cloud infrastructure, CI/CD pipelines and monitoring during your office hours.",
+          "Our team in Tunis is 0 to 1 hour from Europe and 2 to 3 hours from the Gulf.",
+        ],
+      },
+      {
+        question: "Nearshore or offshore?",
+        answer: [
+          "Offshore means a team far away, often on another continent: usually a large time difference, calls early or late, and answers that can wait until the next day. Nearshore means a team close to your time zone, so most of your working hours overlap.",
+          "If your team and ours need to talk every day, for incidents, releases or code reviews, shared hours make that simpler. For a fully specified task with little back-and-forth, a larger time difference can work.",
+        ],
+      },
       {
         question: "Why a team in Tunisia?",
         answer: [
@@ -441,7 +496,7 @@ const en = {
       { label: "Disciplines", value: "05" },
       { label: "Method steps", value: "04" },
       { label: "Public clouds", value: "03" },
-      { label: "Working languages", value: "02" },
+      { label: "Working languages", value: "03" },
     ],
   },
 
@@ -555,7 +610,7 @@ const en = {
         ],
         stack: ["Python", "LangChain", "PostgreSQL + pgvector", "Open-source LLM or API", "Docker"],
         timeline: "6 to 10 weeks",
-        more: { href: "/ai", label: "See our 12 AI case studies" },
+        more: { href: "/ai", label: "See our 12 illustrative AI cases" },
         visual: {
           files: ["contracts.pdf", "hr_2025.docx", "procedures.pdf", "invoices.xlsx", "emails.mbox", "wiki.html"],
           clusters: ["Contracts", "HR", "Procedures", "Invoices", "Emails", "Wiki"],
@@ -587,7 +642,7 @@ const en = {
         ],
         stack: ["GitHub Actions", "GitLab CI", "Docker", "Kubernetes", "Terraform", "Prometheus", "Grafana"],
         timeline: "4 to 8 weeks",
-        more: { href: "/devops", label: "See our 6 DevOps case studies" },
+        more: { href: "/devops", label: "See our 6 illustrative DevOps cases" },
         visual: {
           nodes: ["Commit", "Build", "Tests", "Security", "Image", "Registry", "Staging", "Production", "Monitoring"],
           logs: [
@@ -2116,6 +2171,7 @@ const en = {
   ...enNatInstance,
   ...enDevopsTrends,
   ...enGpuCosts,
+  ...enCostAudit,
 };
 
 export default en;

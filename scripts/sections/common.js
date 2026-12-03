@@ -152,6 +152,10 @@ export function contactForm(scope) {
     else otherField.querySelector("input").value = "";
   };
   otherChip.addEventListener("change", toggleOther);
+  // a page can send its visitors with a need already picked: /contact?topic=agency (the outsourcing pages)
+  // checks the chip with data-topic="agency". No focus is involved, so quote-start still means a real start.
+  const topic = new URLSearchParams(window.location.search).get("topic");
+  if (topic) form.querySelectorAll('input[name="type"][data-topic]').forEach((box) => { box.checked = box.dataset.topic === topic || box.checked; });
   const btn = form.querySelector(".send");
   const lang = form.dataset.lang;
   let started = false;
@@ -197,11 +201,13 @@ export function contactForm(scope) {
     e.preventDefault();
     if (!form.reportValidity()) return; // "invalid" events are tracked by onInvalid
     const data = new FormData(form);
+    // the mail API has no NDA field (its payload is unchanged): the request rides at the start of the message
+    const nda = data.get("nda") ? `${form.dataset.ndaTag || "[NDA]"} ` : "";
     const payload = {
       name: data.get("name"),
       email: data.get("email"),
       type: data.getAll("type"),
-      message: data.get("message"),
+      message: nda + data.get("message"),
       other: data.get("other"),
       website: data.get("website"),
       lang: form.dataset.lang,

@@ -32,7 +32,7 @@ const devopsTrendsEn = {
       note: "Read-only access · written report · reply within 24 business hours",
       links: [
         ["The full guide: Kubernetes GPU costs", "/cloud-costs/kubernetes-gpu"],
-        ["The GPU cost case study", "/devops/gpu-cost-optimization"],
+        ["The illustrative GPU cost case", "/devops/gpu-cost-optimization"],
         ["We compare NAT Gateway and NAT instance costs by Region", "/cloud-costs/nat-instance"],
       ],
     },

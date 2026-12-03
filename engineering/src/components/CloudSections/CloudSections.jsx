@@ -7,6 +7,7 @@ import Link from "next/link";
 import Copy from "@/components/Copy";
 import SectionHeader from "@/components/SectionHeader";
 import CloudDiagram from "@/components/CloudDiagrams";
+import RichText from "@/components/RichText";
 
 import { useLang } from "@/lib/useLang";
 import { asset } from "@/lib/i18n";
@@ -35,7 +36,7 @@ export function Explainer({ block, diagrams, flip = false }) {
           </Copy>
           {block.paras.map((p) => (
             <p key={p.slice(0, 32)} className={styles.para}>
-              {p}
+              <RichText text={p} />
             </p>
           ))}
         </div>
@@ -50,10 +51,11 @@ export function Explainer({ block, diagrams, flip = false }) {
 }
 
 export function Services({ block }) {
+  const { href } = useLang();
   return (
     <section className={`${styles.section} ${styles.dark}`}>
       <Head header={block.header} />
-      <div className="container">
+      <div className={`container ${styles.body}`}>
         <Copy>
           <h2 className={`${styles.h2} ${styles.wide}`}>{block.title}</h2>
         </Copy>
@@ -63,6 +65,11 @@ export function Services({ block }) {
               <span className={styles.index}>{String(i + 1).padStart(2, "0")}</span>
               <h3 className={styles.h3}>{item.title}</h3>
               <p>{item.copy}</p>
+              {item.link ? (
+                <Link href={href(item.link.route)} className={styles.serviceLink} data-track="cost-more" data-track-place="audit-page-cloud">
+                  {item.link.label} <span aria-hidden="true">→</span>
+                </Link>
+              ) : null}
             </li>
           ))}
         </ol>
@@ -104,7 +111,7 @@ export function Proof() {
   return (
     <section className={styles.section}>
       <Head header={c.proofHeader} />
-      <div className="container">
+      <div className={`container ${styles.body}`}>
         <Copy>
           <h2 className={`${styles.h2} ${styles.wide}`}>{c.proofTitle}</h2>
         </Copy>
@@ -173,7 +180,7 @@ export function Related({ pageKey }) {
   return (
     <section className={styles.section}>
       <Head header={c.relatedHeader} />
-      <div className="container">
+      <div className={`container ${styles.body}`}>
         <h2 className={`${styles.h2} ${styles.small}`}>{c.relatedTitle}</h2>
         <div className={styles.related}>
           {others.map((p) => {

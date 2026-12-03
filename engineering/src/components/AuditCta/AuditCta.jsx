@@ -23,7 +23,7 @@ export default function AuditCta({ place = "nearshore", compact = false }) {
             <i aria-hidden="true" />
             {c.kicker}
           </p>
-          <h2 className={styles.title}>{c.title}</h2>
+          {compact ? <p className={styles.title}>{c.title}</p> : <h2 className={styles.title}>{c.title}</h2>}
           {compact ? null : (
             <ul className={styles.points}>
               {c.points.map((p, i) => (

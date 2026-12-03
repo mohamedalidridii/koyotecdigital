@@ -28,6 +28,14 @@
   line-height: 1.12;
 }
 
+.aboutMore {
+  max-width: 46ch;
+  margin-top: clamp(1.25rem, 2vw, 1.75rem);
+  font-size: clamp(1.05rem, 0.95rem + 0.3vw, 1.25rem);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
 /* ---------- what we build ---------- */
 /* positioned: its SectionHeader is placed at the top of this section */
 .cases {

@@ -20,22 +20,23 @@ Full text of the main pages: https://www.koyotec.digital/llms-full.txt
 
 ## Pages (English)
 
-- [Web Design & Branding Agency in Tunis, Tunisia](https://www.koyotec.digital/en/): KOYOTEC, digital agency and engineering studio in Tunis: custom websites, branding, and Koyotec Engineering for AWS cloud, DevOps and AI, worldwide.
+- [Web Design & Branding Agency in Tunis, Tunisia](https://www.koyotec.digital/en/): We design websites from $500, logos and brand identities. 50+ projects since 2022, quote within 24 h. Cloud, DevOps and AI: KOYOTEC Engineering.
 - [Websites from $500, Branding & SEO in Tunis](https://www.koyotec.digital/en/services): We build websites from $500, logos, brand identities and SEO from Tunis for clients worldwide. Free, itemised quote within 24 hours.
 - [Mohamed Ali Dridi (Med Ali Dridi) · Founder of KOYOTEC](https://www.koyotec.digital/en/medalydridi): Mohamed Ali Dridi (Med Ali Dridi): cloud, DevOps and Industry 4.0 engineer, AI/cloud business strategist, founder of KOYOTEC and Localhost.
 - [Free Website Design Quote in Tunis | Contact](https://www.koyotec.digital/en/contact): Request a free quote for a website, logo, SEO or online store in Tunis, Tunisia. Reply within 24 hours. KOYOTEC, Ennasr: +216 52 405 699.
 - [Careers: join KOYOTEC Digital & Engineering in Tunis](https://www.koyotec.digital/en/careers): Spontaneous application to KOYOTEC, Tunis: web development, design, SEO, AI, cloud, DevOps, cybersecurity, data. Full-time, internship, freelance or work-study.
 - [Koyotec Engineering](https://www.koyotec.digital/engineering/en/): Our technical arm designs, ships and secures the systems your business runs on.
 - [Cloud in Tunisia & France](https://www.koyotec.digital/engineering/en/cloud/): AWS consulting, cloud migration in Tunisia and a nearshore AWS team for France, explained plainly.
+- [AWS cost optimization audit](https://www.koyotec.digital/engineering/en/cloud-costs/aws-cost-audit/): A 2-week AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access, fixed price.
 - [Med Ali Dridi, founder](https://www.koyotec.digital/engineering/en/medalydridi/): Founder of KOYOTEC, cloud & DevOps engineer and AI/cloud business strategist: path, talks and public profiles.
 
 ### Services
 
-- [Web Design in Tunisia | Custom Websites](https://www.koyotec.digital/en/web-design-tunisia): Web design and development agency in Tunis, Tunisia: custom business websites, portfolios and web platforms that are fast, mobile-friendly and built to rank on Google.
-- [Logo and Brand Identity Design in Tunisia](https://www.koyotec.digital/en/logo-brand-identity-design): Logo design, brand identity and brand guidelines in Tunis, Tunisia: a consistent, recognisable brand online and in print. Get a free quote.
-- [SEO Agency in Tunis, Tunisia | SEO Services](https://www.koyotec.digital/en/seo-agency-tunisia): SEO agency in Tunis, Tunisia: audits, technical SEO, content, local SEO and Google Business Profile to reach the first page of Google.
-- [E-commerce Website Design in Tunisia](https://www.koyotec.digital/en/ecommerce-website-tunisia): E-commerce website design in Tunisia: custom online stores with card or cash-on-delivery payment, order management and SEO. Free quote from our Tunis agency.
-- [Outsource Web Design & White Label Development](https://www.koyotec.digital/en/outsource-web-design): We design and build websites, brand identities and SEO for agencies and companies worldwide, white label or direct. Websites from $500, quote in 24 h.
+- [Web Design in Tunisia | Custom Websites](https://www.koyotec.digital/en/web-design-tunisia): We build custom websites from $500: fast, mobile-friendly and built to rank on Google. 50+ projects delivered since 2022. Free quote within 24 h.
+- [Branding Agency in Tunisia: Logo & Brand Identity](https://www.koyotec.digital/en/logo-brand-identity-design): We design your logo, brand identity and guidelines, source files included. Clients in Canada, France and Germany, white label for agencies. Quote in 24 h.
+- [SEO Agency in Tunisia | Free Quote in 24 h](https://www.koyotec.digital/en/seo-agency-tunisia): We handle your SEO: audits, technical SEO, content, local SEO and Google Business Profile. 50+ web projects since 2022 · free quote within 24 h.
+- [E-commerce Website Design in Tunisia | 24 h Quote](https://www.koyotec.digital/en/ecommerce-website-tunisia): We build your online store: card or cash-on-delivery payment, orders and SEO. 50+ web projects since 2022 · free quote within 24 h.
+- [White Label Web Design & Outsource Web Development](https://www.koyotec.digital/en/outsource-web-design): We design and build websites, brand identities and SEO for agencies and companies worldwide, white label or direct. Websites from $500, quote in 24 h.
 
 ### Articles
 
@@ -50,22 +51,23 @@ Full text of the main pages: https://www.koyotec.digital/llms-full.txt
 
 ## Pages (français)
 
-- [Agence Web à Tunis : Création de Site Internet](https://www.koyotec.digital/): KOYOTEC, agence digitale et ingénierie à Tunis : sites web sur mesure, branding, et Koyotec Engineering pour le cloud AWS, le DevOps et l'IA, dans le monde.
+- [Agence Web à Tunis : Création de Site Internet](https://www.koyotec.digital/): Nous créons des sites web dès 800 DT, logos et identités visuelles. 50+ projets depuis 2022, devis sous 24 h. Cloud, DevOps et IA : KOYOTEC Engineering.
 - [Site Web dès 800 DT, Branding & SEO à Tunis](https://www.koyotec.digital/services): Nous créons des sites web dès 800 DT, logos, identités visuelles et SEO, depuis Tunis pour des clients partout dans le monde. Devis gratuit sous 24 h.
 - [Mohamed Ali Dridi (Med Ali Dridi) · Fondateur de KOYOTEC](https://www.koyotec.digital/medalydridi): Mohamed Ali Dridi (Med Ali Dridi) : ingénieur cloud, DevOps et industrie 4.0, stratège business IA et cloud, fondateur de KOYOTEC et de Localhost.
 - [Devis Site Web Gratuit à Tunis | Contact](https://www.koyotec.digital/contact): Demandez votre devis gratuit pour un site web, un logo, le SEO ou une boutique en ligne à Tunis. Réponse sous 24 h. KOYOTEC, Ennasr : +216 52 405 699.
 - [Carrières : rejoindre KOYOTEC Digital & Engineering à Tunis](https://www.koyotec.digital/carrieres): Candidature spontanée chez KOYOTEC, à Tunis : développement web, design, SEO, IA, cloud, DevOps, cybersécurité, data. CDI, stage, PFE, freelance ou alternance.
 - [Koyotec Engineering](https://www.koyotec.digital/engineering/): Notre pôle technique conçoit, déploie et sécurise les systèmes qui font tourner votre entreprise.
 - [Cloud Tunisie & France](https://www.koyotec.digital/engineering/cloud/): Consultant AWS en Tunisie, migration cloud et équipe AWS nearshore pour la France, expliqués simplement.
+- [Audit des coûts AWS](https://www.koyotec.digital/engineering/cloud-costs/aws-cost-audit/): Audit des coûts AWS en 2 semaines, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Prix fixe.
 - [Med Ali Dridi, fondateur](https://www.koyotec.digital/engineering/medalydridi/): Fondateur de KOYOTEC, ingénieur cloud et DevOps, stratège business IA et cloud : parcours, conférences et profils.
 
 ### Services
 
-- [Création de Site Web à Tunis | Site sur Mesure](https://www.koyotec.digital/creation-site-web-tunis): Agence de création de site web à Tunis : sites vitrines, sites d'entreprise et plateformes sur mesure, rapides, responsives et optimisés pour Google. Devis gratuit.
-- [Création de Logo et Identité Visuelle à Tunis](https://www.koyotec.digital/creation-logo-identite-visuelle): Création de logo, identité visuelle et charte graphique à Tunis : une marque cohérente et reconnaissable, en ligne comme sur vos supports imprimés. Devis gratuit.
-- [Référencement SEO à Tunis | Agence SEO](https://www.koyotec.digital/referencement-seo-tunis): Agence de référencement naturel (SEO) à Tunis : audit, SEO technique, contenus, SEO local et Google Business Profile pour apparaître sur la première page de Google.
-- [Création de Site E-commerce en Tunisie](https://www.koyotec.digital/creation-site-e-commerce-tunisie): Création de site e-commerce en Tunisie : boutique en ligne sur mesure, paiement en ligne ou à la livraison, gestion des commandes et SEO. Devis gratuit à Tunis.
-- [Sous-traitance web en marque blanche, depuis Tunis](https://www.koyotec.digital/sous-traitance-web): Nous concevons et développons sites web, identités visuelles et SEO pour des agences et des entreprises partout dans le monde. Devis détaillé sous 24 h.
+- [Création de site web en Tunisie dès 800 DT](https://www.koyotec.digital/creation-site-web-tunis): Nous créons des sites sur mesure dès 800 DT : rapides, lisibles sur mobile et pensés pour Google. 50+ projets livrés depuis 2022. Devis gratuit sous 24 h.
+- [Création de logo et identité visuelle en Tunisie](https://www.koyotec.digital/creation-logo-identite-visuelle): Nous créons votre logo, votre identité visuelle et votre charte, fichiers sources inclus. Clients au Canada, en France et en Allemagne. Devis sous 24 h.
+- [Agence SEO Tunisie : audit, SEO technique et local](https://www.koyotec.digital/referencement-seo-tunis): Nous travaillons votre SEO : audit, SEO technique, contenus, SEO local et Google Business Profile. 50+ projets web depuis 2022 · devis gratuit sous 24 h.
+- [Création de site e-commerce en Tunisie, devis 24 h](https://www.koyotec.digital/creation-site-e-commerce-tunisie): Nous créons votre boutique en ligne : paiement par carte ou à la livraison, commandes et SEO. 50+ projets web depuis 2022 · devis gratuit sous 24 h.
+- [Sous-traitance développement web en marque blanche](https://www.koyotec.digital/sous-traitance-web): Nous concevons et développons sites web, identités visuelles et SEO pour des agences et des entreprises partout dans le monde. Devis détaillé sous 24 h.
 
 ### Articles
 

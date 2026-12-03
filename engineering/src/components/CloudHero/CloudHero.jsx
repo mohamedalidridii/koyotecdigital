@@ -9,6 +9,7 @@ import { useGSAP } from "@gsap/react";
 import Copy from "@/components/Copy";
 import Button from "@/components/Button";
 import CloudScene from "@/components/CloudScene";
+import TrustRow from "@/components/TrustRow";
 
 import { useLang } from "@/lib/useLang";
 import { asset } from "@/lib/i18n";
@@ -139,8 +140,11 @@ export default function CloudHero({ pageKey }) {
 
   useGSAP(
     () => {
+      // reduced motion: the hero is shown as it is. These from-tweens never completed under reduce (measured 2 Dec 2026
+      // at 390 px), which left the kicker, the subtitle and both buttons invisible.
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       gsap.from(visualRef.current, { autoAlpha: 0, scale: 0.96, duration: 1.4, delay: 0.3, ease: "power3.out" });
-      gsap.from(`.${styles.kicker}, .${styles.subtitle}, .${styles.ctas}, .${styles.bar}`, {
+      gsap.from(`.${styles.kicker}, .${styles.subtitle}, .${styles.ctas}, .${styles.facts}, .${styles.bar}`, {
         autoAlpha: 0,
         y: 16,
         duration: 0.8,
@@ -194,6 +198,13 @@ export default function CloudHero({ pageKey }) {
                 {common.ctaWhatsapp}
               </Button>
             </div>
+            {/* first screen of the consultant page: when we answer, then the proof (LIFT urgency and anxiety) */}
+            {page.heroTrust ? (
+              <div className={styles.facts}>
+                <p className={`mono sm ${styles.reply}`}>{common.heroReply}</p>
+                <TrustRow />
+              </div>
+            ) : null}
           </div>
 
           <div ref={visualRef} className={styles.visual}>

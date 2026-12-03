@@ -112,6 +112,12 @@
   grid-column: 9 / -1;
   align-self: end;
 }
+/* the proof list comes before the picture in the page (on a phone it stays in the first screen, above the
+   picture); on wide screens the text and the picture share the first row and the proof runs under both */
+.lift-main,
+.lift-visual {
+  grid-row: 1;
+}
 .lift-proof {
   grid-column: 1 / -1;
   display: flex;
@@ -324,6 +330,7 @@
   .lift-grid:not(:has(.lift-visual)) .lift-main,
   .lift-visual {
     grid-column: 1 / -1;
+    grid-row: auto;
   }
   .lift-visual {
     margin-top: 2rem;
@@ -467,4 +474,240 @@
 /* the language switch was at 55% opacity (4.2:1): 80% keeps it quieter than the links and above 4.5:1 */
 .lang {
   opacity: 0.8;
+}
+
+/* ---------- 2 Dec 2026 (competitor teardown): proof, short answers, tables ---------- */
+
+/* "En bref" / "At a glance" card under a hero (the outsourcing pages) */
+.facts-card {
+  padding-top: clamp(2.5rem, 7vh, 4.5rem);
+}
+.facts-card .facts-h {
+  margin: 0;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--line);
+  font-size: clamp(1.6rem, 2.4vw, 2.2rem);
+  color: var(--ink);
+}
+
+/* price guides: the short answer under the headline */
+.answer-box {
+  max-width: 56rem;
+  margin-top: clamp(1.75rem, 4vh, 2.5rem);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: var(--paper-2);
+}
+.answer-box .lift-kicker {
+  margin-bottom: 0.75rem;
+}
+.answer-text {
+  margin: 0;
+  font-family: var(--f-serif);
+  font-size: clamp(1.45rem, 1.2rem + 1vw, 2rem);
+  line-height: 1.15;
+}
+.answer-box .lift-proof {
+  margin-top: 1.25rem;
+}
+.answer-box .lift-proof li:last-child {
+  padding-right: 0;
+  margin-right: 0;
+}
+.answer-box .lift-actions {
+  margin-top: 1.25rem;
+}
+.article-head .meta {
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+/* the answer box follows the header (outside it, so its clicks are not counted as "nav"): the header's
+   bottom space moves under the box */
+.article-head:has(+ .answer-wrap) {
+  margin-bottom: 0;
+}
+.answer-wrap {
+  margin-bottom: clamp(3rem, 8vh, 5rem);
+}
+
+/* tables in body text ("who keeps what", comparisons) */
+.table-wrap {
+  overflow-x: auto;
+}
+.article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+.article-body th,
+.article-body td {
+  padding: 0.7rem 0.9rem 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.article-body thead th {
+  border-bottom-color: var(--ink);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.article-body tbody th {
+  font-weight: 500;
+}
+/* a four-column comparison on a phone: one block per row, each answer under its column name */
+@media (max-width: 760px) {
+  .article-body table.cols-4,
+  .article-body .cols-4 tbody,
+  .article-body .cols-4 tr,
+  .article-body .cols-4 th,
+  .article-body .cols-4 td {
+    display: block;
+  }
+  .article-body .cols-4 thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .article-body .cols-4 tr {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .article-body .cols-4 th,
+  .article-body .cols-4 td {
+    padding: 0.3rem 0;
+    border: 0;
+  }
+  .article-body .cols-4 tbody th {
+    font-family: var(--f-serif);
+    font-size: 1.4rem;
+    font-weight: 400;
+  }
+  .article-body .cols-4 td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+  }
+}
+
+/* logo pages: the concepts as pictures, two per row on a phone */
+@media (max-width: 760px) {
+  .work-grid-thumbs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 0.75rem;
+  }
+}
+
+/* home: how to choose a web agency */
+.choose-lead,
+.choose-outro {
+  max-width: 48ch;
+  font-size: var(--fs-lead);
+  color: var(--ink-dim);
+}
+.choose-lead {
+  padding-block: 1.5rem 2rem;
+}
+.choose-outro {
+  padding-top: 2rem;
+}
+.row-text a,
+.choose-lead a,
+.choose-outro a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+/* ---------- phones: the proof stays above the sticky bar on short screens too (375×667, 390×664) ---------- */
+@media (max-width: 760px) {
+  /* service heroes: the proof facts move right under the headline, as one short line. Only the boxes move
+     (display: contents + order); the page order and the wide-screen layout stay as they are */
+  .page-hero.lift .lift-main {
+    display: contents;
+  }
+  .page-hero.lift .lift-main > * {
+    grid-column: 1 / -1;
+  }
+  .page-hero.lift .lift-kicker {
+    order: 1;
+  }
+  .page-hero.lift .lift-h1 {
+    order: 2;
+  }
+  .page-hero.lift .lift-proof {
+    order: 3;
+  }
+  .page-hero.lift .lift-lede {
+    order: 4;
+  }
+  .page-hero.lift .lift-actions {
+    order: 5;
+  }
+  .page-hero.lift .lift-note {
+    order: 6;
+  }
+  .page-hero.lift .lift-visual {
+    order: 7;
+  }
+  .page-hero.lift .lift-proof,
+  .answer-box .lift-proof {
+    display: block;
+    margin-top: 0.9rem;
+    padding-top: 0;
+    border-top: 0;
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+  .page-hero.lift .lift-proof li,
+  .answer-box .lift-proof li {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    border: 0;
+  }
+  .page-hero.lift .lift-proof li + li::before,
+  .answer-box .lift-proof li + li::before {
+    content: "·";
+    content: "·" / "";
+    margin: 0 0.4em;
+  }
+
+  /* price guides: a tighter head and answer box, so the answer, the proof and the button fit the first screen */
+  .article-head:has(+ .answer-wrap) {
+    padding-top: calc(var(--nav-h) + 1.25rem);
+  }
+  .article-head:has(+ .answer-wrap) .crumbs {
+    margin-bottom: 0.75rem;
+  }
+  .article-head:has(+ .answer-wrap) .article-title {
+    max-width: none;
+    font-size: clamp(2.1rem, 9.6vw, 2.5rem);
+  }
+  .article-head:has(+ .answer-wrap) .meta {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+  }
+  .answer-box {
+    margin-top: 1rem;
+    padding: 1rem;
+  }
+  .answer-box .lift-kicker {
+    margin-bottom: 0.5rem;
+  }
+  .answer-text {
+    font-size: 1.2rem;
+    line-height: 1.25;
+  }
+  .answer-box .lift-actions {
+    margin-top: 1rem;
+  }
 }

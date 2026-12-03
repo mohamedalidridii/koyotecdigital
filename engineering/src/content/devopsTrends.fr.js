@@ -33,7 +33,7 @@ const devopsTrendsFr = {
       note: "Accès en lecture seule · rapport écrit · réponse sous 24 heures ouvrées",
       links: [
         ["Le guide complet : coûts GPU sur Kubernetes", "/cloud-costs/kubernetes-gpu"],
-        ["L’étude de cas sur les coûts GPU", "/devops/gpu-cost-optimization"],
+        ["Le cas illustratif sur les coûts GPU", "/devops/gpu-cost-optimization"],
         ["Nous comparons les coûts NAT Gateway et instance NAT par Région", "/cloud-costs/nat-instance"],
       ],
     },

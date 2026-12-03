@@ -107,7 +107,7 @@ function DataMap({ d }) {
         <p className={styles.nodeNote}>{d.localNote}</p>
       </div>
       {regions.map((r) => (
-        <div key={r.code} className={styles.node} style={{ left: `${r.pos[0]}%`, top: `${r.pos[1]}%` }} data-reveal>
+        <div key={r.code} className={`${styles.node}${r.pos[0] >= 80 ? ` ${styles.nodeEnd}` : ""}`} style={{ left: `${r.pos[0]}%`, top: `${r.pos[1]}%` }} data-reveal>
           <i />
           <p className="mono">AWS {r.name}</p>
           <p className={styles.nodeNote}>{r.code}</p>

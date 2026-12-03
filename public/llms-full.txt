@@ -26,6 +26,19 @@ Notre équipe travaille depuis Ennasr, à Tunis, avec des entreprises tunisienne
 - Langues: Français, arabe, anglais
 - Sites web: À partir de 800 DT
 
+### Comment choisir une agence web
+
+Choisissez une agence web sur ce que vous pouvez vérifier avant de signer, pas sur des promesses. Voici six critères simples, et ce que nous faisons pour chacun.
+
+- Un devis détaillé, ligne par ligne: Un montant global ne permet pas de comparer deux offres. Demandez la liste des pages, des fonctionnalités, des langues et de ce qui est facturé à part. Notre devis est gratuit, détaillé et envoyé sous 24 h.
+- Un prix de départ clair: Un ordre de grandeur fait gagner du temps aux deux parties. Chez nous, un site web démarre à partir de 800 DT ; le montant exact dépend de votre projet et figure dans le devis.
+- Le domaine à votre nom, les fichiers remis: Le nom de domaine doit être enregistré à votre nom, et les fichiers doivent vous être remis. Chez nous, le domaine reste à votre nom, et les fichiers sources de votre logo vous sont remis à la livraison.
+- Des réalisations à ouvrir: Des captures d'écran ne suffisent pas : ouvrez les sites, sur votre téléphone. Nous montrons nos concepts en ligne, présentés comme des concepts, et nous avons livré plus de 50 projets depuis 2022.
+- Le SEO et le mobile dès la conception: Structure, vitesse et version mobile sont les bases du référencement : elles font partie de la création, pas des options. Chaque site que nous livrons est pensé pour Google dès le départ. Et personne ne peut honnêtement garantir une première place.
+- Un interlocuteur joignable: Vous devez savoir qui suit votre projet et comment le joindre. Chez nous, un seul interlocuteur, du brief à la mise en ligne, joignable par téléphone, par e-mail ou sur WhatsApp.
+
+Comparez plusieurs agences sur ces critères. Pour préparer votre budget, lisez notre [guide du prix d'un site web](/blog/cout-creation-site-web-tunisie) et sa liste de signaux d'alerte dans un devis.
+
 ### Questions fréquentes
 
 **Combien coûte la création d'un site web ?**
@@ -43,7 +56,7 @@ Oui, nous pouvons réaliser votre site en français, en arabe et en anglais.
 **Comment démarrer ?**
 Écrivez-nous ou appelez-nous. Nous discutons de vos objectifs, puis nous vous envoyons une proposition gratuite.
 
-## Création de Site Web à Tunis | Site sur Mesure
+## Création de site web en Tunisie dès 800 DT
 URL: https://www.koyotec.digital/creation-site-web-tunis
 
 Un site web n'est pas une brochure en ligne. C'est souvent le premier contact entre votre entreprise et un client qui vous cherche sur Google. KOYOTEC, agence web à Ennasr, Tunis, conçoit et développe des sites internet sur mesure pour les entreprises, les commerces et les indépendants en Tunisie.
@@ -108,7 +121,7 @@ Oui. Nous analysons votre site actuel, gardons ce qui fonctionne, et mettons en 
 **Travaillez-vous uniquement à Tunis ?**
 Nous sommes basés à Ennasr, Tunis, et nous travaillons avec des clients dans toute la Tunisie et à l'étranger. La plupart des échanges peuvent se faire à distance.
 
-## Création de Logo et Identité Visuelle à Tunis
+## Création de logo et identité visuelle en Tunisie
 URL: https://www.koyotec.digital/creation-logo-identite-visuelle
 
 Avant de lire un mot, vos clients voient votre logo, vos couleurs et votre style. C'est souvent là que se joue la confiance. KOYOTEC, agence de branding à Ennasr, Tunis, crée des logos et des identités visuelles complètes pour les entreprises, les commerces et les marques personnelles en Tunisie.
@@ -159,6 +172,9 @@ Le nombre de pistes créatives est précisé dans le devis. Nous préférons pr�
 **Les fichiers sources m'appartiennent-ils ?**
 Oui. À la livraison, vous recevez les fichiers vectoriels et tous les formats utiles. La marque est à vous.
 
+**Comment protéger mon logo comme marque ?**
+À la livraison, vous recevez les fichiers vectoriels du logo et tous les formats utiles. Vous pouvez ensuite déposer la marque auprès de l'INNORPI en Tunisie, ou auprès de l'office des marques de votre pays. Selon l'INNORPI, la propriété d'une marque s'acquiert par l'enregistrement. Sur demande, l'INNORPI propose une recherche d'antériorité pour vérifier si la marque est disponible.
+
 **Combien de temps prend la création d'une identité visuelle ?**
 Cela dépend du périmètre et du rythme des validations. Le planning est indiqué dans le devis, étape par étape.
 
@@ -168,7 +184,7 @@ Oui. Une refonte peut garder les éléments que vos clients reconnaissent et cor
 **Créez-vous aussi le site web avec la nouvelle identité ?**
 Oui. Nous pouvons concevoir l'identité et le site en même temps, pour une marque cohérente du logo jusqu'à la dernière page du site.
 
-## Référencement SEO à Tunis | Agence SEO
+## Agence SEO Tunisie : audit, SEO technique et local
 URL: https://www.koyotec.digital/referencement-seo-tunis
 
 Quand un client cherche un service à Tunis, il clique presque toujours sur l'un des premiers résultats de Google. Le référencement naturel, ou SEO, consiste à rendre votre site assez clair, rapide et utile pour mériter ces places. KOYOTEC accompagne les entreprises tunisiennes sur leur SEO, du premier audit au suivi mois après mois.
@@ -227,10 +243,18 @@ Google Ads affiche des annonces payantes tant que vous payez. Le SEO travaille l
 **Faites-vous du SEO en arabe et en anglais ?**
 Oui. Nous travaillons les mots-clés et les pages dans la langue de vos clients, avec une structure multilingue correcte pour Google.
 
-## Création de Site E-commerce en Tunisie
+## Création de site e-commerce en Tunisie, devis 24 h
 URL: https://www.koyotec.digital/creation-site-e-commerce-tunisie
 
 Vendre en ligne en Tunisie a ses particularités : paiement à la livraison encore très répandu, paiement par carte en dinars, livraison dans tout le pays, clients qui commandent surtout depuis leur téléphone. KOYOTEC conçoit des boutiques en ligne sur mesure, pensées pour ce marché, pour les marques, les commerces et les artisans tunisiens.
+
+### Plateforme, CMS ou boutique sur mesure ?
+
+Il existe trois façons de créer une boutique en ligne, et chacune convient à un cas différent :
+- Une plateforme prête à l'emploi : la boutique est hébergée par le fournisseur, et vous la montez vous-même à partir d'un modèle. Elle convient pour démarrer avec un petit catalogue, si vous avez le temps de la gérer vous-même.
+- Un CMS e-commerce : un logiciel de boutique installé sur votre propre hébergement et complété par des extensions. Il convient quand vous voulez garder la main sur votre site et le faire évoluer.
+- Une boutique sur mesure : développée pour votre catalogue, vos modes de paiement et votre façon de vendre. Elle convient quand vos besoins sortent des cas prévus par les outils standard.
+Nous créons des boutiques sur mesure ; si une plateforme suffit pour votre projet, nous vous le disons. Par rapport à une boutique que vous montez vous-même, nous ajoutons un design dessiné pour votre marque, la mise en place du paiement et de la livraison, le référencement des catégories et des fiches produits, et la formation à la gestion de la boutique.
 
 ### Une boutique pensée pour vos clients
 
@@ -284,38 +308,71 @@ Oui. La boutique peut proposer plusieurs langues, plusieurs devises et un paieme
 **Mon site vitrine actuel peut-il devenir une boutique ?**
 Souvent, oui. Selon la technologie de votre site, nous ajoutons une boutique ou nous proposons une refonte complète, en conservant votre référencement.
 
-## Sous-traitance web en marque blanche, depuis Tunis
+## Sous-traitance développement web en marque blanche
 URL: https://www.koyotec.digital/sous-traitance-web
 
 Vous êtes une agence qui manque de bras sur un pic de projets, ou une entreprise qui veut un site sur mesure sans le budget d'une équipe locale ? KOYOTEC est une agence web installée à Ennasr, Tunis. Depuis 2022, nous avons livré plus de 50 projets, pour des clients en Tunisie, en France, en Allemagne et au Canada, et nous travaillons à distance avec des équipes en Europe, dans le Golfe et au-delà.
 
-### Pour les agences : la marque blanche
+### Pour les agences : sous-traitance de développement web en marque blanche
 
 Vous gardez la relation client, nous produisons. Maquettes, intégration, développement et SEO technique : nous livrons sous votre nom, sans contact direct avec votre client si vous le souhaitez.
 - un accord de confidentialité (NDA) signé avant tout échange de fichiers ou d'accès ;
 - aucune mention de KOYOTEC sur le site livré ;
 - nous nous adaptons à vos outils et à votre façon de travailler ;
 - un interlocuteur unique, du brief à la mise en ligne.
+Qui garde quoi, en clair :
+| | La règle |
+|---|---|
+| La relation avec votre client | Elle reste à vous : pas de contact direct de notre part, sauf si vous le souhaitez |
+| Le code source | Il est à vous |
+| Le nom de domaine | Il reste à votre nom |
+| Les fichiers, les accès et la documentation | Ils vous sont remis à la livraison |
+| Le crédit sur le site livré | Aucune mention de KOYOTEC |
+| Vos fichiers et vos accès | Nous n'y accédons qu'après la signature d'un NDA |
 
 ### Pour les entreprises : un site sur mesure, en direct
 
 Site vitrine, site d'entreprise, boutique en ligne ou plateforme : nous partons de votre activité, pas d'un thème acheté. Chaque site est rapide, lisible sur mobile et pensé pour Google dès la première ligne de code.
 Vous recevez un devis détaillé, ligne par ligne, sous 24 h. Le code et le nom de domaine restent à vous.
 
-### Pourquoi une équipe à Tunis
+### Pourquoi une équipe nearshore
 
 - Vos horaires : 0 à 1 h de décalage avec l'Europe, 2 à 3 h avec le Golfe. Les réunions et les mises en ligne se font pendant vos heures de bureau.
 - Votre langue : nous travaillons en français, en anglais et en arabe, et nous rédigeons vos contenus dans ces trois langues.
 - Votre budget : un coût inférieur à celui d'une équipe équivalente en Europe de l'Ouest ou dans le Golfe, avec les mêmes pratiques (Git, revue de code, recette sur plusieurs appareils).
-- Un seul partenaire : web, branding et SEO chez KOYOTEC, et cloud, DevOps et IA avec KOYOTEC Engineering si votre projet en a besoin.
+- Un seul partenaire : web, branding et SEO chez KOYOTEC ; cloud, IA et [DevOps nearshore](/engineering/nearshore/) avec KOYOTEC Engineering si votre projet en a besoin.
 
-### Ce que nous prenons en charge
+### Sous-traitance web : ce que nous prenons en charge
 
 - Design UI/UX : maquettes mobile et desktop, prototypes ;
 - Développement : sites sur mesure, intégration de vos maquettes, boutiques en ligne, plateformes ;
 - Identité visuelle : logo, charte graphique et déclinaisons ;
 - SEO : structure, SEO technique, données structurées, contenus, versions multilingues avec hreflang ;
 - Maintenance et évolutions après la mise en ligne.
+
+### Recruter, un freelance ou nous : comment choisir
+
+Trois façons d'ajouter des compétences web à votre équipe, comparées sur ce qui compte pour un projet :
+| | Recruter en interne | Un freelance | KOYOTEC |
+|---|---|---|---|
+| Quand c'est adapté | Un flux de projets régulier, et le temps de recruter | Une mission courte, dans une seule compétence | Un projet ou un pic de charge, en marque blanche ou en direct |
+| Compétences | Celles des personnes recrutées | Celles d'une personne | Design, développement, identité visuelle et SEO ; cloud, DevOps et IA avec KOYOTEC Engineering |
+| Coût | Des salaires, y compris entre deux projets | Selon la mission | Un prix fixe par projet, dans un devis détaillé sous 24 h |
+| Confidentialité | Votre équipe, vos règles | À convenir avec la personne | Un NDA signé avant tout échange, aucune mention de KOYOTEC en marque blanche |
+
+### Questions des agences
+
+**Allez-vous contacter mon client ?**
+Non, sauf si vous le souhaitez. Vous gardez la relation client, et nous livrons sous votre nom.
+
+**À qui appartiennent le code et le nom de domaine ?**
+À vous. Le domaine reste à votre nom, et les fichiers, les accès et la documentation vous sont remis à la livraison.
+
+**Pouvez-vous partir de nos maquettes ?**
+Oui. Nous intégrons vos maquettes, ou nous les concevons avec vous : maquettes mobile et desktop, et prototypes.
+
+**Pouvons-nous suivre l'avancement ?**
+Oui. Un environnement de préproduction est accessible à chaque étape, et les maquettes sont validées avec vous, et avec votre client si vous le souhaitez.
 
 ### Questions sur la sous-traitance web
 
@@ -405,7 +462,7 @@ Informations vérifiées sur les pages officielles d'AWS le 14 novembre 2026. Le
 
 ## Prix d'un site web en Tunisie en 2026 : combien coûte la création ?
 URL: https://www.koyotec.digital/blog/cout-creation-site-web-tunisie
-Date: 2026-11-18
+Date: 2026-12-02
 
 Chez KOYOTEC, la création d'un site web en Tunisie démarre à partir de 800 DT. Le prix final dépend surtout du type de site (vitrine, boutique en ligne, plateforme sur mesure), du nombre de pages, du niveau de design sur mesure, des fonctionnalités, des langues et des contenus à rédiger. Ce guide détaille chaque poste de coût, les frais à prévoir après la mise en ligne et la façon de lire un devis, pour comparer les offres sans mauvaise surprise.
 
@@ -608,6 +665,19 @@ Our team works from Ennasr, Tunis, with Tunisian and international companies, in
 - Languages: French, Arabic, English
 - Engineering: AI, cloud, DevOps, industrial IoT
 
+### How to choose a web agency
+
+Choose a web agency on what you can check before you sign, not on promises. Here are six simple criteria, and what we do for each.
+
+- An itemised quote, line by line: A single total doesn't let you compare two offers. Ask for the list of pages, features, languages and what is billed separately. Our quote is free, itemised and sent within 24 hours.
+- A clear starting price: A ballpark figure saves time on both sides. Our websites start from $500; the exact amount depends on your project and is set in the quote.
+- The domain in your name, the files handed over: The domain name should be registered in your name, and the files handed over to you. With us, the domain stays in your name, and your logo's source files are handed over at delivery.
+- Work you can open: Screenshots are not enough: open the websites, on your phone. We show our concepts online, labelled as concepts, and we have delivered 50+ projects since 2022.
+- SEO and mobile from the start: Structure, speed and the mobile version are SEO foundations: they are part of the build, not extras. Every site we deliver is built for Google from day one. And nobody can honestly guarantee the top spot.
+- Someone you can reach: You should know who runs your project and how to reach them. With us, one point of contact from brief to launch, by phone, email or WhatsApp.
+
+Compare several agencies on these criteria. To plan your budget, read our [website cost guide](/en/blog/website-design-cost-tunisia) and its list of red flags in a quote.
+
 ### Frequently asked questions
 
 **How much does a website cost?**
@@ -690,10 +760,10 @@ Yes. We review your current site, keep what works and set up clean redirects so 
 **Do you only work in Tunis?**
 We are based in Ennasr, Tunis, and work with clients across Tunisia and abroad. Most of the collaboration can happen remotely.
 
-## Logo and Brand Identity Design in Tunisia
+## Branding Agency in Tunisia: Logo & Brand Identity
 URL: https://www.koyotec.digital/en/logo-brand-identity-design
 
-Before reading a word, your customers see your logo, your colours and your style. That's often where trust is won. KOYOTEC, a branding agency in Ennasr, Tunis, creates logos and complete visual identities for companies, shops and personal brands in Tunisia and abroad.
+Before reading a word, your customers see your logo, your colours and your style. That's often where trust is won. KOYOTEC, a branding agency in Ennasr, Tunis, creates logos and complete visual identities for companies, shops and personal brands in Tunisia and abroad. We work with clients in Canada, France and Germany, and we take on [white-label work for agencies](/en/outsource-web-design).
 
 ### Logo or brand identity: what's the difference?
 
@@ -741,6 +811,9 @@ The number of creative routes is set out in the quote. We prefer to present a fe
 **Do I own the source files?**
 Yes. At delivery you receive the vector files and every useful format. The brand is yours.
 
+**How do I protect my logo as a trademark?**
+At delivery you receive the vector files of the logo and every useful format. You can then file the mark with INNORPI in Tunisia, or with your country's trademark office. According to INNORPI, ownership of a mark is acquired through registration. On request, INNORPI offers a prior-mark search to check whether a mark is available.
+
 **How long does a brand identity take?**
 It depends on the scope and how quickly decisions are made. The schedule is set out in the quote, step by step.
 
@@ -750,7 +823,7 @@ Yes. A rebrand can keep the elements your customers recognise and fix what no lo
 **Do you also build the website with the new identity?**
 Yes. We can design the identity and the website together, for a consistent brand from the logo to the last page of the site.
 
-## SEO Agency in Tunis, Tunisia | SEO Services
+## SEO Agency in Tunisia | Free Quote in 24 h
 URL: https://www.koyotec.digital/en/seo-agency-tunisia
 
 When customers search for a service in Tunis, they almost always click one of Google's first results. Search engine optimization, or SEO, means making your website clear, fast and useful enough to earn those places. KOYOTEC supports Tunisian businesses with their SEO, from the first audit to month-by-month follow-up.
@@ -809,10 +882,18 @@ Google Ads shows paid ads for as long as you pay. SEO works on the organic resul
 **Do you do SEO in Arabic and English?**
 Yes. We work on keywords and pages in your customers' language, with a correct multilingual structure for Google.
 
-## E-commerce Website Design in Tunisia
+## E-commerce Website Design in Tunisia | 24 h Quote
 URL: https://www.koyotec.digital/en/ecommerce-website-tunisia
 
 Selling online in Tunisia has its own specifics: cash on delivery is still widespread, card payment is in dinars, delivery covers the whole country, and customers mostly order from their phones. KOYOTEC designs custom online stores built for this market, for Tunisian brands, shops and makers.
+
+### Platform, CMS or custom store?
+
+There are three ways to build an online store, and each fits a different case:
+- A ready-made platform: the store is hosted by the provider, and you set it up yourself from a template. It fits a first store with a small catalogue, if you have time to run it yourself.
+- An e-commerce CMS: store software installed on your own hosting, extended with plugins. It fits if you want to keep control of your site and grow it over time.
+- A custom store: built for your catalogue, your payment methods and the way you sell. It fits when your needs go beyond what standard tools cover.
+We build custom stores; if a platform is enough for your project, we tell you so. Compared with a store you set up yourself, we add a design drawn for your brand, payment and delivery setup, SEO for categories and product pages, and training to run the store.
 
 ### A store designed for your customers
 
@@ -866,38 +947,71 @@ Yes. The store can offer several languages, currencies and international payment
 **Can my current showcase website become a store?**
 Often, yes. Depending on your site's technology, we add a store or propose a full redesign, keeping your search rankings.
 
-## Outsource Web Design & White Label Development
+## White Label Web Design & Outsource Web Development
 URL: https://www.koyotec.digital/en/outsource-web-design
 
 Are you an agency short of hands during a busy quarter, or a company that wants a custom website without the budget of a local team? KOYOTEC is a web agency based in Ennasr, Tunis. Since 2022 we have delivered 50+ projects, for clients in Tunisia, France, Germany and Canada, and we work remotely with teams in Europe, the Gulf and beyond.
 
-### For agencies: white label
+### For agencies: white label web design
 
 You keep the client relationship; we produce. Mock-ups, front-end, development and technical SEO, delivered under your name, with no direct contact with your client unless you want it.
 - an NDA signed before any files or access are shared;
 - no KOYOTEC credit on the delivered site;
 - we adapt to your tools and the way you work;
 - one point of contact from brief to launch.
+Who keeps what, in plain terms:
+| | The rule |
+|---|---|
+| The relationship with your client | It stays yours: no direct contact from us unless you want it |
+| The source code | It is yours |
+| The domain name | It stays in your name |
+| Files, access and documentation | Handed over to you at delivery |
+| Credit on the delivered site | No KOYOTEC credit |
+| Your files and access | We only get them once an NDA is signed |
 
 ### For companies: a custom website, direct
 
 Showcase site, company website, online store or platform: we start from your business, not from a bought theme. Every site is fast, readable on a phone and built for Google from the first line of code.
 Websites start from $500, and you get an itemised quote within 24 hours. The code and the domain stay yours.
 
-### Why a team in Tunis
+### Why a nearshore team
 
 - Your hours: 0 to 1 hour from Europe, 2 to 3 hours from the Gulf. Meetings and releases happen in your office hours.
 - Your language: we work in English, French and Arabic, and we write your content in all three.
 - Your budget: a lower cost than an equivalent team in Western Europe or the Gulf, with the same practices (Git, code review, testing on several devices).
-- One partner: web, branding and SEO at KOYOTEC; cloud, DevOps and AI with KOYOTEC Engineering when your project needs them.
+- One partner: web, branding and SEO at KOYOTEC; cloud, AI and [nearshore DevOps](/engineering/en/nearshore/) with KOYOTEC Engineering when your project needs them.
 
-### What we take on
+### Outsource web development: what we take on
 
 - UI/UX design: mobile and desktop mock-ups, prototypes;
 - Development: custom websites, front-end from your designs, online stores, platforms;
 - Brand identity: logo, brand guidelines and applications;
 - SEO: structure, technical SEO, structured data, content, multilingual versions with hreflang;
 - Maintenance and new features after launch.
+
+### Hiring, a freelancer or us: how to choose
+
+Three ways to add web skills to your team, compared on what matters for a project:
+| | Hiring in-house | A freelancer | KOYOTEC |
+|---|---|---|---|
+| When it fits | A steady flow of projects, and time to recruit | A short assignment in one skill | One project or a busy period, white label or direct |
+| Skills | Those of the people you hire | Those of one person | Design, development, brand identity and SEO; cloud, DevOps and AI with KOYOTEC Engineering |
+| Cost | Salaries, including between projects | Depends on the assignment | A fixed price per project, in an itemised quote within 24 h |
+| Confidentiality | Your team, your rules | To agree with the person | An NDA signed before any access, no KOYOTEC credit in white label |
+
+### Agency FAQ
+
+**Will you contact my client?**
+No, unless you want us to. You keep the client relationship, and we deliver under your name.
+
+**Who owns the code and the domain?**
+You do. The domain stays in your name, and files, access and documentation are handed over at delivery.
+
+**Can you build from our mock-ups?**
+Yes. We build the front-end from your designs, or design the mock-ups with you: mobile and desktop mock-ups and prototypes.
+
+**Can we follow the progress?**
+Yes. A staging site is open to you at every stage, and mock-ups are approved with you, and with your client if you wish.
 
 ### Outsourcing FAQ
 
@@ -987,7 +1101,7 @@ Information checked on AWS's official pages on 14 November 2026. Programs change
 
 ## Website Cost in Tunisia in 2026: How Much Does a Website Cost?
 URL: https://www.koyotec.digital/en/blog/website-design-cost-tunisia
-Date: 2026-11-18
+Date: 2026-12-02
 
 At KOYOTEC, websites in Tunisia start from $500. The final price depends mostly on the type of site (showcase, online store, custom platform), the number of pages, the level of custom design, the features, the languages and how much copy needs writing. This guide explains each cost item, the costs to plan for after launch and how to read a quote, so you can compare offers without surprises.
 
@@ -1089,6 +1203,15 @@ The timeline depends mostly on three things: the number of pages, the features a
 - Development: build, forms, admin, speed, technical SEO and testing on several devices.
 - Launch and follow-up: domain, hosting, Search Console, training, then support.
 We give you a detailed schedule with the quote, step by step, and keep it updated during the project. The best way to move fast: prepare your copy, photos and approvals in advance.
+
+### Buying a website from abroad
+
+We also work with clients outside Tunisia, in Canada, France and Germany. Websites start from $500, and you get an itemised quote within 24 hours, as for any project.
+- Hours: 0 to 1 hour from Europe, 2 to 3 hours from the Gulf.
+- Languages: we work in English, French and Arabic.
+- Agencies: white label is welcome. We sign an NDA before any files or access are shared, and KOYOTEC is not credited on the delivered site.
+- Ownership: the domain stays in your name.
+See how we work with companies and agencies abroad on our [outsourced web design](/en/outsource-web-design) page.
 
 ### Get a free quote for your website
 

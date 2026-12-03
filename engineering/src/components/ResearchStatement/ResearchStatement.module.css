@@ -54,8 +54,11 @@
   padding-top: 1rem;
 }
 
-.stat h2 {
+/* a figure, styled like the heading it used to be (h2 weight and tracking) */
+.value {
   font-size: clamp(2.2rem, 1.2rem + 2.6vw, 4.2rem);
+  font-weight: 450;
+  letter-spacing: -0.025em;
   line-height: 1;
   white-space: nowrap;
 }

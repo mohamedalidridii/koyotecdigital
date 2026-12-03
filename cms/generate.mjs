@@ -50,7 +50,7 @@ const AI_CASES = [
   "vlm-document-extraction", "text-to-sql-agent", "legacy-modernization", "soc-triage-agent", "supply-chain-radar",
 ];
 const DEVOPS_CASES = ["oncall-copilot", "predictive-autoscaling", "iac-security-review", "self-healing-ci", "idp-scaffolder", "gpu-cost-optimization"];
-const ENGINEERING_ROUTES = ["", "expertise", "cloud", "cloud/consultant-aws-tunisie", "cloud/migration-cloud-tunisie", "cloud/consultant-aws-france", "medalydridi", "systems", "ai", ...AI_CASES.map((s) => `ai/${s}`), "devops", ...DEVOPS_CASES.map((s) => `devops/${s}`), "work", "studio", "engagements", "nearshore", "cloud-costs", "cloud-costs/nat-instance", "cloud-costs/kubernetes-gpu", "devops-trends-2027", "architecture", "contact"];
+const ENGINEERING_ROUTES = ["", "expertise", "cloud", "cloud/consultant-aws-tunisie", "cloud/migration-cloud-tunisie", "cloud/consultant-aws-france", "medalydridi", "systems", "ai", ...AI_CASES.map((s) => `ai/${s}`), "devops", ...DEVOPS_CASES.map((s) => `devops/${s}`), "work", "studio", "engagements", "nearshore", "cloud-costs", "cloud-costs/nat-instance", "cloud-costs/aws-cost-audit", "cloud-costs/kubernetes-gpu", "devops-trends-2027", "architecture", "contact"];
 const full = (k) => (k === "engineering" || k === "architecture" ? " data-barba-prevent" : "");
 
 // ---------- escaping and light markup ----------
@@ -65,7 +65,7 @@ const rich = (s) =>
   esc(s).replace(/\[([^\]]+)\]\(((?:https:\/\/|\/)[^)\s]+)\)/g, (_, label, href) =>
     href.startsWith("/") ? `<a href="${href}">${label}</a>` : `<a href="${href}" target="_blank" rel="noopener">${label}</a>`);
 
-// body text: blank line = new paragraph, lines starting with "- " = bullet list
+// body text: blank line = new paragraph, lines starting with "- " = bullet list, lines starting with "|" = table
 function bodyHtml(text) {
   return String(text)
     .split(/\n\s*\n/)
@@ -76,9 +76,26 @@ function bodyHtml(text) {
       if (lines.every((l) => l.startsWith("- "))) {
         return `<ul>${lines.map((l) => `<li>${rich(l.slice(2))}</li>`).join("")}</ul>`;
       }
+      if (lines.every((l) => l.startsWith("|"))) return tableHtml(lines);
       return `<p>${lines.map(rich).join("<br />")}</p>`;
     })
     .join("\n      ");
+}
+
+// a "| a | b |" block: the first row heads the columns (a "|---|" row under it is skipped) and the first cell
+// of every other row heads that row. Each cell carries its column name, so css/lift.css can stack a wide
+// table on a phone (label above each answer) instead of making the page scroll sideways.
+function tableHtml(lines) {
+  const cells = (line) => line.replace(/^\||\|$/g, "").split("|").map((x) => x.trim());
+  const [head, ...rows] = lines.filter((l) => !/^[|\s:-]+$/.test(l)).map(cells);
+  const th = (x, scope) => (x ? `<th scope="${scope}">${rich(x)}</th>` : "<td></td>");
+  const td = (x, j) => `<td${head[j] ? ` data-label="${esc(head[j])}"` : ""}>${rich(x)}</td>`;
+  return `<div class="table-wrap"><table class="cols-${head.length}">
+        <thead><tr>${head.map((x) => th(x, "col")).join("")}</tr></thead>
+        <tbody>
+${rows.map(([first, ...rest]) => `          <tr>${th(first, "row")}${rest.map((x, j) => td(x, j + 1)).join("")}</tr>`).join("\n")}
+        </tbody>
+      </table></div>`;
 }
 
 // JSON inside <script>: neutralise sequences that could close the tag
@@ -157,7 +174,8 @@ export function generate(root = ROOT, content = loadContent(root), { write = tru
       "@id": SITE + "/#organization",
       name: G.name,
       alternateName: G.tagline,
-      description: t.home.desc,
+      // the entity's own description; home.desc is the home page's search snippet and changes more often
+      description: t.home.org_desc || t.home.desc,
       url: SITE + "/",
       logo: SITE + "/site-icon.png",
       image: SITE + G.ogImage,
@@ -254,7 +272,9 @@ ${G.analytics?.id ? `    <script defer src="${esc(G.analytics.src)}" data-websit
   // ---------- 2026-11 redesign (LIFT): the first screen of a page ----------
   // kicker (relevance) · H1 (the value; its text is unchanged) · one-line lede · one solid button + one text
   // link (clarity) · price and reply line (urgency, anxiety) · proof facts · a real piece of work in its own
-  // column, never behind the text
+  // column, never behind the text. The proof list comes before the picture in the page, so on a phone it stays
+  // in the first screen, above the picture; on wide screens css/lift.css keeps the picture beside the text
+  // and runs the proof under both (2 Dec 2026)
   const btn = (href, label, extra = "", cls = "btn-ink") =>
     `<a class="${cls}" href="${esc(href)}"${extra}><span>${esc(label)}</span><span class="btn-arrow" aria-hidden="true">→</span></a>`;
   const workFigure = (lang, p, place = "hero") => {
@@ -276,9 +296,19 @@ ${G.analytics?.id ? `    <script defer src="${esc(G.analytics.src)}" data-websit
             ${sub ? `<p class="lift-lede">${esc(sub)}</p>` : ""}
             ${cta || secondary ? `<div class="lift-actions">${cta ? btn(cta[0], cta[1], (cta[2] || "") + " data-focus") : ""}${secondary ? link(secondary[0], secondary[1], secondary[2] || "") : ""}</div>` : ""}
             ${note ? `<p class="lift-note">${esc(note)}</p>` : ""}
-          </div>${visual ? `
-          <div class="lift-visual">${visual}</div>` : ""}${proof.length ? `
-          <ul class="lift-proof">${proof.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+          </div>${proof.length ? `
+          <ul class="lift-proof">${proof.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${visual ? `
+          <div class="lift-visual">${visual}</div>` : ""}
+        </div>
+      </section>`;
+
+  // "En bref" / "At a glance": the page's key facts in one card under the hero (the outsourcing pages)
+  const factsCard = (h, items) => `      <section class="facts-card" aria-labelledby="facts-card-h">
+        <div class="shell">
+          <h2 class="facts-h" id="facts-card-h">${esc(h)}</h2>
+          <dl class="facts-list">
+${items.map(([k, v]) => `            <div data-line><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("\n")}
+          </dl>
         </div>
       </section>`;
 
@@ -303,15 +333,15 @@ ${G.analytics?.id ? `    <script defer src="${esc(G.analytics.src)}" data-websit
   }
 
   // mobile sticky bar (css/sections.css): last in the body, so keyboard and screen-reader users meet the page first
-  function mBar(lang) {
+  function mBar(lang, contact = PATHS.contact[idx(lang)]) {
     const ui = site[lang].ui;
     return `  <nav class="m-bar" aria-label="${esc(ui.mbar_label)}">
-    <a class="m-bar-quote" href="${PATHS.contact[idx(lang)]}"${ev("quote-cta", "sticky")}>${esc(ui.nav_cta)}</a>
+    <a class="m-bar-quote" href="${esc(contact)}"${ev("quote-cta", "sticky")}>${esc(ui.nav_cta)}</a>
     <a class="m-bar-wa" href="${esc(waUrl(lang))}"${WA_OUT}${ev("whatsapp", "sticky")}>${WA_ICON}<span>${esc(ui.wa_short)}</span></a>
   </nav>`;
   }
 
-  function nav(lang, page, switchTo) {
+  function nav(lang, page, switchTo, contact = PATHS.contact[idx(lang)]) {
     const ui = site[lang].ui; const i = idx(lang);
     const other = lang === "fr" ? "en" : "fr";
     const sw = switchTo || PATHS[page][idx(other)];
@@ -338,7 +368,7 @@ ${G.analytics?.id ? `    <script defer src="${esc(G.analytics.src)}" data-websit
       <div class="nav-right">
         <a class="lang" href="${esc(sw)}" hreflang="${other}" lang="${other}">${other.toUpperCase()}</a>
         <a class="nav-founder" href="${PATHS.founder[i]}" data-magnetic${page === "founder" ? ' aria-current="page"' : ""} aria-label="${esc(site[lang].founder.h1)} · ${esc(site[lang].founder.chip_hover)}"><img src="/founder/avatar.webp" alt="${esc(site[lang].founder.h1)}" width="28" height="28" /><span class="nav-founder-label" aria-hidden="true"><span>${esc(site[lang].founder.chip)}</span><span>${esc(site[lang].founder.chip_hover)} →</span></span><i class="nav-founder-dot" aria-hidden="true"></i></a>
-        <a class="nav-cta" href="${PATHS.contact[i]}" data-magnetic${ev("quote-cta", "nav")}><span>${esc(ui.nav_cta)}</span>${GLYPH.arrow}</a>
+        <a class="nav-cta" href="${esc(contact)}" data-magnetic${ev("quote-cta", "nav")}><span>${esc(ui.nav_cta)}</span>${GLYPH.arrow}</a>
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label" data-open="${esc(ui.menu)}" data-close="${esc(ui.close)}">${esc(ui.menu)}</span></button>
       </div>
     </header>
@@ -430,14 +460,15 @@ ${Object.keys(LANDINGS).filter((k) => t[k]).map((k) => `            <a href="${P
     return stripFx(pageHtml(args));
   }
 
-  function pageHtml({ head, lang, ns, pageKey, switchTo, main }) {
+  // `contact`: where this page's quote buttons go (default /contact; a page can preset a need with ?topic=)
+  function pageHtml({ head, lang, ns, pageKey, switchTo, main, contact }) {
     return `${head}
 
 <body>
 ${chrome(lang)}
   <div data-barba="wrapper">
   <div class="page" data-barba="container" data-barba-namespace="${ns}">
-${nav(lang, pageKey, switchTo)}
+${nav(lang, pageKey, switchTo, contact)}
 
     <main id="main">
 ${main}
@@ -446,7 +477,7 @@ ${main}
 ${footer(lang, pageKey)}
   </div>
   </div>
-${mBar(lang)}
+${mBar(lang, contact)}
 
   <script type="module" src="/scripts/main.js"></script>
 </body>
@@ -471,24 +502,34 @@ ${steps.map(([a, b], n) => `            <li class="row" data-line><span class="r
       </section>`;
 
   const faqRows = (items) => items.map(([q, a], n) => `            <details data-line><summary><span class="row-num">${pad(n + 1)}</span><span class="faq-q">${esc(q)}</span><i aria-hidden="true"></i></summary><div class="faq-a"><p>${esc(a)}</p></div></details>`).join("\n");
-  const faqSection = (h, items) => `      <section class="table-sec faq" id="faq" data-gl="constellation" data-gl-dim="0.3">
+  const faqSection = (h, items, id = "faq") => `      <section class="table-sec faq" id="${id}" data-gl="constellation" data-gl-dim="0.3">
         <div class="shell">
-          ${sectionHead(h, items.length, "faq-h")}
+          ${sectionHead(h, items.length, `${id}-h`)}
           <div class="faq-list">
 ${faqRows(items)}
           </div>
         </div>
       </section>`;
+  // home: how to choose a web agency, on criteria a reader can check before signing, each with what we do
+  const chooseSection = (x) => `      <section class="table-sec choose" id="choose" aria-labelledby="choose-h">
+        <div class="shell">
+          ${sectionHead(x.h, x.items.length, "choose-h")}
+          <p class="choose-lead">${rich(x.lead)}</p>
+          <ol class="rows">
+${x.items.map(([a, b], n) => `            <li class="row" data-line><span class="row-num">${pad(n + 1)}</span><h3 class="row-title">${esc(a)}</h3><p class="row-text">${rich(b)}</p></li>`).join("\n")}
+          </ol>${x.outro ? `
+          <p class="choose-outro">${rich(x.outro)}</p>` : ""}
+        </div>
+      </section>`;
   const faqLd = (items) => ({ "@type": "FAQPage", mainEntity: items.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
 
-  const ctaSection = (lang, { kicker, h, giant, button, topic = "" }) => {
-    const i = idx(lang);
+  const ctaSection = (lang, { kicker, h, giant, button, topic = "", href = PATHS.contact[idx(lang)] }) => {
     return `      <section class="cta" id="contact-cta" data-gl="orbit" data-gl-dim="0.45">
         <div class="shell">
           <p class="cta-kicker">${esc(kicker || h)}</p>
-          <a class="cta-giant" href="${PATHS.contact[i]}" data-cursor="${CURSOR[lang].write}"${ev("quote-cta", "cta-giant")}><span class="cta-word">${esc(giant || h)}</span></a>
+          <a class="cta-giant" href="${esc(href)}" data-cursor="${CURSOR[lang].write}"${ev("quote-cta", "cta-giant")}><span class="cta-word">${esc(giant || h)}</span></a>
           <div class="cta-links">
-            ${link(PATHS.contact[i], button, ev("quote-cta", "cta"))}
+            ${link(href, button, ev("quote-cta", "cta"))}
             ${link(waUrl(lang, topic), site[lang].ui.wa_label, WA_OUT + ev("whatsapp", "cta"))}
             ${link("tel:" + G.phone, G.phoneDisplay, ev("phone", "cta"))}
           </div>
@@ -679,7 +720,7 @@ ${h.facts.map(([k, v]) => `              <div data-line><dt>${esc(k)}</dt><dd>${
       </section>
 
 ${processSection(lang, h.process_h, h.process)}
-
+${h.choose ? `\n${chooseSection(h.choose)}\n` : ""}
 ${faqSection(h.faq_h, h.faq)}
 
       <section class="cta home-pick" id="contact-cta" aria-labelledby="pick-h">
@@ -738,49 +779,66 @@ ${ctaSection(lang, { h: s.cta_h, button: s.cta })}`;
   function landing(lang, key) {
     const l = site[lang][key]; const ui = site[lang].ui; const i = idx(lang); const c = CURSOR[lang];
     const own = PATHS[key][i];
-    const body = l.sections.map(([h, t]) => `          <h2>${esc(h)}</h2>\n          ${bodyHtml(t)}`).join("\n");
+    const other = lang === "fr" ? "en" : "fr";
+    // a page can send its quote buttons to the form with a need already picked (the outsourcing pages:
+    // /contact?topic=agency); scripts/sections/common.js checks the chip with that data-topic
+    const contact = PATHS.contact[i] + (l.contact_topic ? `?topic=${encodeURIComponent(l.contact_topic)}` : "");
+    // the Engineering site is a separate app: links to it load the page for real
+    const body = l.sections.map(([h, t]) => `          <h2>${esc(h)}</h2>\n          ${bodyHtml(t)}`).join("\n")
+      .replace(/<a href="(\/engineering\/[^"]*)"/g, '<a href="$1" data-barba-prevent');
     const pieces = l.examples.map((slug) => art.find((p) => p.slug === slug)).filter(Boolean);
-    const examples = pieces.map((p, n) => `            <li data-line><a class="svc-row" href="/art-de-la-difference/${p.slug}/" target="_blank" rel="noopener" data-barba-prevent data-track="concept-open" data-track-project="${esc(p.slug)}" data-track-place="service-examples" data-cursor="${c.enter}"><span class="svc-num">${pad(n + 1)}</span><span class="svc-name">${esc(p.client)}</span><span class="svc-desc">${esc(p[lang].sector)} · ${esc(p[lang].line)}</span></a></li>`).join("\n");
+    // concepts as pictures where the work is judged by eye (the logo pages: examples_view "grid"), else as text
+    // rows; both still labelled as concepts. A string, not a boolean: the CMS only accepts text, lists and objects
+    const examples = l.examples_view === "grid"
+      ? `          <div class="work-grid work-grid-all work-grid-thumbs">
+${pieces.map((p) => `            ${workFigure(lang, p, "service-examples")}`).join("\n")}
+          </div>`
+      : `          <ol class="svc-list">
+${pieces.map((p, n) => `            <li data-line><a class="svc-row" href="/art-de-la-difference/${p.slug}/" target="_blank" rel="noopener" data-barba-prevent data-track="concept-open" data-track-project="${esc(p.slug)}" data-track-place="service-examples" data-cursor="${c.enter}"><span class="svc-num">${pad(n + 1)}</span><span class="svc-name">${esc(p.client)}</span><span class="svc-desc">${esc(p[lang].sector)} · ${esc(p[lang].line)}</span></a></li>`).join("\n")}
+          </ol>`;
     const others = Object.keys(LANDINGS).filter((k) => k !== key && site[lang][k]).map((k) => [PATHS[k][i], site[lang][k].label]);
     const posts = l.posts.map((id) => blog[lang].find((a) => a.id === id)).filter(Boolean).map((a) => [artPath(lang, a), a.title]);
-    const related = [...others, ...posts, [PATHS.services[i], ui.nav.services], [PATHS.art[i], ui.nav.art]]
-      .map(([href, label]) => `              <li data-line>${link(href, label)}</li>`).join("\n");
+    // "read next": the other service pages and the linked articles, unless the page lists its own route keys
+    // ("twin" = the same page in the other language). The outsourcing pages, written for clients abroad, point
+    // away from the Tunisia-local service pages
+    const relatedItems = l.related
+      ? l.related.map((k) => (k === "twin" ? [PATHS[key][idx(other)], l.twin_label, ` hreflang="${other}"`] : [k === "contact" ? contact : PATHS[k][i], ui.nav[k]]))
+      : [...others, ...posts, [PATHS.services[i], ui.nav.services], [PATHS.art[i], ui.nav.art]];
+    const related = relatedItems.map(([href, label, extra = ""]) => `              <li data-line>${link(href, label, extra)}</li>`).join("\n");
     const ld = graph(
       org(lang),
       {
         "@type": "Service", name: l.h1, serviceType: l.label, description: l.desc, url: SITE + own, inLanguage: lang,
         provider: { "@id": SITE + "/#organization" }, areaServed: (l.area || ["Tunisia"]).map((name) => ({ "@type": "Country", name })),
       },
-      faqLd(l.faq),
+      faqLd([...(l.faq_agency || []), ...l.faq]),
       crumbs([ui.nav.home, url("home", lang)], [ui.nav.services, url("services", lang)], [l.label, SITE + own]),
     );
     const main = `${liftHero({
       kicker: l.label,
       h1: l.h1,
       sub: l.sub,
-      cta: [PATHS.contact[i], l.cta, ev("quote-cta", "hero")],
+      cta: [contact, l.cta, ev("quote-cta", "hero")],
       secondary: ["#examples", l.examples_h],
       note: l.hero_note || ui.hero_note,
-      proof: site[lang].home.doors.proof,
+      proof: [...ui.proof, ...(l.proof_extra || [])],
       visual: workFigure(lang, piece(HERO_PIECE[key]) || pieces[0]),
     })}
-
+${l.facts ? `\n${factsCard(l.facts_h, l.facts)}\n` : ""}
       <section class="landing-copy" data-gl="off">
         <div class="article-body">
-          <p class="article-intro">${esc(l.intro)}</p>
+          <p class="article-intro">${rich(l.intro)}</p>
 ${body}
         </div>
       </section>
-
+${l.faq_agency ? `\n${faqSection(l.faq_agency_h, l.faq_agency, "faq-agency")}\n` : ""}
 ${processSection(lang, l.process_h, l.process)}
 
       <section class="services-home" id="examples" data-gl="constellation" data-gl-dim="0.22">
         <div class="shell">
           ${sectionHead(l.examples_h, pieces.length, "examples-h")}
           <p class="hero-sub" data-line>${esc(l.examples_lead)}</p>
-          <ol class="svc-list">
 ${examples}
-          </ol>
           <p class="svc-more">${link(PATHS.art[i], ui.nav.art)}</p>
         </div>
       </section>
@@ -789,17 +847,17 @@ ${faqSection(l.faq_h, l.faq)}
 
       <section class="table-sec" id="related" aria-labelledby="related-h">
         <div class="shell">
-          ${sectionHead(l.related_h, others.length + posts.length + 2, "related-h")}
+          ${sectionHead(l.related_h, relatedItems.length, "related-h")}
           <ul class="link-list">
 ${related}
           </ul>
         </div>
       </section>
 
-${ctaSection(lang, { h: l.cta_h, button: l.cta, topic: l.label })}`;
+${ctaSection(lang, { h: l.cta_h, button: l.cta, topic: l.label, href: contact })}`;
     // pages written for clients abroad default to English for searchers in other languages
     const head = headTag({ lang, title: l.title, desc: l.desc, canon: own, altFr: PATHS[key][0], altEn: PATHS[key][1], xDefault: EN_DEFAULT.has(key) ? PATHS[key][1] : null, ld });
-    return page({ head, lang, ns: "services", pageKey: "services", switchTo: PATHS[key][idx(lang === "fr" ? "en" : "fr")], main });
+    return page({ head, lang, ns: "services", pageKey: "services", switchTo: PATHS[key][idx(other)], main, contact });
   }
 
   // the founder's page: a dark, cinematic portrait driven by scripts/sections/founder.js
@@ -921,6 +979,8 @@ ${ctaSection(lang, { h: f.cta_h, button: f.cta })}`;
   function contact(lang) {
     const c = site[lang].contact; const h = site[lang].home;
     const types = h.cards.map(([a]) => `<label class="chip"><input type="checkbox" name="type" value="${esc(a)}" /><span>${esc(a)}</span></label>`).join("")
+      // outsourcing / white label: already checked when the visitor comes from /contact?topic=agency
+      + `<label class="chip"><input type="checkbox" name="type" value="${esc(c.f_outsource)}" data-topic="agency" /><span>${esc(c.f_outsource)}</span></label>`
       + `<label class="chip chip-art"><input type="checkbox" name="type" value="${esc(c.f_art)}" /><span><i class="chip-dot" aria-hidden="true"></i>${esc(c.f_art)}</span></label>`
       + `<label class="chip"><input type="checkbox" name="type" value="${esc(c.f_other)}" data-other /><span>${esc(c.f_other)}</span></label>`;
     // the form comes before the address block in the DOM, so keyboard and screen-reader users reach it first;
@@ -928,13 +988,14 @@ ${ctaSection(lang, { h: f.cta_h, button: f.cta })}`;
     const main = `${liftHero({ kicker: c.love, h1: c.h1, sub: c.sub, note: c.f_note, cls: "contact" })}
       <section class="contact-body">
         <div class="shell contact-grid">
-          <form class="contact-form" action="${esc(G.formEndpoint)}" method="post" data-endpoint="${esc(G.formEndpoint)}" data-lang="${lang}" data-email="${esc(G.email)}" data-wa="${esc(waUrl(lang))}" data-done="${esc(c.f_done)}" data-error="${esc(c.f_error)}" data-sending="${esc(c.f_sending)}">
+          <form class="contact-form" action="${esc(G.formEndpoint)}" method="post" data-endpoint="${esc(G.formEndpoint)}" data-lang="${lang}" data-email="${esc(G.email)}" data-wa="${esc(waUrl(lang))}" data-done="${esc(c.f_done)}" data-error="${esc(c.f_error)}" data-sending="${esc(c.f_sending)}" data-nda-tag="${esc(c.f_nda_tag)}">
             <h2 class="form-h">${esc(c.form_h)}</h2>
             <label class="field" data-line><span>${esc(c.f_name)}</span><input name="name" autocomplete="name" required /></label>
             <label class="field" data-line><span>${esc(c.f_email)}</span><input name="email" type="email" autocomplete="email" required /></label>
             <fieldset class="chips" data-line><legend>${esc(c.f_type)}</legend>${types}</fieldset>
             <label class="field other-field" data-line hidden><span>${esc(c.f_other_label)}</span><input name="other" maxlength="200" /></label>
             <label class="field" data-line><span>${esc(c.f_msg)}</span><textarea name="message" rows="4" required></textarea></label>
+            <label class="consent" data-line><input type="checkbox" name="nda" value="yes" /><span class="consent-box" aria-hidden="true"><svg viewBox="0 0 40 40"><path pathLength="1" d="M9 21l7 7 15-16" /></svg></span><span>${esc(c.f_nda)}</span></label>
             <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <div class="form-foot">
               <button class="send" type="submit" data-cursor="${CURSOR[lang].write}"><span>${esc(c.f_send)}</span> ${GLYPH.arrow}</button>
@@ -1283,6 +1344,21 @@ ${rows}
     return page({ head, lang, ns: "blog", pageKey: "blog", main });
   }
 
+  // "2 décembre 2026" / "2 December 2026"
+  const longDate = (lang, iso) =>
+    new Intl.DateTimeFormat(lang === "fr" ? "fr-FR" : "en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}T00:00:00Z`));
+  // price guides: the short answer right under the headline (starting price, reply time, the proof row) and one
+  // real button to the form, tracked like every other quote button. It sits after </header>, in its own section:
+  // the automatic funnel-click (scripts/sections/common.js funnelPlace) reads any header as "nav"
+  const answerBox = (lang, x) => `        <section class="answer-wrap shell" id="guide-answer" aria-labelledby="guide-answer-h">
+          <div class="answer-box">
+            <p class="lift-kicker" id="guide-answer-h"><i aria-hidden="true"></i>${esc(x.kicker)}</p>
+            <p class="answer-text">${esc(x.text)}</p>
+            <ul class="lift-proof">${site[lang].ui.proof.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
+            <div class="lift-actions">${btn(PATHS.contact[idx(lang)], x.button, ev("quote-cta", "guide-answer"))}</div>
+          </div>
+        </section>`;
+
   // landing pages that list this article among their related posts
   const landingsFor = (lang, a) =>
     Object.keys(LANDINGS).filter((k) => site[lang][k]?.posts.includes(a.id)).map((k) => [PATHS[k][idx(lang)], site[lang][k].label]);
@@ -1315,8 +1391,9 @@ ${rows}
         <header class="article-head shell">
           <nav class="crumbs" aria-label="Breadcrumb"><a href="${PATHS.home[i]}">${esc(b.home)}</a>, <a href="${PATHS.blog[i]}">Blog</a></nav>
           <h1 class="article-title" data-split>${esc(a.h1)}</h1>
-          <p class="meta" data-line><time datetime="${esc(a.date)}">${esc(a.date)}</time><span>${esc(b.by)}</span></p>
-        </header>
+          <p class="meta" data-line><time datetime="${esc(a.date)}">${esc(a.date)}</time>${a.updated ? `<span>${esc(b.updated)} <time datetime="${esc(a.updated)}">${esc(longDate(lang, a.updated))}</time></span>` : ""}<span>${esc(b.by)}</span></p>
+        </header>${a.answer ? `
+${answerBox(lang, a.answer)}` : ""}
         <div class="article-body">
           <p class="article-intro">${esc(a.intro)}</p>
 ${bodyTracked}
@@ -1402,10 +1479,12 @@ ${bodyTracked}
   const ENG_LLMS = {
     fr: [
       ["/engineering/cloud/", "Cloud Tunisie & France", "Consultant AWS en Tunisie, migration cloud et équipe AWS nearshore pour la France, expliqués simplement."],
+      ["/engineering/cloud-costs/aws-cost-audit/", "Audit des coûts AWS", "Audit des coûts AWS en 2 semaines, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Prix fixe."],
       ["/engineering/medalydridi/", "Med Ali Dridi, fondateur", "Fondateur de KOYOTEC, ingénieur cloud et DevOps, stratège business IA et cloud : parcours, conférences et profils."],
     ],
     en: [
       ["/engineering/en/cloud/", "Cloud in Tunisia & France", "AWS consulting, cloud migration in Tunisia and a nearshore AWS team for France, explained plainly."],
+      ["/engineering/en/cloud-costs/aws-cost-audit/", "AWS cost optimization audit", "A 2-week AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access, fixed price."],
       ["/engineering/en/medalydridi/", "Med Ali Dridi, founder", "Founder of KOYOTEC, cloud & DevOps engineer and AI/cloud business strategist: path, talks and public profiles."],
     ],
   };
@@ -1447,7 +1526,7 @@ ${bodyTracked}
     };
     return [
       `# ${G.name}`, "",
-      `> ${plain(e.home.desc)}`, "",
+      `> ${plain(e.home.org_desc || e.home.desc)}`, "",
       plain(e.home.lead), "",
       ...facts.map((x) => `- ${x}`), "",
       `Full text of the main pages: ${SITE}/llms-full.txt`, "",
@@ -1458,8 +1537,9 @@ ${bodyTracked}
 
   function llmsFull() {
     const facts = (t) => (t.home.facts ? [`### ${plain(t.home.facts_h)}`, "", ...t.home.facts.map(([k, v]) => `- ${plain(k)}: ${plain(v)}`), ""] : []);
+    const choose = (x) => (x ? [`### ${plain(x.h)}`, "", plain(x.lead), "", ...x.items.map(([a, b]) => `- ${plain(a)}: ${plain(b)}`), "", ...(x.outro ? [plain(x.outro), ""] : [])] : []);
     const qa = (items) => items.map(([q, a]) => `**${plain(q)}**\n${plain(a)}`).join("\n\n");
-    const out = [`# ${G.name}: full text`, "", `> ${plain(site.en.home.desc)}`, ""];
+    const out = [`# ${G.name}: full text`, "", `> ${plain(site.en.home.org_desc || site.en.home.desc)}`, ""];
     for (const lang of LANGS) {
       const t = site[lang];
       out.push(
@@ -1467,6 +1547,7 @@ ${bodyTracked}
         plain(t.home.lead), "", ...t.home.about.map(plain).flatMap((p) => [p, ""]),
         ...t.home.points.map(([a, b]) => `- ${plain(a)}: ${plain(b)}`), "",
         ...facts(t),
+        ...choose(t.home.choose),
         `### ${plain(t.home.faq_h)}`, "", qa(t.home.faq), "",
       );
       for (const k of landingKeys(lang)) {
@@ -1475,6 +1556,7 @@ ${bodyTracked}
           `## ${shortTitle(l.title)}`, `URL: ${url(k, lang)}`, "",
           plain(l.intro), "",
           ...l.sections.flatMap(([h, b]) => [`### ${plain(h)}`, "", plain(b), ""]),
+          ...(l.faq_agency ? [`### ${plain(l.faq_agency_h)}`, "", qa(l.faq_agency), ""] : []),
           `### ${plain(l.faq_h)}`, "", qa(l.faq), "",
         );
       }

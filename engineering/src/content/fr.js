@@ -5,6 +5,7 @@ import frFounder from "./founder.fr";
 import frNatInstance from "./natInstance.fr";
 import frDevopsTrends from "./devopsTrends.fr";
 import frGpuCosts from "./gpuCosts.fr";
+import frCostAudit from "./costAudit.fr";
 
 const fr = {
   lang: "fr",
@@ -21,26 +22,27 @@ const fr = {
       studio: "Le studio | Koyotec Engineering",
       engagements: "Modes d’engagement | Koyotec Engineering",
       contact: "Nous contacter | Koyotec Engineering",
-      nearshore: "DevOps & Cloud nearshore en Tunisie | Koyotec",
+      nearshore: "Audit DevOps & cloud nearshore en 2 semaines | Koyotec",
       "cloud": "Cloud Tunisie et France : ingénieur cloud AWS | Koyotec",
       "cloud/consultant-aws-tunisie": "Consultant AWS en Tunisie · Ingénieur cloud | Koyotec",
       "cloud/migration-cloud-tunisie": "Migration cloud en Tunisie vers AWS | Koyotec",
-      "cloud/consultant-aws-france": "Consultant cloud AWS en France, nearshore | Koyotec",
+      "cloud/consultant-aws-france": "Consultant AWS nearshore pour la France | Koyotec",
       medalydridi: "Med Ali Dridi, fondateur et stratège cloud & IA | Koyotec",
       "cloud-costs": "Coûts AWS : NAT, inter-zones, Spot | Koyotec",
       "cloud-costs/nat-instance": "NAT Gateway ou instance NAT : le vrai coût par Région AWS",
       "cloud-costs/kubernetes-gpu": "Coûts GPU sur Kubernetes : MIG, time-slicing et DRA",
+      "cloud-costs/aws-cost-audit": "Audit des coûts AWS en 2 semaines | Koyotec",
       "devops-trends-2027": "Tendances DevOps 2027–2028 : 6 changements à préparer",
       architecture: "Architecture cloud de référence en 3D | Koyotec",
     },
     descriptions: {
       expertise:
-        "Cinq disciplines, une seule équipe : IA et RAG, cloud et Kubernetes, DevOps et SRE, cybersécurité, data et BI. Comment nous bâtissons des systèmes durables.",
+        "Cinq disciplines, une équipe : IA et RAG, cloud et Kubernetes, DevOps et SRE, cybersécurité, data et BI. Comment nous bâtissons des systèmes durables.",
       systems:
         "Ce que nous construisons et exploitons : assistants IA, plateformes cloud, CI/CD et observabilité, data et IoT industriel, de l’audit à la production.",
-      ai: "Études de cas IA : assistants RAG, agents, extraction de documents et évaluation, avec le contexte, l’architecture, les résultats et le plan de livraison.",
+      ai: "Cas IA illustratifs : assistants RAG, agents, extraction de documents et évaluation, avec le contexte, l’architecture et le plan de livraison.",
       devops:
-        "Études de cas DevOps : copilote d’astreinte, CI/CD auto-réparant, autoscaling prédictif, coûts GPU et plateforme développeur, avec architecture et résultats.",
+        "Cas DevOps illustratifs : copilote d’astreinte, CI/CD auto-réparant, autoscaling prédictif, coûts GPU et plateforme développeur, avec leur architecture.",
       work: "Solutions types : assistant RAG, migration cloud, CI/CD sur Kubernetes, audit de sécurité et tableaux BI. Des modèles que nous adaptons à votre stack.",
       studio:
         "Découvrez le studio Koyotec Engineering à Tunis : notre façon de travailler, ce qui compte pour nous et les ingénieurs que nous recherchons.",
@@ -58,8 +60,10 @@ const fr = {
         "Tendances DevOps 2027–2028, dates et sources : coûts GPU sur Kubernetes (DRA), identité, TLS post-quantique, CEL, eBPF, informatique confidentielle.",
       "cloud-costs/nat-instance":
         "NAT Gateways en dev et staging ou instance NAT t4g.nano : prix vérifiés pour 5 Régions AWS, exemple chiffré, calculateur et pièges à éviter.",
+      "cloud-costs/aws-cost-audit":
+        "Audit des coûts AWS en 2 semaines, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Prix fixe.",
       nearshore:
-        "Une équipe DevOps et cloud nearshore à Tunis, pour des entreprises partout dans le monde : Europe, Golfe, Asie, Afrique. Audit de deux semaines à prix fixe.",
+        "Une équipe DevOps et cloud nearshore à Tunis, pour des entreprises partout dans le monde : Europe, Golfe, Asie, Afrique. Audit de 2 semaines à prix fixe.",
       "cloud":
         "Cloud en Tunisie, en France et partout dans le monde : nous concevons, migrons et sécurisons votre infrastructure AWS, expliquée simplement.",
       "cloud/consultant-aws-tunisie":
@@ -123,6 +127,7 @@ const fr = {
     "/cloud-costs": "Coûts cloud",
     "/cloud-costs/nat-instance": "Instance NAT",
     "/cloud-costs/kubernetes-gpu": "Coûts GPU",
+    "/cloud-costs/aws-cost-audit": "Audit des coûts AWS",
     "/devops-trends-2027": "Tendances DevOps 2027–2028",
     "/contact": "Parlons-en",
   },
@@ -142,6 +147,9 @@ const fr = {
     aboutHeader: ["Qui nous sommes", "Le pôle technique"],
     about:
       "Koyotec Engineering est le pôle technique de Koyotec. Nous concevons, déployons et sécurisons les systèmes qui font tourner une entreprise : modèles d’IA, infrastructures cloud, chaînes de livraison, données et tableaux de bord.",
+    // lien vers la page nearshore avec les mots que l’on cherche ([libellé](/route), affiché par RichText)
+    aboutMore:
+      "Nous travaillons en équipe [DevOps nearshore](/nearshore) pour des entreprises partout dans le monde : de 0 à 1 heure de décalage avec l’Europe, de 2 à 3 heures avec le Golfe, en français, en anglais ou en arabe.",
   },
 
   focus: [
@@ -211,7 +219,14 @@ const fr = {
       subtitle: "ou instance NAT",
       description: "Ce que coûtent les NAT Gateways dans chaque compte de dev et de staging, ce que coûte une petite instance NAT, et quand ne pas changer. Prix pour cinq Régions AWS.",
     },
+    "cloud-costs/aws-cost-audit": {
+      title: "Audit des coûts AWS,",
+      subtitle: "en 2 semaines",
+      description: "À partir de votre propre Cost and Usage Report : une liste priorisée d’économies, avec pour chacune l’effort, le risque et le montant mensuel attendu.",
+    },
+    // le H1 dit la même chose que la balise title ; le lieu va dans le surtitre
     nearshore: {
+      kicker: "Depuis Tunis · 0–1 h de l’Europe, 2–3 h du Golfe",
       title: "Audit DevOps & cloud",
       subtitle: "nearshore, en 2 semaines",
       description: "Une équipe DevOps et cloud à Tunis, pour des entreprises partout dans le monde. On commence par un audit de deux semaines, à prix fixe.",
@@ -323,7 +338,7 @@ const fr = {
       "Revue de votre cloud, de vos pipelines CI/CD, de la sécurité, des coûts et de la supervision, en accès lecture seule.",
       "Un rapport priorisé : risques, gains rapides, économies estimées et feuille de route sur 90 jours.",
       "Une restitution à votre équipe. Le rapport vous appartient, sans engagement pour la suite.",
-      "Prix fixe, annoncé avant de commencer : devis sous 24 h ouvrées.",
+      "Prix fixe, annoncé avant de commencer : réponse sous 24 h ouvrées, puis proposition sous 48 h ouvrées après un appel gratuit de 30 minutes.",
     ],
     cta: "Demander l’audit",
     wa: "Ou écrire sur WhatsApp",
@@ -358,6 +373,32 @@ const fr = {
       copy: "Une présentation à votre équipe, le rapport vous reste. Vous exécutez le plan vous-mêmes, ou avec nous, en projet ou en accompagnement mensuel. Sans engagement.",
     },
   ],
+
+  // ligne de preuves sous le titre (LIFT anxiété) : faits confirmés par le fondateur ou déjà publiés, et le fondateur
+  trustRow: {
+    label: "Preuves",
+    items: ["Partenaire AWS enregistré", "50+ projets depuis 2022", "38 startups accompagnées avec la Westerwelle Foundation", "Clients KOYOTEC en France, en Allemagne et au Canada"],
+    founder: "Fondée en 2022 par Med Ali Dridi, double ingénieur en informatique et en électromécanique.",
+    founderLink: "Le fondateur",
+  },
+
+  // page nearshore : comment l’équipe travaille avec la vôtre après l’audit (modes d’engagement, horaires, données)
+  nearshoreTeam: {
+    header: ["Équipe DevOps nearshore", "Après l’audit"],
+    title: "Comment notre équipe DevOps nearshore travaille avec la vôtre",
+    intro: "L’audit est la première étape. Ensuite, vous choisissez comment nous travaillons ensemble, et la date de démarrage est fixée avec vous dans la proposition.",
+    modelsTitle: "Les façons de travailler ensemble",
+    embedded: "Ou un ingénieur DevOps dédié, intégré à votre équipe, dans vos outils et vos réunions : Slack ou Teams, Jira, GitHub ou GitLab.",
+    costLink: "Vous voulez seulement réduire votre facture AWS ? Découvrez notre [audit des coûts AWS](/cloud-costs/aws-cost-audit).",
+    hoursTitle: "Proches de vos horaires",
+    hoursCopy: "De 0 à 1 heure de décalage avec l’Europe, de 2 à 3 heures avec le Golfe : vos réunions et vos mises en production se font pendant vos heures de bureau.",
+    dataTitle: "Vos données restent dans votre Région",
+    data: [
+      "Vos données restent dans votre Région cloud : nos ingénieurs y travaillent à distance, avec des accès contrôlés et tracés.",
+      "Un accord de confidentialité avant tout accès, sur des comptes nominatifs avec authentification multifacteur.",
+      "Un accord de traitement des données avec les clauses contractuelles types si des données personnelles sont concernées.",
+    ],
+  },
 
   cloudCostsFaq: {
     header: ["FAQ / 03", "Coûts cloud"],
@@ -396,6 +437,20 @@ const fr = {
     header: ["FAQ / 02", "Nearshore"],
     title: "Travailler avec nous à distance",
     items: [
+      {
+        question: "Qu’est-ce que le DevOps nearshore ?",
+        answer: [
+          "Le DevOps nearshore, c’est travailler avec une équipe DevOps proche de vous : dans votre fuseau horaire ou un fuseau voisin, souvent dans une langue commune, qui intervient à distance sur votre infrastructure cloud, vos chaînes CI/CD et votre supervision pendant vos heures de bureau.",
+          "Notre équipe à Tunis a de 0 à 1 heure de décalage avec l’Europe, de 2 à 3 heures avec le Golfe.",
+        ],
+      },
+      {
+        question: "Nearshore ou offshore ?",
+        answer: [
+          "L’offshore, c’est une équipe éloignée, souvent sur un autre continent : en général un fort décalage horaire, des appels tôt le matin ou tard le soir, et des réponses qui peuvent attendre le lendemain. Le nearshore, c’est une équipe proche de votre fuseau horaire : la plupart de vos heures de travail se recouvrent.",
+          "Si votre équipe et la nôtre doivent échanger chaque jour, pour un incident, une mise en production ou une revue de code, des horaires communs simplifient ces échanges. Pour une tâche entièrement spécifiée, avec peu d’allers-retours, un décalage plus grand peut convenir.",
+        ],
+      },
       {
         question: "Pourquoi une équipe en Tunisie ?",
         answer: [
@@ -443,7 +498,7 @@ const fr = {
       { label: "Disciplines", value: "05" },
       { label: "Étapes de méthode", value: "04" },
       { label: "Clouds publics", value: "03" },
-      { label: "Langues de travail", value: "02" },
+      { label: "Langues de travail", value: "03" },
     ],
   },
 
@@ -557,7 +612,7 @@ const fr = {
         ],
         stack: ["Python", "LangChain", "PostgreSQL + pgvector", "LLM open source ou API", "Docker"],
         timeline: "6 à 10 semaines",
-        more: { href: "/ai", label: "Voir nos 12 études de cas IA" },
+        more: { href: "/ai", label: "Voir nos 12 cas IA illustratifs" },
         visual: {
           files: ["contrats.pdf", "rh_2025.docx", "procedures.pdf", "factures.xlsx", "emails.mbox", "wiki.html"],
           clusters: ["Contrats", "RH", "Procédures", "Factures", "E-mails", "Wiki"],
@@ -589,7 +644,7 @@ const fr = {
         ],
         stack: ["GitHub Actions", "GitLab CI", "Docker", "Kubernetes", "Terraform", "Prometheus", "Grafana"],
         timeline: "4 à 8 semaines",
-        more: { href: "/devops", label: "Voir nos 6 études de cas DevOps" },
+        more: { href: "/devops", label: "Voir nos 6 cas DevOps illustratifs" },
         visual: {
           nodes: ["Commit", "Build", "Tests", "Sécurité", "Image", "Registre", "Staging", "Production", "Supervision"],
           logs: [
@@ -2118,6 +2173,7 @@ const fr = {
   ...frNatInstance,
   ...frDevopsTrends,
   ...frGpuCosts,
+  ...frCostAudit,
 };
 
 export default fr;

@@ -20,6 +20,10 @@ export const CLOUD_COSTS = {
     ctaCopy: "In two weeks, we audit your AWS account (network, compute, storage, data) and hand you a prioritised list of savings with the effort each one takes.",
     ctaAudit: "Request a cloud cost audit",
     ctaTalk: "Talk to an engineer",
+    // under the closing call to action: the audit's own page (hub and NAT guide) and the nearshore team (hub only)
+    ctaAuditPage: "What the audit covers and how access works",
+    ctaNearshore: "Then, if you want, our [nearshore DevOps](/nearshore) team makes the changes with you, as a project or monthly support.",
+    heroAuditPage: "How the AWS cost audit works",
     // what this page is, in plain words, right after the hero: many visitors arrive from a social post without context
     about: {
       kicker: "About this page",
@@ -166,6 +170,9 @@ export const CLOUD_COSTS = {
     ctaCopy: "En deux semaines, nous auditons votre compte AWS (réseau, calcul, stockage, données) et vous remettons une liste priorisée d'économies, avec l'effort que chacune demande.",
     ctaAudit: "Demander un audit des coûts cloud",
     ctaTalk: "Parler à un ingénieur",
+    ctaAuditPage: "Ce que couvre l'audit et comment se passent les accès",
+    ctaNearshore: "Ensuite, si vous le souhaitez, notre équipe [DevOps nearshore](/nearshore) fait les changements avec vous, en projet ou en accompagnement mensuel.",
+    heroAuditPage: "Comment se passe l'audit des coûts AWS",
     // ce qu'est cette page, en mots simples, juste après le titre : beaucoup de visiteurs arrivent d'un post sans contexte
     about: {
       kicker: "À propos de cette page",
@@ -186,7 +193,7 @@ export const CLOUD_COSTS = {
     jump: { "s3-nat": "S3 via NAT", "cross-az": "Trafic inter-zones", "spot-ebs": "Spot pour le batch", dynamodb: "DynamoDB : clé chaude", "nat-instance": "NAT en dev et staging" },
     moreLabel: "NAT Gateway ou instance NAT : coût par Région, guide complet",
     scenarioCta: "Vérifier mon compte AWS",
-    stickyCta: "Demander un audit cloud",
+    stickyCta: "Demander un audit des coûts cloud",
     heroJump: "Les cinq réglages de cette page",
     scenarios: [
       {

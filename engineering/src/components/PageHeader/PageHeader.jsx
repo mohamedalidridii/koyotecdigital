@@ -21,6 +21,7 @@ export default function PageHeader({
   secondary = null, // { href, label, event, place }: a quieter text link
   reassure = null, // e.g. "Fixed price · reply within 24 business hours"
   proof = null, // short facts shown as a row under the hero
+  trust = null, // a proof block (e.g. <TrustRow />) under the reassurance line, next to the action
   aside = null, // an explanatory visual or a spec list, in its own column
   tone = "red", // "red" | "paper" | "dark"
   compact = false,
@@ -82,6 +83,7 @@ export default function PageHeader({
             </div>
           ) : null}
           {reassure ? <p className={`mono sm ${styles.reassure}`}>{reassure}</p> : null}
+          {trust}
         </div>
         {aside ? <div className={styles.aside}>{aside}</div> : null}
         {proof?.length ? (

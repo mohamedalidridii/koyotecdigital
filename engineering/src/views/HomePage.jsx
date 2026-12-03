@@ -15,6 +15,7 @@ import FocusAreas from "@/components/FocusAreas";
 import CloudCallout from "@/components/CloudCallout";
 import AuditCta from "@/components/AuditCta";
 import ProcessSteps from "@/components/ProcessSteps";
+import RichText from "@/components/RichText";
 
 // LIFT page structure: value + one action + proof in the first screen (the audit timeline explains the
 // offer beside it), then who we are, what we build, how we work, and the offer sheet.
@@ -59,6 +60,9 @@ export default function Home() {
             <Copy>
               <h4>{t.home.about}</h4>
             </Copy>
+            <p className={styles.aboutMore}>
+              <RichText text={t.home.aboutMore} />
+            </p>
           </div>
         </div>
       </section>

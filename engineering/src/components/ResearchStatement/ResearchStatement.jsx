@@ -32,7 +32,7 @@ export default function ResearchStatement({ k = "researchStatement" }) {
                     <p className="mono sm">{label}</p>
                   </Copy>
                   <Copy type="chars">
-                    <h2>{value}</h2>
+                    <p className={styles.value}>{value}</p>
                   </Copy>
                 </div>
               ))}

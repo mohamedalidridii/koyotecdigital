@@ -74,32 +74,38 @@ const CLOUD_TYPE = {
 };
 
 export function cloudSchema({ lang, key, route, title, description }) {
-  const url = pageUrl(lang, route);
   const crumbs = [
-    { name: "Koyotec Engineering", item: pageUrl(lang, "/") },
-    { name: "Cloud", item: pageUrl(lang, "/cloud") },
+    { name: "Koyotec Engineering", route: "/" },
+    { name: "Cloud", route: "/cloud" },
   ];
-  if (route !== "/cloud") crumbs.push({ name: title, item: url });
+  if (route !== "/cloud") crumbs.push({ name: title, route });
+  return serviceSchema({ lang, route, name: title, serviceType: CLOUD_TYPE[key], description, areaServed: CLOUD_AREA[key], crumbs });
+}
+
+// any service page (cloud pages, nearshore audit, AWS cost audit): the Service offered by the organisation, the
+// WebPage written by the founder, and its breadcrumb trail; crumbs = [{ name, route }] from the Engineering home down
+export function serviceSchema({ lang, route, name, serviceType, description, areaServed, crumbs }) {
+  const url = pageUrl(lang, route);
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Service",
         "@id": `${url}#service`,
-        name: title,
-        serviceType: CLOUD_TYPE[key],
+        name,
+        serviceType,
         description,
         url,
         inLanguage: lang,
         provider: { "@id": ORG_ID },
         brand: { "@id": ORG_ID },
-        areaServed: CLOUD_AREA[key].map((name) => ({ "@type": "Place", name })),
+        areaServed: areaServed.map((place) => ({ "@type": "Place", name: place })),
       },
       {
         "@type": "WebPage",
         "@id": `${url}#webpage`,
         url,
-        name: title,
+        name,
         description,
         inLanguage: lang,
         isPartOf: { "@id": `${SITE}/#website` },
@@ -110,7 +116,7 @@ export function cloudSchema({ lang, key, route, title, description }) {
       {
         "@type": "BreadcrumbList",
         "@id": `${url}#breadcrumb`,
-        itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: c.item })),
+        itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: pageUrl(lang, c.route) })),
       },
     ],
   };

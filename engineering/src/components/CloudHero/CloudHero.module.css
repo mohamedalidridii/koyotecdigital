@@ -82,6 +82,17 @@
   margin-top: 2.25rem;
 }
 
+/* reply time and proof row under the buttons (pages with heroTrust) */
+.facts {
+  max-width: 34em;
+  color: #2c2c2a;
+}
+
+.reply {
+  margin-top: 1rem;
+  color: #4d4d4a;
+}
+
 .visual {
   position: relative;
   height: min(78svh, 760px);

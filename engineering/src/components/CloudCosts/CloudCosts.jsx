@@ -6,7 +6,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { FiArrowRight } from "react-icons/fi";
 
+import RichText from "@/components/RichText";
+
 import { useLang } from "@/lib/useLang";
+import { COST_AUDIT_ROUTE } from "@/lib/offers";
 import { CLOUD_COSTS } from "@/content/cloudCosts";
 import { PRICES, PRICES_CHECKED, NAT_PRICES_CHECKED, REGIONS, SOURCES, SCENARIO_SOURCES, natInstanceCosts } from "@/content/cloudPrices";
 
@@ -268,6 +271,11 @@ export default function CloudCosts({ only } = {}) {
         <div className={styles.cta} id="audit" ref={auditRef}>
           <h3>{c.ctaTitle}</h3>
           <p>{c.ctaCopy}</p>
+          {only ? null : (
+            <p className={styles.ctaMore}>
+              <RichText text={c.ctaNearshore} />
+            </p>
+          )}
           <div className={styles.ctaButtons}>
             <Link className={styles.ctaPrimary} href={contact} data-track="cost-audit-cta" data-track-place="bottom" data-track-region={region}>
               <span>{c.ctaAudit}</span>
@@ -278,6 +286,9 @@ export default function CloudCosts({ only } = {}) {
               <FiArrowRight aria-hidden="true" />
             </Link>
           </div>
+          <Link className={styles.ctaPage} href={href(COST_AUDIT_ROUTE)} data-track="cost-more" data-track-place={only ? "nat-to-audit" : "audit-page-hub"}>
+            {c.ctaAuditPage} <span aria-hidden="true">→</span>
+          </Link>
         </div>
 
         <div className={styles.footnotes}>

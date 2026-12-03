@@ -13,6 +13,8 @@ const cloudEn = {
       ctaAudit: "Request an audit",
       ctaWhatsapp: "Message us on WhatsApp",
       whatsappText: "Hello KOYOTEC, I would like to talk about my cloud project.",
+      // reply promise under the hero buttons (the 24 h and 48 h already promised in the audit offer and FAQ)
+      heroReply: "Reply within 24 business hours · free 30-minute call · proposal within 48 business hours",
       scroll: "Scroll",
       sceneLabel: "Decorative animation",
       relatedTitle: "More cloud pages",
@@ -48,7 +50,7 @@ const cloudEn = {
         { route: "/cloud-costs", label: "AWS cost calculator", copy: "Five defaults that inflate an AWS bill, priced with real Region prices." },
         { route: "/architecture", label: "A cloud platform in 3D", copy: "Explore, layer by layer, infrastructure like the one we build." },
         { route: "/cloud-costs/nat-instance", label: "NAT Gateway vs NAT instance", copy: "We compare NAT Gateway and NAT instance costs by Region." },
-        { route: "/devops", label: "DevOps case studies", copy: "Autoscaling, CI/CD, on-call: context, architecture and results." },
+        { route: "/devops", label: "Illustrative DevOps cases", copy: "Autoscaling, CI/CD and on-call, with context and architecture." },
       ],
       partner: "KOYOTEC is a registered AWS Partner.",
       founder: {
@@ -160,6 +162,7 @@ const cloudEn = {
           paras: [
             "AWS runs data centres in Regions all over the world. We put your data in the Region that fits your customers and your regulator: Paris or Frankfurt for Europe, Bahrain or the UAE for the Gulf, Singapore for Asia, N. Virginia for North America.",
             "Our engineers work from Tunis with controlled, logged access. Your data does not move to Tunisia. If the law requires data to stay in a country with no AWS Region, Tunisia included, we use a local host or a hybrid setup. Our job is to tell you honestly where to put it, then build it.",
+            "Day to day, we work with you as a [nearshore DevOps](/nearshore) team: 0 to 1 hour from Europe, 2 to 3 hours from the Gulf, close to your working hours.",
           ],
           diagram: "data",
         },
@@ -262,12 +265,15 @@ const cloudEn = {
         subtitle: "from Tunis, on your hours",
         lead: "We work with companies in France and worldwide like an in-house team: close working hours, your language, the same tools. The difference shows on the invoice, not in the quality.",
         clocks: { paris: "Paris", tunis: "Tunis", note: "Live time" },
+        // first screen: the reply time under the buttons, then the proof row (LIFT urgency and anxiety)
+        heroTrust: true,
         explain: {
           header: ["01", "Nearshore, plainly"],
           title: "Nearshore means a team close by, not a team far away.",
           paras: [
             "Offshore means working with a team on the other side of the world: time differences, 6 a.m. calls, misunderstandings. Nearshore means working with a team close by, in your time zone and your language.",
             "Tunis is about two hours' flight from Paris, with no time difference in winter and one hour in summer. We work the same hours as you, in French or English, with the same tools as your team.",
+            "Our [nearshore DevOps](/nearshore) offer starts with a fixed-price, two-week audit, so you can judge on evidence.",
           ],
           diagram: "nearshore",
         },
@@ -278,7 +284,7 @@ const cloudEn = {
             { title: "Migration to AWS Paris", copy: "Your applications moved to the AWS Paris Region, your data stays in France." },
             { title: "Extra hands for your team", copy: "We join your rituals (Slack, Jira, code reviews) like team members." },
             { title: "Kubernetes platform", copy: "One shared foundation to deploy all your applications the same way." },
-            { title: "A smaller AWS bill", copy: "An audit priced from your real bill, then the fixes written in code." },
+            { title: "A smaller AWS bill", copy: "An audit priced from your real bill, then the fixes written in code.", link: { route: "/cloud-costs/aws-cost-audit", label: "How the AWS cost audit works" } },
             { title: "Security and compliance", copy: "Access, encryption, logs and backups, aligned with your GDPR requirements." },
             { title: "Documentation and handover", copy: "Everything is documented so your team stays autonomous. You never depend on us." },
           ],
