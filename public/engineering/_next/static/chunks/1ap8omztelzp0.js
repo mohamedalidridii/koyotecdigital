@@ -1,4 +1,4 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,55796,e=>{"use strict";var t=e.i(35045),o=e.i(18546);let a=new t.Color("#0d0d0d"),r=new t.Color("#ff0000"),i=new t.Color("#8c8c88"),n=`
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,55796,e=>{"use strict";var t=e.i(35045),o=e.i(18546);let a=new t.Color("#0d0d0d"),r=new t.Color("#003d74"),i=new t.Color("#8c8c88"),n=`
   attribute vec3 posB;
   attribute vec3 aColor;
   attribute float aOffset;

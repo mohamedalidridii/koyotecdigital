@@ -16,12 +16,12 @@
   --fg: #f3f1ec;
   --dim: rgba(243, 241, 236, 0.55);
   --line: rgba(243, 241, 236, 0.16);
-  --accent: #ff0000;
+  --accent: #7f9bff;
   --chip: rgba(243, 241, 236, 0.08);
 }
 .chapter[data-theme="devops"],
 .indexRow[data-theme="devops"] {
-  --bg: #f3f1ec;
+  --bg: #ffffff;
   --fg: #0d0d0d;
   --accent: #0b7a43; /* deep enough for green text on paper (4.8:1) */
 }
@@ -34,15 +34,15 @@
   --accent: #79d0ff;
   --chip: rgba(121, 208, 255, 0.1);
 }
-/* black on pure red is 4.9:1: on this chapter nothing is dimmed or tinted, or it would drop under 4.5:1 */
+/* white on the navy of this chapter is 17:1 */
 .chapter[data-theme="security"],
 .indexRow[data-theme="security"] {
-  --bg: #ff0000;
-  --fg: #0d0d0d;
-  --dim: #0d0d0d;
-  --line: rgba(13, 13, 13, 0.28);
-  --accent: #0d0d0d;
-  --chip: transparent;
+  --bg: #003d74;
+  --fg: #ffffff;
+  --dim: rgba(255, 255, 255, 0.78);
+  --line: rgba(255, 255, 255, 0.28);
+  --accent: #7f9bff;
+  --chip: rgba(255, 255, 255, 0.08);
 }
 .chapter[data-theme="data"],
 .indexRow[data-theme="data"] {
@@ -502,7 +502,7 @@
 }
 .railBar span {
   --fill: 0;
-  background: #ff0000;
+  background: #7f9bff;
   transform: scaleX(var(--fill));
   transform-origin: left;
 }

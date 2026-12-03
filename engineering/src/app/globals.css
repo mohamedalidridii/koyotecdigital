@@ -1,11 +1,13 @@
-/* KOYOTEC Engineering: Swiss red + mono. Text never sits on a picture or an animation; red is the brand
+/* KOYOTEC Engineering: navy + mono (red only on call-to-action buttons). Text never sits on a picture or an animation; the accent was the brand
    field and the signal colour, deep enough (#d50000) for WCAG AA everywhere: white text on it 5.5:1,
    red text on paper 4.9:1. On black, red text uses the lighter --red-on-dark (5:1). */
 :root {
   --base-100: #ffffff;
-  --base-200: #f3f1ec;
-  --base-300: #d50000;
-  --red-on-dark: #ff5a50;
+  --base-200: #ffffff; /* page background: white */
+  --hairline: #e6e6e3; /* the soft grey for dashes and quiet fills */
+  --base-300: #003d74; /* navy: the accent (was Swiss red) */
+  --cta: #d50000; /* red is kept for call-to-action buttons only */
+  --red-on-dark: #7f9bff; /* the accent on black: a light blue */
   --base-400: #0d0d0d;
   --base-500: #000;
   --muted: #4a4a4a; /* 7.8:1 on paper */

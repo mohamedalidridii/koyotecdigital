@@ -197,7 +197,7 @@ export default function GraphScene({ progress, content, reduced, near }) {
       const pGeo = new THREE.BufferGeometry();
       pGeo.setAttribute("position", new THREE.BufferAttribute(pp, 3));
       pGeo.setDrawRange(0, 0);
-      const pMat = new THREE.LineBasicMaterial({ color: 0xff0000, transparent: true, opacity: 1 });
+      const pMat = new THREE.LineBasicMaterial({ color: 0x7f9bff, transparent: true, opacity: 1 });
       group.add(new THREE.LineSegments(pGeo, pMat));
 
       const host = hostRef.current;

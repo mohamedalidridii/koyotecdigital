@@ -61,8 +61,8 @@
   color: #f3f1ec;
 }
 .ai .clusterTag[data-hit] {
-  border-color: #ff0000;
-  background: #ff0000;
+  border-color: #7f9bff;
+  background: #7f9bff;
 }
 .bubble {
   left: 1.5rem;
@@ -81,7 +81,7 @@
   right: 1.5rem;
   bottom: 1.5rem;
   max-width: min(24rem, 74%);
-  border: 1px solid #ff0000;
+  border: 1px solid #7f9bff;
   background: rgba(13, 13, 13, 0.9);
   color: #f3f1ec;
 }
@@ -93,7 +93,7 @@
 }
 .sources span {
   padding: 0.25rem 0.45rem;
-  background: #ff0000;
+  background: #7f9bff;
   color: #f3f1ec;
   font-family: var(--font-google-sans-code), monospace;
   font-size: 0.68rem;
@@ -248,7 +248,7 @@
   bottom: 1.5rem;
   width: min(17rem, 42%);
   background: #0d0d0d;
-  color: #ff0000;
+  color: #7f9bff;
 }
 .reportRow {
   display: grid;
@@ -263,12 +263,12 @@
 .reportBar {
   grid-column: 1 / -1;
   height: 3px;
-  background: rgba(255, 0, 0, 0.25);
+  background: rgba(127, 155, 255, 0.25);
 }
 .reportBar i {
   display: block;
   height: 100%;
-  background: #ff0000;
+  background: #7f9bff;
   transform-origin: left;
 }
 .log {
@@ -277,7 +277,7 @@
   width: min(20rem, 44%);
   padding: 0.75rem 0.9rem;
   background: #0d0d0d;
-  color: #ff0000;
+  color: #7f9bff;
   font-family: var(--font-google-sans-code), monospace;
   font-size: 0.7rem;
   line-height: 1.6;

@@ -42,12 +42,12 @@
 }
 
 :root {
-  --paper: #f3f1ec;
-  --paper-2: #e8e5de;
+  --paper: #ffffff;
+  --paper-2: #f1f1ef;
   --ink: #0d0d0d;
   --ink-dim: #5f5d58;
   --line: rgba(13, 13, 13, 0.18);
-  --brand-red: #ff0000; /* only ever used for the square in the logo */
+  --brand-red: #ff0000; /* the square in the logo, and call-to-action buttons */
 
   --f-serif: "Instrument Serif", "Serif Fallback", serif;
   --f-mono: "Google Sans Code", ui-monospace, "SFMono-Regular", Menlo, monospace;

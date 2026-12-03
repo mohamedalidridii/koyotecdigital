@@ -40,7 +40,7 @@
 }
 
 .primary {
-  background-color: var(--base-300);
+  background-color: var(--cta);
   color: var(--base-100);
 }
 
@@ -54,17 +54,18 @@
 }
 
 .secondary:hover {
-  background-color: var(--base-300);
+  background-color: var(--cta);
 }
 
+/* the call-to-action on a navy or black field: red like every other call-to-action */
 .light {
-  background-color: var(--base-100);
-  color: var(--base-400);
+  background-color: var(--cta);
+  color: var(--base-100);
 }
 
 .light:hover {
-  background-color: var(--base-400);
-  color: var(--base-100);
+  background-color: var(--base-100);
+  color: var(--cta);
 }
 
 .dark {
@@ -73,7 +74,7 @@
 }
 
 .dark:hover {
-  background-color: var(--base-300);
+  background-color: var(--cta);
 }
 
 .outline {

@@ -12,7 +12,7 @@ import { band, follow } from "../lib";
 import { useLang } from "@/lib/useLang";
 
 const BLUE = "#2b4cff";
-const RED = "#ff0000";
+const RED = "#7f9bff";
 const INK = "#0d0d0d";
 const SALES = [0.32, 0.38, 0.35, 0.46, 0.44, 0.52, 0.58, 0.55, 0.66, 0.71, 0.69, 0.82];
 const BARS = [0.92, 0.4, 0.66, 0.52];

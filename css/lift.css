@@ -3,7 +3,8 @@
    one solid ink button per screen; red only in the logo and in the Engineering door (its own look). */
 
 :root {
-  --eng-red: #d50000; /* the Engineering site's red: white text on it 5.5:1 */
+  --eng-red: #d50000; /* the Engineering site's red: now only for call-to-action buttons; white text on it 5.5:1 */
+  --eng-navy: #003d74; /* the Engineering blue */
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
 }
 
@@ -39,6 +40,15 @@
 .btn-light:hover {
   background: var(--ink);
   color: #fff;
+}
+/* the call-to-action on the navy Engineering door is the one red surface */
+.door-eng .btn-light {
+  background: var(--eng-red);
+  color: #fff;
+}
+.door-eng .btn-light:hover {
+  background: #fff;
+  color: var(--eng-red);
 }
 
 /* ---------- the LIFT hero ---------- */
@@ -218,7 +228,7 @@
   color: var(--ink);
 }
 .door-eng {
-  background: var(--eng-red);
+  background: var(--eng-navy);
   color: #fff;
 }
 .door-eng .lift-kicker {
@@ -318,7 +328,7 @@
   padding-left: 0.6rem;
 }
 .pick-eng {
-  color: var(--eng-red);
+  color: var(--eng-navy);
 }
 .home-pick .cta-links {
   justify-content: flex-start;

@@ -128,7 +128,7 @@ function setup({ THREE, renderer, scene: screen }, { store, blocksPerLayer, mobi
   const packPos = new Float32Array(PACK * 3);
   const packGeo = new THREE.BufferGeometry();
   packGeo.setAttribute("position", new THREE.BufferAttribute(packPos, 3).setUsage(THREE.DynamicDrawUsage));
-  const packMat = new THREE.PointsMaterial({ color: 0xff0000, size: mobile ? 0.34 : 0.28, sizeAttenuation: true });
+  const packMat = new THREE.PointsMaterial({ color: 0x003d74, size: mobile ? 0.34 : 0.28, sizeAttenuation: true });
   const pack = new THREE.Points(packGeo, packMat);
   world.add(pack);
 

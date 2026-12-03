@@ -216,7 +216,7 @@
 
 .nodeYou i {
   background: var(--base-300);
-  box-shadow: 0 0 0 6px rgba(255, 0, 0, 0.14);
+  box-shadow: 0 0 0 6px rgba(0, 61, 116, 0.14);
   animation: pulse 2s ease-in-out infinite;
 }
 
@@ -231,7 +231,7 @@
 
 @keyframes pulse {
   50% {
-    box-shadow: 0 0 0 12px rgba(255, 0, 0, 0);
+    box-shadow: 0 0 0 12px rgba(0, 61, 116, 0);
   }
 }
 

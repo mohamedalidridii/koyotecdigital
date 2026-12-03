@@ -31,7 +31,7 @@
 .list {
   grid-column: 2;
   list-style: none;
-  border-top: 1px dashed var(--base-200);
+  border-top: 1px dashed var(--hairline);
 }
 
 .item {
@@ -39,7 +39,7 @@
   align-items: center;
   gap: 1rem;
   padding-block: 1.15rem;
-  border-bottom: 1px dashed var(--base-200);
+  border-bottom: 1px dashed var(--hairline);
 }
 
 .check {

@@ -73,13 +73,13 @@
 
 /* ---------- GraphRAG ---------- */
 .pathTag {
-  border: 1px solid #ff0000;
+  border: 1px solid #7f9bff;
   background: rgba(13, 13, 13, 0.85);
   color: #f3f1ec;
 }
 .pathTag i {
   margin-right: 0.35rem;
-  color: #ff0000;
+  color: #7f9bff;
   font-style: normal;
 }
 .legend {

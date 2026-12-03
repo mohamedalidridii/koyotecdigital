@@ -10,7 +10,7 @@ import { useRef } from "react";
 import { band, follow, rng, toScreen, useStage } from "../lib";
 
 const CYAN = 0x79d0ff;
-const RED = 0xff5a4f;
+const RED = 0x7f9bff;
 const ZONES = [-3, 0, 3];
 const MAX_PARTICLES = 220;
 const CODE = [

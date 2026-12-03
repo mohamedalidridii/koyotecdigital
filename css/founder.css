@@ -77,7 +77,7 @@ html.is-founder .grain {
   height: 0.45em;
   margin-right: 0.5em;
   vertical-align: 0.1em;
-  background: var(--brand-red);
+  background: #7f9bff;
 }
 .fh-name {
   font-family: var(--f-serif);
@@ -228,7 +228,7 @@ html.is-founder .grain {
 .fm-track i {
   font-style: normal;
   font-size: 0.4em;
-  color: var(--brand-red);
+  color: #7f9bff;
   -webkit-text-stroke: 0;
 }
 
@@ -277,7 +277,7 @@ html.is-founder .grain {
   font-family: var(--f-sans);
   font-size: 0.3em;
   vertical-align: super;
-  color: var(--brand-red);
+  color: #7f9bff;
 }
 .fchap-item p {
   max-width: 52ch;
@@ -420,7 +420,7 @@ html.is-founder .grain {
   gap: 1rem;
   padding-block: 1rem;
   border-bottom: 1px solid var(--line);
-  background: linear-gradient(var(--brand-red), var(--brand-red)) left bottom / 0% 1px no-repeat;
+  background: linear-gradient(#7f9bff, #7f9bff) left bottom / 0% 1px no-repeat;
   transition: background-size 0.7s var(--ease-out), padding 0.6s var(--ease-out);
 }
 .ffollow-n {

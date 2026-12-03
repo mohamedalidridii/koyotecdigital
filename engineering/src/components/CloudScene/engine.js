@@ -6,7 +6,7 @@
 import * as THREE from "three";
 
 const INK = new THREE.Color("#0d0d0d");
-const RED = new THREE.Color("#ff0000");
+const RED = new THREE.Color("#003d74");
 const GREY = new THREE.Color("#8c8c88");
 
 const VERT = /* glsl */ `

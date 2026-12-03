@@ -513,7 +513,7 @@
   content: "";
   width: 0.5rem;
   height: 0.5rem;
-  background: #ff0000;
+  background: #7f9bff;
 }
 .hero-eng-idx {
   opacity: 0.55;
@@ -577,10 +577,10 @@
   transform: translate(0.2rem, -0.2rem) rotate(45deg);
 }
 .hero-eng:hover .hero-eng-items span {
-  border-color: #ff0000;
+  border-color: #7f9bff;
 }
 .hero-eng:focus-visible {
-  outline: 2px solid #ff0000;
+  outline: 2px solid #7f9bff;
   outline-offset: 3px;
 }
 /* no WebGL: a still, dotted texture instead of the mesh */

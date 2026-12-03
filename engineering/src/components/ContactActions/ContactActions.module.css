@@ -166,7 +166,7 @@
   min-width: 15rem;
   padding: 16px 18px;
   border: none;
-  background-color: var(--base-300);
+  background-color: var(--cta);
   color: var(--base-100);
   font: inherit;
   font-size: 1.05rem;

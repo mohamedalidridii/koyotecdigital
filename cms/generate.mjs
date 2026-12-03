@@ -352,7 +352,7 @@ export function generate(root = ROOT, content = loadContent(root), { write = tru
     itemListElement: items.map(([name, item], n) => ({ "@type": "ListItem", position: n + 1, name, item })),
   });
 
-  function headTag({ lang, title, desc, keywords, canon, altFr, altEn, xDefault, ld, ogType = "website", theme = "#f3f1ec", htmlClass = "" }) {
+  function headTag({ lang, title, desc, keywords, canon, altFr, altEn, xDefault, ld, ogType = "website", theme = "#ffffff", htmlClass = "" }) {
     return `<!DOCTYPE html>
 <html lang="${lang}" class="no-js${htmlClass ? " " + htmlClass : ""}">
   <head>

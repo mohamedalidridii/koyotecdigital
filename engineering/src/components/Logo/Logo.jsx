@@ -24,7 +24,7 @@ export default function Logo({ color = "var(--base-500)", className = "" }) {
         <path d="M142.1 106L233.1 206" />
         <path d="M1 104H246" strokeWidth="17" />
       </g>
-      <rect x="232" y="2" width="18" height="18" fill="var(--base-300)" />
+      <rect x="232" y="2" width="18" height="18" fill="var(--cta, #d50000)" />
     </svg>
   );
 }

@@ -142,8 +142,8 @@ export default function RagScene({ progress, content, reduced, near }) {
 
       // the question: a red core with a halo
       const query = new THREE.Group();
-      const core = new THREE.Mesh(new THREE.SphereGeometry(0.07, 20, 20), new THREE.MeshBasicMaterial({ color: 0xff0000 }));
-      const halo = new THREE.Mesh(new THREE.RingGeometry(0.14, 0.16, 48), new THREE.MeshBasicMaterial({ color: 0xff0000, transparent: true, side: THREE.DoubleSide }));
+      const core = new THREE.Mesh(new THREE.SphereGeometry(0.07, 20, 20), new THREE.MeshBasicMaterial({ color: 0x7f9bff }));
+      const halo = new THREE.Mesh(new THREE.RingGeometry(0.14, 0.16, 48), new THREE.MeshBasicMaterial({ color: 0x7f9bff, transparent: true, side: THREE.DoubleSide }));
       query.add(core, halo);
       scene.add(query);
 
@@ -151,7 +151,7 @@ export default function RagScene({ progress, content, reduced, near }) {
       const linePos = new Float32Array(HITS * 6);
       const lineGeo = new THREE.BufferGeometry();
       lineGeo.setAttribute("position", new THREE.BufferAttribute(linePos, 3));
-      const lineMat = new THREE.LineBasicMaterial({ color: 0xff0000, transparent: true, opacity: 0 });
+      const lineMat = new THREE.LineBasicMaterial({ color: 0x7f9bff, transparent: true, opacity: 0 });
       const lines = new THREE.LineSegments(lineGeo, lineMat);
       lines.frustumCulled = false;
       scene.add(lines);

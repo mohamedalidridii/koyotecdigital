@@ -37,7 +37,7 @@
   --fg: #f3f1ec;
   --dim: rgba(243, 241, 236, 0.58);
   --line: rgba(243, 241, 236, 0.16);
-  --accent: #ff0000;
+  --accent: #7f9bff;
   --chip: rgba(243, 241, 236, 0.08);
 }
 .case[data-theme="onboarding-agents"],

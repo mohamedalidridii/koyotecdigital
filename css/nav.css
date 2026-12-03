@@ -220,13 +220,13 @@
   height: 0.5rem;
   border: 2px solid var(--paper);
   border-radius: 50%;
-  background: var(--brand-red);
+  background: #003d74;
 }
 .nav-founder-dot::after {
   content: "";
   position: absolute;
   inset: -2px;
-  border: 1px solid var(--brand-red);
+  border: 1px solid #003d74;
   border-radius: 50%;
   animation: art-ping 2.6s var(--ease-out) infinite;
 }
