@@ -37,6 +37,21 @@ export function initNav(scope) {
     }, { passive: true });
   }
 
+  // ---------- language list: opens on tap for touch screens (hover and focus open it in CSS) ----------
+  const langSw = nav.querySelector(".lang-switch");
+  if (langSw) {
+    const cur = langSw.querySelector(".lang-cur");
+    const set = (on) => {
+      langSw.classList.toggle("is-open", on);
+      cur.setAttribute("aria-expanded", String(on));
+    };
+    cur.addEventListener("click", () => set(!langSw.classList.contains("is-open")));
+    const away = (e) => !langSw.contains(e.target) && set(false);
+    document.addEventListener("pointerdown", away);
+    langSw.addEventListener("keydown", (e) => e.key === "Escape" && (set(false), cur.focus()));
+    off.push(() => document.removeEventListener("pointerdown", away));
+  }
+
   // ---------- menu ----------
   if (menu && btn) {
     const bg = menu.querySelector(".menu-bg");

@@ -149,13 +149,6 @@
   justify-self: end;
   gap: clamp(0.9rem, 1.4vw, 1.4rem);
 }
-.lang {
-  opacity: 0.55;
-  transition: opacity 0.3s;
-}
-.lang:hover {
-  opacity: 1;
-}
 /* the founder chip: avatar, a name that rolls into "meet the founder" on hover, a live red dot */
 .nav-founder {
   position: relative;
@@ -579,15 +572,10 @@
   .nav-links > li > a[aria-current="page"]::before {
     display: none;
   }
-  .lang {
+  .lang-switch {
     margin-left: 0.5rem;
     padding-left: 1.1rem;
     border-left: 1px dashed var(--line);
-    font-family: var(--f-mono);
-    font-size: 0.78rem;
-    text-transform: uppercase;
-    opacity: 1;
-    color: var(--ink-dim);
   }
   .nav-cta {
     border-radius: 0;
@@ -738,5 +726,91 @@
   }
   .nav-quiet .has-mega .mega-chev {
     transform: none;
+  }
+}
+
+/* language switch: current flag and code with an arrow; a short list opens on hover, focus or tap */
+.lang-switch {
+  position: relative;
+}
+.lang-cur {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.2rem;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-family: var(--f-mono);
+  font-size: 0.78rem;
+  font-weight: 450;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.flag {
+  flex: none;
+  width: 22px;
+  height: 15px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px var(--line);
+}
+.lang-chev {
+  width: 0.65rem;
+  height: 0.45rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.3s cubic-bezier(0.65, 0, 0.35, 1);
+}
+.lang-list {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 11rem;
+  padding: 0.4rem 0;
+  list-style: none;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 0 0 1px var(--line), 0 24px 48px -24px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+}
+.lang-switch:hover .lang-list,
+.lang-switch:focus-within .lang-list,
+.lang-switch.is-open .lang-list {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.lang-switch:hover .lang-chev,
+.lang-switch:focus-within .lang-chev,
+.lang-switch.is-open .lang-chev {
+  transform: rotate(180deg);
+}
+.lang-item {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem 1.1rem;
+  white-space: nowrap;
+}
+a.lang-item:hover,
+a.lang-item:focus-visible {
+  background: var(--paper);
+}
+.lang-item[aria-current] {
+  font-weight: 600;
+}
+.lang-check {
+  margin-left: auto;
+  font-style: normal;
+}
+@media (max-width: 1080px) {
+  .lang-switch {
+    margin-right: 0.25rem;
   }
 }

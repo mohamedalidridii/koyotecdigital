@@ -150,6 +150,13 @@ const PITCH = {
   },
 };
 
+// language switch: inline flags (emoji flags do not render on Windows)
+const FLAG = {
+  fr: '<svg class="flag" viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path fill="#fff" d="M0 0h3v2H0z"/><path fill="#002395" d="M0 0h1v2H0z"/><path fill="#ed2939" d="M2 0h1v2H2z"/></svg>',
+  en: '<svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v30H0z"/><path stroke="#fff" stroke-width="6" d="m0 0 60 30M60 0 0 30"/><path stroke="#c8102e" stroke-width="2" d="m0 0 60 30M60 0 0 30"/><path stroke="#fff" stroke-width="10" d="M30 0v30M0 15h60"/><path stroke="#c8102e" stroke-width="6" d="M30 0v30M0 15h60"/></svg>',
+};
+const LANG_NAME = { fr: "Français", en: "English" };
+
 // ---------- escaping and light markup ----------
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -482,7 +489,13 @@ ${items.map(([k, v]) => `            <div data-line><dt>${esc(k)}</dt><dd>${esc(
       <a class="brand" href="${PATHS.home[i]}" aria-label="${esc(G.name)} — ${esc(ui.nav.home)}">${logo("nav")}<span class="brand-name">${esc(G.name)}<sup>&reg;</sup></span></a>
       <nav class="nav-main" aria-label="${esc(ui.menu)}"><ul class="nav-links">${links}</ul></nav>
       <div class="nav-right">
-        <a class="lang" href="${esc(sw)}" hreflang="${other}" lang="${other}">${other.toUpperCase()}</a>
+        <div class="lang-switch">
+          <button class="lang-cur" type="button" aria-haspopup="true" aria-expanded="false" aria-label="${lang === "fr" ? "Langue" : "Language"} : ${LANG_NAME[lang]}">${FLAG[lang]}<span>${lang.toUpperCase()}</span><svg class="lang-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5l5-5"/></svg></button>
+          <ul class="lang-list">
+            <li><span class="lang-item" aria-current="true" lang="${lang}">${FLAG[lang]}<span>${LANG_NAME[lang]}</span><i class="lang-check" aria-hidden="true">✓</i></span></li>
+            <li><a class="lang-item" href="${esc(sw)}" hreflang="${other}" lang="${other}">${FLAG[other]}<span>${LANG_NAME[other]}</span></a></li>
+          </ul>
+        </div>
         <a class="nav-founder" href="${PATHS.founder[i]}" data-magnetic${page === "founder" ? ' aria-current="page"' : ""} aria-label="${esc(site[lang].founder.h1)} · ${esc(site[lang].founder.chip_hover)}"><img src="/founder/avatar.webp" alt="${esc(site[lang].founder.h1)}" width="28" height="28" /><span class="nav-founder-label" aria-hidden="true"><span>${esc(site[lang].founder.chip)}</span><span>${esc(site[lang].founder.chip_hover)} →</span></span><i class="nav-founder-dot" aria-hidden="true"></i></a>
         <a class="nav-cta" href="${esc(contact)}" data-magnetic${ev("quote-cta", "nav")}><span>${esc(ui.nav_cta)}</span>${GLYPH.arrow}</a>
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label" data-open="${esc(ui.menu)}" data-close="${esc(ui.close)}">${esc(ui.menu)}</span></button>
