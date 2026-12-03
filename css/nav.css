@@ -512,3 +512,231 @@
     animation: none;
   }
 }
+
+/* ---------- desktop bar, same as KOYOTEC Engineering: a floating white bar, mono capitals, preview panels ----------
+   Below 1081px the bar keeps its compact form and the full-screen menu takes over. */
+@media (min-width: 1081px) {
+  .site-nav {
+    --bar-gap: calc(var(--gutter) / 2);
+    inset: var(--bar-gap) var(--bar-gap) auto;
+    height: 68px;
+    padding-inline: var(--bar-gap);
+    gap: 1rem;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--line);
+  }
+  .site-nav::before {
+    display: none;
+  }
+  .brand {
+    gap: 0.8rem;
+  }
+  .brand .logo-mark {
+    width: 34px;
+  }
+  .brand-name {
+    font-family: var(--f-mono);
+    font-size: 0.78rem;
+    font-weight: 450;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+  .nav-main {
+    justify-self: end;
+    align-self: stretch;
+  }
+  .nav-links {
+    align-items: stretch;
+    gap: 0.25rem;
+  }
+  .nav-links > li {
+    display: flex;
+    align-items: center;
+  }
+  .nav-links > li > a {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.6rem 0.7rem;
+    font-family: var(--f-mono);
+    font-size: 0.78rem;
+    font-weight: 450;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    /* the engineering underline: a 2px bar that grows from the left */
+    background: linear-gradient(currentColor, currentColor) left calc(100% - 0.3rem) / 0% 2px no-repeat;
+    background-clip: content-box;
+    transition: background-size 0.35s cubic-bezier(0.65, 0, 0.35, 1);
+  }
+  .nav-links > li > a:hover,
+  .nav-links > li > a:focus-visible,
+  .nav-links > li > a[aria-current="page"],
+  .nav-links > li.has-mega:hover > a {
+    background-size: 100% 2px;
+    background-position: left calc(100% - 0.3rem);
+  }
+  .nav-links > li > a[aria-current="page"]::before {
+    display: none;
+  }
+  .lang {
+    margin-left: 0.5rem;
+    padding-left: 1.1rem;
+    border-left: 1px dashed var(--line);
+    font-family: var(--f-mono);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    opacity: 1;
+    color: var(--ink-dim);
+  }
+  .nav-cta {
+    border-radius: 0;
+    padding: 0.85rem 1.1rem;
+    font-size: 0.95rem;
+  }
+
+  /* services preview: a wide panel under the bar, the categories side by side */
+  .has-mega .mega {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: grid;
+    grid-template-columns: minmax(220px, 0.7fr) 3.3fr;
+    gap: 2.5rem;
+    max-height: calc(100svh - 68px - 3rem);
+    overflow-y: auto;
+    padding: 2rem var(--bar-gap) 2.25rem;
+    background: #fff;
+    color: var(--ink);
+    border-top: 1px dashed var(--line);
+    box-shadow: 0 0 0 1px var(--line), 0 30px 60px -30px rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+  }
+  .has-mega:hover .mega,
+  .has-mega:focus-within .mega {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  /* after a click the pointer is still over the bar: keep the panel shut until it leaves */
+  .nav-quiet .has-mega .mega {
+    opacity: 0;
+    visibility: hidden;
+  }
+  .mega-path {
+    font-family: var(--f-mono);
+    font-size: 0.75rem;
+    color: var(--ink-dim);
+  }
+  .mega-title {
+    margin-top: 0.6rem;
+    font-size: 2rem;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+  }
+  .mega-desc {
+    margin-top: 0.85rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--ink-dim);
+  }
+  .mega-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    padding-bottom: 0.2rem;
+    border-bottom: 2px solid var(--ink);
+    font-size: 0.95rem;
+  }
+  .mega-all .g {
+    width: 0.7em;
+    height: 0.7em;
+  }
+  .mega-cats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0 1.75rem;
+    align-content: start;
+  }
+  .mega-cat-title {
+    padding-bottom: 0.7rem;
+    border-bottom: 2px solid var(--ink);
+    font-family: var(--f-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+  .mega-cat ul {
+    list-style: none;
+  }
+  .mega-cat li {
+    border-bottom: 1px solid var(--line);
+  }
+  .mega-cat a {
+    display: block;
+    padding: 0.8rem 0;
+    transition: padding-left 0.3s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.2s ease;
+  }
+  .mega-cat a:hover,
+  .mega-cat a:focus-visible {
+    padding-left: 0.4rem;
+  }
+  .mega-cat:has(a:hover) a:not(:hover) {
+    opacity: 0.55;
+  }
+  .mega-label {
+    display: block;
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+  .mega-sub {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    color: var(--ink-dim);
+  }
+}
+@media (max-width: 1080px) {
+  .mega {
+    display: none;
+  }
+}
+@media (min-width: 1081px) and (max-width: 1279px) {
+  .mega-cats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* the arrow tells the visitor "Services" opens a list; it flips up while the panel is open */
+.mega-chev {
+  display: none;
+}
+@media (min-width: 1081px) {
+  .mega-chev {
+    display: inline-block;
+    flex: none;
+    width: 0.65rem;
+    height: 0.45rem;
+    margin-left: 0.4rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform 0.3s cubic-bezier(0.65, 0, 0.35, 1);
+  }
+  .has-mega:hover .mega-chev,
+  .has-mega:focus-within .mega-chev {
+    transform: rotate(180deg);
+  }
+  .nav-quiet .has-mega .mega-chev {
+    transform: none;
+  }
+}

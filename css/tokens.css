@@ -19,6 +19,12 @@
   font-weight: 100 900;
   font-display: swap;
 }
+@font-face {
+  font-family: "Google Sans Code";
+  src: url("/fonts/google-sans-code-latin.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+}
 /* metric-matched fallbacks keep layout shift near zero while the web fonts swap in */
 @font-face {
   font-family: "Serif Fallback";
@@ -44,6 +50,7 @@
   --brand-red: #ff0000; /* only ever used for the square in the logo */
 
   --f-serif: "Instrument Serif", "Serif Fallback", serif;
+  --f-mono: "Google Sans Code", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --f-sans: "Geist", "Sans Fallback", sans-serif;
 
   --fs-small: 0.875rem;

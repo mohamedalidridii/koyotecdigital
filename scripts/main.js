@@ -8,7 +8,7 @@ import { initScroll, scroll } from "./core/scroll.js";
 import { initNav } from "./core/nav.js";
 import { initRouter } from "./core/router.js";
 import { autoSplits, drawLines } from "./core/reveal.js";
-import { serviceHover, statement, rows } from "./sections/home.js";
+import { serviceHover, statement, rows, heroReel } from "./sections/home.js";
 import { faq, cta, footer, contactForm, article, scrollDepth, engagedTime, trackContactCopy, bindTrackedClicks } from "./sections/common.js";
 import { artTheme, artHero, artExpo, artViewer, staticLetters } from "./sections/art.js";
 import { careersForm, careersPoles } from "./sections/careers.js";
@@ -27,7 +27,7 @@ const PAGES = {
   founder: [founderHero, founderManifesto, founderCounters, founderReel, founderChapters, founderStage],
 };
 // per-page systems that run even with reduced motion
-const ALWAYS = { services: [scrollDepth], article: [scrollDepth], home: [staticLetters], art: [artTheme, artViewer, staticLetters], mesh: [], founder: [founderTheme], careers: [careersForm] };
+const ALWAYS = { services: [scrollDepth], article: [scrollDepth], home: [staticLetters, heroReel], art: [artTheme, artViewer, staticLetters], mesh: [], founder: [founderTheme], careers: [careersForm] };
 
 let ctx = null;
 let cleanups = [];

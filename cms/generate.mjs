@@ -53,6 +53,103 @@ const DEVOPS_CASES = ["oncall-copilot", "predictive-autoscaling", "iac-security-
 const ENGINEERING_ROUTES = ["", "expertise", "cloud", "cloud/consultant-aws-tunisie", "cloud/migration-cloud-tunisie", "cloud/consultant-aws-france", "medalydridi", "systems", "ai", ...AI_CASES.map((s) => `ai/${s}`), "devops", ...DEVOPS_CASES.map((s) => `devops/${s}`), "work", "studio", "engagements", "nearshore", "cloud-costs", "cloud-costs/nat-instance", "cloud-costs/aws-cost-audit", "cloud-costs/kubernetes-gpu", "devops-trends-2027", "architecture", "contact"];
 const full = (k) => (k === "engineering" || k === "architecture" ? " data-barba-prevent" : "");
 
+// Services mega menu (desktop bar): every service in categories, the web ones and the engineering ones.
+// Engineering routes live in the separate Next app (/engineering/ and /engineering/en/): full page loads.
+const SERVICES_MEGA = {
+  fr: {
+    kicker: "/services/",
+    desc: "Du site web à l’ingénierie cloud, DevOps et IA : une équipe à Tunis pour des clients dans le monde entier.",
+    all: "Tous les services",
+    cats: [
+      { title: "Web et marque", items: [
+        ["lp_web", "Création de site web", "Sites sur mesure, rapides et bien référencés"],
+        ["lp_branding", "Logo et identité visuelle", "Une marque cohérente, du logo aux supports"],
+        ["lp_seo", "Référencement SEO", "Être trouvé sur Google par vos futurs clients"],
+        ["lp_ecommerce", "Site e-commerce", "Une boutique en ligne qui vend"],
+        ["lp_outsource", "Sous-traitance web", "Marque blanche pour agences et entreprises"],
+      ] },
+      { title: "Cloud et DevOps", items: [
+        ["/cloud/", "Ingénierie cloud AWS", "Mise en place, migration et sécurité"],
+        ["/cloud/migration-cloud-tunisie/", "Migration cloud", "Déplacer vos applications vers AWS"],
+        ["/cloud/consultant-aws-tunisie/", "Consultant AWS Tunisie", "Un ingénieur cloud à Tunis"],
+        ["/cloud/consultant-aws-france/", "Consultant AWS France", "Pour les équipes en France"],
+        ["/cloud-costs/", "Coûts cloud", "Prix vérifiés, calculateurs, audit AWS"],
+        ["/devops/", "Cas DevOps", "CI/CD, autoscaling, IaC, coûts GPU"],
+      ] },
+      { title: "IA et systèmes", items: [
+        ["/ai/", "Cas IA", "Assistants RAG, agents, extraction de documents"],
+        ["/systems/", "Systèmes", "Plateformes cloud, données et IoT industriel"],
+        ["/architecture/", "Architecture", "Une plateforme cloud complète en 3D"],
+        ["/expertise/", "Expertise", "IA, cloud, DevOps, sécurité, données"],
+      ] },
+      { title: "Audit et collaboration", items: [
+        ["/nearshore/", "Audit en 2 semaines", "DevOps et cloud, à prix fixe"],
+        ["/engagements/", "Modes de collaboration", "Audit, projet ou accompagnement"],
+        ["/work/", "Blueprints", "Architectures de référence adaptées à votre stack"],
+      ] },
+    ],
+  },
+  en: {
+    kicker: "/services/",
+    desc: "From websites to cloud, DevOps and AI engineering: a team in Tunis for clients all over the world.",
+    all: "All services",
+    cats: [
+      { title: "Web and brand", items: [
+        ["lp_web", "Website design", "Custom sites, fast and search-ready"],
+        ["lp_branding", "Logo and brand identity", "One coherent brand, from logo to collateral"],
+        ["lp_seo", "SEO", "Get found on Google by future customers"],
+        ["lp_ecommerce", "E-commerce website", "An online shop that sells"],
+        ["lp_outsource", "Web outsourcing", "White label for agencies and companies"],
+      ] },
+      { title: "Cloud and DevOps", items: [
+        ["/cloud/", "AWS cloud engineering", "Set-up, migration and security"],
+        ["/cloud/migration-cloud-tunisie/", "Cloud migration", "Move your applications to AWS"],
+        ["/cloud/consultant-aws-tunisie/", "AWS consultant Tunisia", "A cloud engineer in Tunis"],
+        ["/cloud/consultant-aws-france/", "AWS consultant France", "For teams in France"],
+        ["/cloud-costs/", "Cloud costs", "Verified prices, calculators, AWS audit"],
+        ["/devops/", "DevOps cases", "CI/CD, autoscaling, IaC, GPU costs"],
+      ] },
+      { title: "AI and systems", items: [
+        ["/ai/", "AI cases", "RAG assistants, agents, document extraction"],
+        ["/systems/", "Systems", "Cloud platforms, data and industrial IoT"],
+        ["/architecture/", "Architecture", "A complete cloud platform in 3D"],
+        ["/expertise/", "Expertise", "AI, cloud, DevOps, security, data"],
+      ] },
+      { title: "Audit and collaboration", items: [
+        ["/nearshore/", "Two-week audit", "DevOps and cloud, fixed price"],
+        ["/engagements/", "Ways to engage", "An audit, a project or ongoing support"],
+        ["/work/", "Blueprints", "Reference designs adapted to your stack"],
+      ] },
+    ],
+  },
+};
+
+// Founder on stage: three parallax panels on the home page (credibility). Photos are the founder's own (public/founder).
+const PITCH = {
+  fr: {
+    kicker: "Le fondateur sur scène",
+    h: "Nous expliquons ce que nous construisons, en public.",
+    lead: "Mohamed Ali Dridi, fondateur de KOYOTEC, présente l’IA et le cloud devant des salles de développeurs et d’étudiants.",
+    more: "Rencontrer le fondateur",
+    slides: [
+      ["talk-network", "Conférence · IA", "Les réseaux de neurones, expliqués simplement.", "Mohamed Ali Dridi expliquant un réseau de neurones pendant sa conférence"],
+      ["talk-llm", "Conférence · LLM", "Ouvrir la boîte noire d’un grand modèle de langage.", "Mohamed Ali Dridi expliquant le fonctionnement d’un grand modèle de langage"],
+      ["stage-pyfac", "Scène · PyFAC", "Intervenant à PyFAC.", "Mohamed Ali Dridi sur scène à PyFAC, présenté parmi les intervenants"],
+    ],
+  },
+  en: {
+    kicker: "The founder on stage",
+    h: "We explain what we build, in public.",
+    lead: "Mohamed Ali Dridi, founder of KOYOTEC, presents AI and cloud to rooms of developers and students.",
+    more: "Meet the founder",
+    slides: [
+      ["talk-network", "Talk · AI", "Neural networks, explained simply.", "Mohamed Ali Dridi explaining a neural network during his talk"],
+      ["talk-llm", "Talk · LLMs", "Opening the black box of a large language model.", "Mohamed Ali Dridi explaining how a large language model works"],
+      ["stage-pyfac", "Stage · PyFAC", "Speaker at PyFAC.", "Mohamed Ali Dridi on stage at PyFAC, introduced among the speakers"],
+    ],
+  },
+};
+
 // ---------- escaping and light markup ----------
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -347,8 +444,27 @@ ${items.map(([k, v]) => `            <div data-line><dt>${esc(k)}</dt><dd>${esc(
     const sw = switchTo || PATHS[page][idx(other)];
     const cur = (k) => (k === page ? ' aria-current="page"' : "");
     // top bar: the brand already links home, so the bar lists the sections, then the showcase as a pill
+    const sm = SERVICES_MEGA[lang];
+    const engBase = PATHS.engineering[i].replace(/\/$/, "");
+    const megaHref = (h) => (h.startsWith("/") ? `${engBase}${h}` : PATHS[h][i]);
+    const mega = `<div class="mega" data-lenis-prevent>
+          <div class="mega-intro">
+            <p class="mega-path">${esc(sm.kicker)}</p>
+            <p class="mega-title">${esc(ui.nav.services)}</p>
+            <p class="mega-desc">${esc(sm.desc)}</p>
+            <a class="mega-all" href="${PATHS.services[i]}">${esc(sm.all)} ${GLYPH.arrow}</a>
+          </div>
+          <div class="mega-cats">${sm.cats.map((c) => `
+            <div class="mega-cat">
+              <p class="mega-cat-title">${esc(c.title)}</p>
+              <ul>${c.items.map(([h, label, sub]) => `<li><a href="${megaHref(h)}"${h.startsWith("/") ? " data-barba-prevent" : ""}><span class="mega-label">${esc(label)}</span><span class="mega-sub">${esc(sub)}</span></a></li>`).join("")}</ul>
+            </div>`).join("")}
+          </div>
+        </div>`;
     const links = ["services", "mesh", "engineering", "blog", "contact"]
-      .map((k) => `<li><a href="${PATHS[k][i]}"${full(k)}${cur(k)}>${esc(ui.nav[k])}</a></li>`)
+      .map((k) => k === "services"
+        ? `<li class="has-mega"><a href="${PATHS[k][i]}"${cur(k)}>${esc(ui.nav[k])}<svg class="mega-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5l5-5"/></svg></a>${mega}</li>`
+        : `<li><a href="${PATHS[k][i]}"${full(k)}${cur(k)}>${esc(ui.nav[k])}</a></li>`)
       .join("");
     // full-screen menu: every page as a big serif line; the showcase gets its own card below the list
     const items = ["home", "services", "mesh", "engineering", "blog", "contact", "careers"]
@@ -641,6 +757,37 @@ ${poles}
   // the home page: two doors (LIFT relevance: 46 of 111 home visits went on to Engineering, 13 to the
   // website offer), each with its value, one action and its reassurance line; then what we do, real work,
   // why us, the method, the FAQ and a closing choice between the two
+  // hero carousel: the founder on stage, cross-fading slides (scripts/sections/home.js). It sits under the two doors,
+  // so the title stays the largest paint of the first screen and the call-to-actions stay where they were.
+  function heroReel(lang) {
+    const p = PITCH[lang];
+    const pos = { "talk-network": "30% 58%", "talk-llm": "40% 52%", "stage-pyfac": "50% 80%" };
+    const slides = p.slides.map(([file, tag, line, alt], n) => {
+      const big = file === "stage-pyfac" ? 720 : 1280;
+      const small = file === "stage-pyfac" ? [640, 1138] : [640, 853];
+      return `<figure class="reel-slide" data-tag="${esc(tag)}" data-line="${esc(line)}">
+              <img src="/founder/${file}-640.webp" srcset="/founder/${file}-640.webp 640w, /founder/${file}.webp ${big}w" sizes="(max-width: 760px) 84vw, 46vw" alt="${esc(alt)}" width="${small[0]}" height="${small[1]}" style="object-position:${pos[file]}"${n ? ' loading="lazy"' : ""} decoding="async" />
+            </figure>`;
+    }).join("\n            ");
+    const [first] = p.slides;
+    return `        <div class="shell">
+          <section class="hero-reel" aria-roledescription="carousel" aria-label="${esc(p.kicker)}">
+            <div class="reel-stage">
+            ${slides}
+            </div>
+            <div class="reel-bar">
+              <p class="reel-cap" aria-live="off"><span class="reel-tag">${esc(first[1])}</span><span class="reel-line">${esc(first[2])}</span></p>
+              <div class="reel-ctrl">
+                <button class="reel-btn" type="button" data-reel="prev" aria-label="${lang === "fr" ? "Photo précédente" : "Previous photo"}">←</button>
+                <span class="reel-dots" aria-hidden="true"><i data-on="true"></i><i></i><i></i></span>
+                <button class="reel-btn" type="button" data-reel="next" aria-label="${lang === "fr" ? "Photo suivante" : "Next photo"}">→</button>
+              </div>
+              <a class="tlink reel-more" href="${PATHS.founder[idx(lang)]}"><span class="tlink-label">${esc(p.more)}</span><span class="tlink-arrow" aria-hidden="true">→</span></a>
+            </div>
+          </section>
+        </div>`;
+  }
+
   function home(lang) {
     const h = site[lang].home; const d = h.doors; const i = idx(lang);
     const e = h.engineering.hero;
@@ -670,6 +817,7 @@ ${poles}
             <p class="lift-note">${esc(d.eng.note)}</p>
           </article>
         </div>
+${heroReel(lang)}
         <div class="shell">
           <ul class="lift-proof">${d.proof.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
         </div>

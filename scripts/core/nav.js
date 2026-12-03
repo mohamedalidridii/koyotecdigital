@@ -27,6 +27,16 @@ export function initNav(scope) {
     },
   });
 
+  // ---------- services panel: after a click the pointer is still over the bar, keep the panel shut until it leaves ----------
+  const root = document.documentElement;
+  nav.addEventListener("click", (e) => e.target.closest("a") && root.classList.add("nav-quiet"));
+  if (!window.__navQuiet) {
+    window.__navQuiet = true;
+    document.addEventListener("pointermove", (e) => {
+      if (root.classList.contains("nav-quiet") && !e.target.closest?.(".site-nav")) root.classList.remove("nav-quiet");
+    }, { passive: true });
+  }
+
   // ---------- menu ----------
   if (menu && btn) {
     const bg = menu.querySelector(".menu-bg");

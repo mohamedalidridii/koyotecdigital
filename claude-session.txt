@@ -1,0 +1,6 @@
+cold emails: claude --resume e650bcd9-88a6-4317-b9e5-e6e2b3dbc858
+potential clients: claude --resume 49c7cddb-aa56-4ef4-ac34-03e0fdfa84e7
+koyotec: claude --resume 8a68bda0-3412-446d-bbd5-962eac8e2113
+nutritionist: claude --chrome --resume 46d0d6bb-0939-4546-bedb-362092ac25b2
+nutritionist: claude --resume d1b3f4dd-26c7-4285-ad24-6444c58949aa
+
