@@ -157,6 +157,47 @@ const FLAG = {
 };
 const LANG_NAME = { fr: "Français", en: "English" };
 
+// line icons for the services menu, one per service (24x24, stroke only)
+const CLOUD = "M6.5 18a4.5 4.5 0 0 1-.6-8.96 6 6 0 0 1 11.6 1.46A3.75 3.75 0 0 1 17.5 18z";
+// the AWS consultant: a person with a small cloud beside them
+const CONSULTANT = '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 2.7-5 6-5"/><path d="M15.5 16.5a2.5 2.5 0 0 1 .3-5 3.3 3.3 0 0 1 6.2 1A2.3 2.3 0 0 1 21.5 16.5z"/>';
+const SERVICE_ICON = {
+  // websites: a browser window with code brackets
+  lp_web: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01M9.5 13l-2 2 2 2M14.5 13l2 2-2 2"/>',
+  // logo and identity: a painter's palette
+  lp_branding: '<path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.6-2.2-.4-1.2.2-2.3 1.6-2.3H17a4 4 0 0 0 4-4c0-5-4-9.5-9-9.5z"/><path d="M7.5 11h.01M10 7h.01M15 7.5h.01"/>',
+  // SEO: a magnifier over a rising line
+  lp_seo: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5.5 5.5M7.5 12.5l2-2 1.5 1.5 2.5-3"/>',
+  // e-commerce: a shopping bag
+  lp_ecommerce: '<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>',
+  // white label: a price tag with no name on it
+  lp_outsource: '<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V4h9l8.6 8.6a2 2 0 0 1 0 2.8z"/><path d="M7.5 8.5h.01"/>',
+  // AWS cloud engineering: a cloud with code inside
+  "/cloud/": `<path d="${CLOUD}"/><path d="m10 11-2 2 2 2M14 11l2 2-2 2"/>`,
+  // migration: a cloud with an arrow rising into it
+  "/cloud/migration-cloud-tunisie/": `<path d="${CLOUD}"/><path d="M12 16.5V10m-2.5 2.5L12 10l2.5 2.5"/>`,
+  "/cloud/consultant-aws-tunisie/": CONSULTANT,
+  "/cloud/consultant-aws-france/": CONSULTANT,
+  // cloud costs: a cloud with a dollar sign
+  "/cloud-costs/": `<path d="${CLOUD}"/><path d="M12 8.5v8M13.8 10.4c-.3-.6-1-1-1.8-1-1 0-1.8.5-1.8 1.3 0 1.9 3.6.9 3.6 2.8 0 .8-.8 1.3-1.8 1.3-.8 0-1.5-.4-1.8-1"/>`,
+  // DevOps: a git branch
+  "/devops/": '<circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 8v8M18 10v1c0 3-3 5-10 6"/>',
+  // AI: sparkles
+  "/ai/": '<path d="m11 3 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/>',
+  // systems: a database
+  "/systems/": '<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>',
+  // architecture: a diagram of connected blocks
+  "/architecture/": '<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>',
+  "/expertise/": '<circle cx="12" cy="9" r="5"/><path d="m8.5 13.5-1.5 7.5 5-3 5 3-1.5-7.5"/>',
+  // two-week audit: a checked clipboard
+  "/nearshore/": '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 14l2 2 4-4"/>',
+  // ways to engage: two people
+  "/engagements/": '<path d="M9 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3 2.7-5 6-5s6 2 6 5M16.5 11.5a2.5 2.5 0 1 0 0-5M17 15c2.5.3 4 2 4 5"/>',
+  // blueprints: a drafting set square
+  "/work/": '<path d="M4 4v16h16z"/><path d="M4 9h2.5M4 14h3.5M9 20v-2.5M14 20v-3.5"/>',
+};
+const icon = (k) => `<svg class="mega-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${SERVICE_ICON[k] || ""}</svg>`;
+
 // ---------- escaping and light markup ----------
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -464,7 +505,7 @@ ${items.map(([k, v]) => `            <div data-line><dt>${esc(k)}</dt><dd>${esc(
           <div class="mega-cats">${sm.cats.map((c) => `
             <div class="mega-cat">
               <p class="mega-cat-title">${esc(c.title)}</p>
-              <ul>${c.items.map(([h, label, sub]) => `<li><a href="${megaHref(h)}"${h.startsWith("/") ? " data-barba-prevent" : ""}><span class="mega-label">${esc(label)}</span><span class="mega-sub">${esc(sub)}</span></a></li>`).join("")}</ul>
+              <ul>${c.items.map(([h, label, sub]) => `<li><a href="${megaHref(h)}"${h.startsWith("/") ? " data-barba-prevent" : ""}><span class="mega-ico">${icon(h)}</span><span class="mega-txt"><span class="mega-label">${esc(label)}</span><span class="mega-sub">${esc(sub)}</span></span></a></li>`).join("")}</ul>
             </div>`).join("")}
           </div>
         </div>`;
