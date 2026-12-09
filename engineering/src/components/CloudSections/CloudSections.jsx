@@ -73,6 +73,16 @@ export function Services({ block }) {
             </li>
           ))}
         </ol>
+        {block.tools ? (
+          <div className={styles.tools}>
+            <p className={`mono sm ${styles.toolsLabel}`}>{block.tools.label}</p>
+            <ul className={styles.toolList}>
+              {block.tools.items.map((tool) => (
+                <li key={tool}>{tool}</li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
       </div>
     </section>
   );
@@ -97,6 +107,137 @@ export function Process() {
               <span className={styles.bigNo}>{i + 1}</span>
               <h3 className={styles.h3}>{step.title}</h3>
               <p>{step.copy}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+// Freelance, IT firm or nearshore team, side by side on the points that matter for an AWS project (LIFT: the value
+// proposition against the alternatives, and anxiety). A real table, so it reads as a table to search engines and
+// screen readers; the ARIA roles keep that meaning when the CSS stacks the rows on phones.
+export function Compare({ block }) {
+  const last = block.columns.length - 1;
+  return (
+    <section className={styles.section}>
+      <Head header={block.header} />
+      <div className={`container ${styles.body}`}>
+        <Copy>
+          <h2 className={`${styles.h2} ${styles.wide}`}>{block.title}</h2>
+        </Copy>
+        <p className={styles.para}>{block.intro}</p>
+        <table className={styles.compare} role="table">
+          <caption className="sr-only">{block.caption}</caption>
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">
+                <span className="sr-only">{block.criterion}</span>
+              </th>
+              {block.columns.map((col, i) => (
+                <th key={col} scope="col" role="columnheader" className={i === last ? styles.us : undefined}>
+                  {col}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            {block.rows.map((row) => (
+              <tr key={row.label} role="row">
+                <th scope="row" role="rowheader">
+                  {row.label}
+                </th>
+                {row.cells.map((cell, i) => (
+                  <td key={block.columns[i]} role="cell" data-label={block.columns[i]} className={i === last ? styles.us : undefined}>
+                    {cell}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className={styles.note}>{block.note}</p>
+      </div>
+    </section>
+  );
+}
+
+// The price question, answered without our audit price (announced after a first call: the founder's choice):
+// how we bill, in three modes, plus an optional, sourced market reference to help the reader get their bearings.
+// Remove `market` from the content and the card disappears.
+export function Pricing({ block }) {
+  const m = block.market;
+  return (
+    <section className={styles.section}>
+      <Head header={block.header} />
+      <div className={`container ${styles.explainer}${m ? "" : ` ${styles.solo}`}`}>
+        <div className={styles.prose}>
+          <Copy>
+            <h2 className={styles.h2}>{block.title}</h2>
+          </Copy>
+          {block.paras.map((p) => (
+            <p key={p.slice(0, 32)} className={styles.para}>
+              <RichText text={p} />
+            </p>
+          ))}
+        </div>
+        {m ? (
+          <aside className={styles.marketCard} aria-label={m.title}>
+            <p className={`mono ${styles.marketTitle}`}>{m.title}</p>
+            <p className={styles.marketSub}>{m.subtitle}</p>
+            <dl className={styles.rates} aria-label={m.caption}>
+              {m.rows.map((r) => (
+                <div key={r.label}>
+                  <dt>{r.label}</dt>
+                  <dd>{r.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className={`mono sm ${styles.source}`}>
+              {m.source}{" "}
+              <a href={m.url} target="_blank" rel="noopener noreferrer">
+                {m.sourceLabel}
+              </a>
+              . {m.date}
+            </p>
+          </aside>
+        ) : null}
+      </div>
+      <div className={`container ${styles.modelsWrap}`}>
+        <p className={`mono ${styles.linksTitle}`}>{block.modelsTitle}</p>
+        <ul className={styles.models}>
+          {block.models.map((model) => (
+            <li key={model.title}>
+              <h3 className={styles.h3}>{model.title}</h3>
+              <p>{model.copy}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+// Six questions to put to any AWS consultant, each with how we answer (LIFT anxiety: the objections are answered
+// where buyers look for them; the access and data commitments used to sit only in the FAQ).
+export function Checklist({ block }) {
+  return (
+    <section className={styles.section}>
+      <Head header={block.header} />
+      <div className={`container ${styles.body}`}>
+        <Copy>
+          <h2 className={`${styles.h2} ${styles.wide}`}>{block.title}</h2>
+        </Copy>
+        <ol className={styles.checks}>
+          {block.items.map((item, i) => (
+            <li key={item.question}>
+              <span className={styles.checkNo}>{String(i + 1).padStart(2, "0")}</span>
+              <h3 className={styles.h3}>{item.question}</h3>
+              <p>{item.good}</p>
+              <p className={styles.checkUs}>
+                <strong>{block.usLabel}</strong> {item.us}
+              </p>
             </li>
           ))}
         </ol>

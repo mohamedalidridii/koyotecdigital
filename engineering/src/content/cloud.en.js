@@ -263,10 +263,14 @@ const cloudEn = {
         kicker: "AWS cloud consultant for France · Worldwide",
         title: "Nearshore AWS cloud consultant",
         subtitle: "from Tunis, on your hours",
-        lead: "We work with companies in France and worldwide like an in-house team: close working hours, your language, the same tools. The difference shows on the invoice, not in the quality.",
+        // the first sentence answers the search ("what is an AWS cloud consultant?"), the rest keeps the promise of proximity
+        lead: "An AWS cloud consultant designs, migrates and secures your infrastructure on Amazon Web Services, and keeps its cost under control. We work with companies in France and worldwide like an in-house team: close working hours, your language, the same tools. The difference shows on the invoice, not in the quality.",
         clocks: { paris: "Paris", tunis: "Tunis", note: "Live time" },
         // first screen: the reply time under the buttons, then the proof row (LIFT urgency and anxiety)
         heroTrust: true,
+        // 9 Dec 2026: comparison, price, questions to ask and a mid-page audit band (LIFT: value, anxiety, clarity), date for the schema
+        updated: "2026-12-09",
+        auditBand: true,
         explain: {
           header: ["01", "Nearshore, plainly"],
           title: "Nearshore means a team close by, not a team far away.",
@@ -288,6 +292,11 @@ const cloudEn = {
             { title: "Security and compliance", copy: "Access, encryption, logs and backups, aligned with your GDPR requirements." },
             { title: "Documentation and handover", copy: "Everything is documented so your team stays autonomous. You never depend on us." },
           ],
+          // the services and tools already described in our guides and cost scenarios
+          tools: {
+            label: "Services and tools we use",
+            items: ["Amazon EKS", "Terraform", "Amazon EC2 and Spot", "Amazon S3", "Amazon DynamoDB", "AWS Lambda", "Amazon CloudWatch", "NAT Gateway", "Karpenter", "AWS Cost Explorer", "Savings Plans"],
+          },
         },
         market: {
           header: ["03", "Why Tunis"],
@@ -297,6 +306,69 @@ const cloudEn = {
             "Tunis is 0 to 1 hour from Europe and 2 to 3 hours from the Gulf. Tunisia trains many engineers who work in English, French and Arabic. For you, that means experienced engineers for less than equivalent profiles in Paris, Dubai or Singapore.",
           ],
           diagram: "data",
+        },
+        // after the audit: how to choose (value: why us rather than another option), then the price, then the questions to ask (anxiety)
+        compare: {
+          header: ["Compare", "Freelancer, IT firm or nearshore"],
+          title: "Freelance consultant, IT firm or nearshore team: which to choose?",
+          intro: "No option is best for everyone. An IT firm here means a large IT services company or consultancy. Here is how the three options compare on the points that really matter for an AWS project.",
+          caption: "Comparison of a freelance AWS consultant, an IT services firm and a nearshore team",
+          criterion: "Criterion",
+          columns: ["Freelance consultant", "IT firm or large consultancy", "KOYOTEC nearshore team"],
+          rows: [
+            { label: "Cost", cells: ["Often lower than a company's.", "Often the highest: structure and margin are added.", "Lower than Paris, for the same level of engineering."] },
+            { label: "If the person is away", cells: ["The engagement stops (illness, another client).", "A replacement is possible, not always at the same level.", "Another engineer takes over: everything is written as code and documented."] },
+            { label: "Expertise", cells: ["One person, strong in their specialities.", "Broad, but the person who sells is not always the one who delivers.", "A team of cloud and DevOps engineers who design and deliver themselves."] },
+            { label: "Hours and language", cells: ["Depends on their location and availability.", "Usually yours.", "0 to 1 hour from Paris, in French or English."] },
+            { label: "Commitment", cells: ["By the day, fixed price or a long assignment.", "Often a framework contract and a minimum term.", "A fixed-price two-week audit, then no commitment."] },
+            { label: "What you keep", cells: ["Ask from the start.", "Ask from the start.", "The infrastructure written as code, the documentation and the audit report."] },
+          ],
+          note: "A freelancer suits a short, well-scoped job. A team protects a critical or long-running project better, because the knowledge doesn't rest on one person.",
+        },
+        // the price of our audit stays announced after a first call (founder's decision): we explain how it is set.
+        // `market` is a public, sourced reference and is optional: delete the `market` key to remove it from the page.
+        pricing: {
+          header: ["Price", "What an AWS consultant costs"],
+          title: "How much does an AWS consultant cost in 2026?",
+          paras: [
+            "An AWS consultant's price depends mostly on experience and on the risk you hand over. To get your bearings, here are the average day rates recorded in Paris for a cloud architect working as a contractor.",
+            "The day rate is not the cost of the project: a cheaper day on a slow job, or one where nothing is documented, costs more in the end. That is why we prefer a fixed price.",
+            "Our two-week audit has a fixed price, announced before any work, after a free 30-minute first call.",
+          ],
+          market: {
+            title: "Average day rate in Paris, excl. VAT",
+            subtitle: "Cloud architect working as a contractor",
+            caption: "Average day rate excluding VAT of a cloud architect working as a contractor in Paris, by experience",
+            rows: [
+              { label: "0 to 3 years of experience", value: "€580" },
+              { label: "3 to 5 years", value: "€620" },
+              { label: "5 to 8 years", value: "€700" },
+              { label: "Over 8 years", value: "€780" },
+            ],
+            source: "Source: Hays France 2026 salary study, as reported by",
+            sourceLabel: "Blog du Modérateur (in French)",
+            url: "https://www.blogdumoderateur.com/freelance-tech-taux-journaliers-moyens-metier-2026/",
+            date: "Figures collected in December 2026.",
+          },
+          modelsTitle: "How we bill",
+          models: [
+            { title: "Two-week audit", copy: "A fixed price, announced before we start. The report is yours." },
+            { title: "Project", copy: "A written scope and a fixed price: you know what you pay before you start." },
+            { title: "Ongoing support", copy: "A monthly engagement, or a dedicated DevOps engineer embedded in your team." },
+          ],
+        },
+        checklist: {
+          header: ["Choose", "Before you sign"],
+          title: "Six questions to ask before you choose an AWS consultant.",
+          usLabel: "With us:",
+          items: [
+            { question: "Who will actually do the work?", good: "Ask for the name and profile of the engineer who will work on your project, not only of the person selling the engagement.", us: "Our engineers design and deliver your infrastructure themselves." },
+            { question: "How can I judge their level?", good: "Beyond certifications, ask for a sample deliverable: an audit report, an architecture diagram.", us: "We publish our methods: an AWS cost calculator, sample cases and the detail of the audit, so you can judge on evidence." },
+            { question: "What will they see of my systems, and where will my data be?", good: "Insist on access limited to what is needed, logged, and on an AWS Region you choose.", us: "Read-only access, on named accounts with multi-factor authentication, removed at the end of the audit. Your data stays in the Region of your choice, Paris (eu-west-3) for example. We sign an NDA before any access." },
+            { question: "What do I get at the end?", good: "Insist on infrastructure described as code, documentation and a report, all yours.", us: "Everything is written as code and documented, and the report is yours: you never depend on us." },
+            { question: "What commitment will I be asked for?", good: "Be wary of a long contract from the start. Begin with a short engagement, to form your own view.", us: "The audit lasts two weeks. Then you decide whether we continue, with no commitment." },
+            { question: "How is the price set?", good: "Prefer a price announced before you start, with a written scope.", us: "The audit price is fixed and announced before we start. After that, work is priced as a fixed project or a monthly engagement." },
+          ],
         },
         faqKey: "cloudFaqConsultantFr",
       },
@@ -416,9 +488,27 @@ const cloudEn = {
   },
 
   cloudFaqConsultantFr: {
-    header: ["FAQ / France", "Nearshore AWS"],
-    title: "Working with us remotely",
+    header: ["FAQ / France", "Nearshore AWS consulting"],
+    title: "Your questions about the AWS consultant",
     items: [
+      {
+        question: "What is an AWS cloud consultant?",
+        answer: [
+          "An engineer, or a team, who helps a company design, move, secure and tune its infrastructure on Amazon Web Services (AWS), then hands it over to its own teams. They work on a specific project or as ongoing support.",
+        ],
+      },
+      {
+        question: "How much does an AWS consultant cost?",
+        answer: [
+          "In Paris, a cloud architect working as a contractor bills on average €580 to €780 excluding VAT per day depending on experience (Hays France 2026 salary study). At KOYOTEC, the two-week audit has a fixed price, announced before any work, after a free 30-minute first call.",
+        ],
+      },
+      {
+        question: "Freelance AWS consultant or a company: which to choose?",
+        answer: [
+          "A freelancer suits a short, well-scoped job. A team protects a critical or long-running project better: the knowledge doesn't rest on one person and several skills can step in. The comparison table on this page sets out the differences.",
+        ],
+      },
       {
         question: "Does my data leave France?",
         answer: [
@@ -447,6 +537,18 @@ const cloudEn = {
         question: "Do I have to commit long term?",
         answer: [
           "No. The two-week audit has a fixed price and the report is yours. Then you decide whether we continue together, as a project or a monthly engagement.",
+        ],
+      },
+      {
+        question: "What happens after the two-week audit?",
+        answer: [
+          "You receive a written report in plain language, with the risks, the quick wins, the possible savings and a 90-day plan. You apply it with your team, or we do it together, as a project or a monthly engagement.",
+        ],
+      },
+      {
+        question: "Do you work with companies outside France?",
+        answer: [
+          "Yes. We work from Tunis with companies in Europe, the Gulf, Asia and Africa. KOYOTEC's clients include companies in France, Germany and Canada.",
         ],
       },
     ],

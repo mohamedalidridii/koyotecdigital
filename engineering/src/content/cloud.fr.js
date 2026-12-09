@@ -265,10 +265,14 @@ const cloudFr = {
         kicker: "Consultant cloud AWS en France · Monde",
         title: "Consultant cloud AWS nearshore",
         subtitle: "depuis Tunis, à votre heure",
-        lead: "Nous travaillons avec des entreprises en France et partout dans le monde comme une équipe interne : horaires proches, même langue, mêmes outils. La différence se voit sur la facture, pas sur la qualité.",
+        // la première phrase répond à la recherche (« qu'est-ce qu'un consultant cloud AWS ? »), la suite garde la promesse de proximité
+        lead: "Un consultant cloud AWS conçoit, déplace, sécurise et optimise votre infrastructure sur Amazon Web Services. Nous travaillons avec des entreprises en France et partout dans le monde comme une équipe interne : horaires proches, même langue, mêmes outils. La différence se voit sur la facture, pas sur la qualité.",
         clocks: { paris: "Paris", tunis: "Tunis", note: "Heure en direct" },
         // premier écran : le délai de réponse sous les boutons, puis la ligne de preuves (LIFT urgence et anxiété)
         heroTrust: true,
+        // 9 déc. 2026 : comparaison, prix, questions à poser et bande d'audit à mi-page (LIFT : valeur, anxiété, clarté), date pour le schéma
+        updated: "2026-12-09",
+        auditBand: true,
         explain: {
           header: ["01", "Le nearshore, simplement"],
           title: "Le nearshore, c'est une équipe proche, pas une équipe lointaine.",
@@ -290,6 +294,11 @@ const cloudFr = {
             { title: "Sécurité et conformité", copy: "Accès, chiffrement, journaux et sauvegardes, alignés sur vos exigences RGPD." },
             { title: "Documentation et transfert", copy: "Tout est documenté pour que votre équipe reste autonome. Vous ne dépendez jamais de nous." },
           ],
+          // les services et outils déjà décrits dans nos guides et nos scénarios de coûts
+          tools: {
+            label: "Services et outils que nous utilisons",
+            items: ["Amazon EKS", "Terraform", "Amazon EC2 et Spot", "Amazon S3", "Amazon DynamoDB", "AWS Lambda", "Amazon CloudWatch", "NAT Gateway", "Karpenter", "AWS Cost Explorer", "Savings Plans"],
+          },
         },
         market: {
           header: ["03", "Pourquoi Tunis"],
@@ -299,6 +308,69 @@ const cloudFr = {
             "Tunis a 0 à 1 heure de décalage avec l'Europe et 2 ou 3 heures avec le Golfe. La Tunisie forme de nombreux ingénieurs, qui travaillent en français, en anglais et en arabe. Pour vous, ce sont des ingénieurs expérimentés pour un coût inférieur à celui de profils équivalents à Paris, Dubaï ou Singapour.",
           ],
           diagram: "data",
+        },
+        // après l'audit : comment choisir (valeur : pourquoi nous plutôt qu'une autre option), puis le prix, puis les questions à poser (anxiété)
+        compare: {
+          header: ["Comparer", "Freelance, ESN ou nearshore"],
+          title: "Consultant freelance, ESN ou équipe nearshore : que choisir ?",
+          intro: "Aucune option n'est la meilleure pour tout le monde. Une ESN est une société de services informatiques. Voici comment les trois options se comparent sur les points qui comptent vraiment pour un projet AWS.",
+          caption: "Comparaison d'un consultant AWS freelance, d'une ESN et d'une équipe nearshore",
+          criterion: "Critère",
+          columns: ["Consultant freelance", "ESN ou grand cabinet", "Équipe nearshore KOYOTEC"],
+          rows: [
+            { label: "Coût", cells: ["Souvent plus bas que celui d'une société.", "Souvent le plus élevé : la structure et la marge s'ajoutent.", "Inférieur à Paris, pour un niveau d'ingénierie équivalent."] },
+            { label: "Si la personne est absente", cells: ["La mission s'arrête (maladie, autre client).", "Un remplaçant est possible, pas toujours du même niveau.", "Un autre ingénieur reprend : tout est écrit en code et documenté."] },
+            { label: "Expertise", cells: ["Une personne, forte sur ses spécialités.", "Large, mais celui qui vend n'est pas toujours celui qui réalise.", "Une équipe d'ingénieurs cloud et DevOps, qui conçoivent et livrent eux-mêmes."] },
+            { label: "Horaires et langue", cells: ["Selon sa localisation et sa disponibilité.", "Les vôtres, en général.", "0 à 1 h de décalage avec Paris, en français."] },
+            { label: "Engagement", cells: ["Au jour, au forfait ou en mission longue.", "Souvent un contrat-cadre et une durée minimale.", "Un audit de deux semaines à prix fixe, puis sans engagement."] },
+            { label: "Ce que vous gardez", cells: ["À demander dès le départ.", "À demander dès le départ.", "L'infrastructure écrite en code, la documentation et le rapport d'audit."] },
+          ],
+          note: "Un freelance convient bien à une mission courte et bien cadrée. Une équipe protège mieux un projet critique ou durable, parce que le savoir ne repose pas sur une seule personne.",
+        },
+        // le prix de notre audit reste annoncé après un premier appel (décision du fondateur) : on explique comment il est fixé.
+        // `market` est un repère public sourcé, facultatif : supprimer la clé `market` le retire de la page.
+        pricing: {
+          header: ["Prix", "Ce que coûte un consultant AWS"],
+          title: "Combien coûte un consultant AWS en 2026 ?",
+          paras: [
+            "Le prix d'un consultant AWS dépend surtout de son expérience et du risque que vous lui confiez. Pour vous repérer, voici les tarifs journaliers moyens relevés à Paris pour un architecte cloud en prestation de services.",
+            "Le tarif par jour n'est pas le coût du projet : une journée moins chère sur une mission lente, ou dont rien n'est documenté, coûte plus cher au total. C'est pourquoi nous préférons le prix fixe.",
+            "Notre audit de deux semaines est à prix fixe, annoncé avant tout travail, après un premier appel gratuit de 30 minutes.",
+          ],
+          market: {
+            title: "Tarif journalier moyen à Paris, HT",
+            subtitle: "Architecte cloud en prestation de services",
+            caption: "Tarif journalier moyen hors taxes d'un architecte cloud en prestation de services à Paris, selon l'expérience",
+            rows: [
+              { label: "0 à 3 ans d'expérience", value: "580 €" },
+              { label: "3 à 5 ans", value: "620 €" },
+              { label: "5 à 8 ans", value: "700 €" },
+              { label: "Plus de 8 ans", value: "780 €" },
+            ],
+            source: "Source : étude des rémunérations 2026 de Hays France, citée par",
+            sourceLabel: "Blog du Modérateur",
+            url: "https://www.blogdumoderateur.com/freelance-tech-taux-journaliers-moyens-metier-2026/",
+            date: "Repères relevés en décembre 2026.",
+          },
+          modelsTitle: "Comment nous facturons",
+          models: [
+            { title: "Audit de deux semaines", copy: "Un prix fixe, annoncé avant de démarrer. Le rapport vous appartient." },
+            { title: "Projet", copy: "Un périmètre écrit et un prix au forfait : vous savez ce que vous payez avant de commencer." },
+            { title: "Accompagnement", copy: "Un accompagnement mensuel, ou un ingénieur DevOps dédié, intégré à votre équipe." },
+          ],
+        },
+        checklist: {
+          header: ["Choisir", "Avant de signer"],
+          title: "Six questions à poser avant de choisir un consultant AWS.",
+          usLabel: "Chez nous :",
+          items: [
+            { question: "Qui fera réellement le travail ?", good: "Demandez le nom et le profil de l'ingénieur qui interviendra, pas seulement ceux de la personne qui vend la mission.", us: "Ce sont nos ingénieurs qui conçoivent et livrent eux-mêmes votre infrastructure." },
+            { question: "Comment juger de son niveau ?", good: "Au-delà des certifications, demandez un livrable type : un rapport d'audit, un schéma d'architecture.", us: "Nous publions nos méthodes : un calculateur de coûts AWS, des cas types et le détail de l'audit, pour juger sur pièces." },
+            { question: "Que verra-t-il de mes systèmes, et où seront mes données ?", good: "Exigez un accès limité à ce qui est nécessaire, tracé, et une région AWS que vous choisissez.", us: "Un accès en lecture seule, sur des comptes nominatifs avec authentification multifacteur, retiré à la fin de l'audit. Vos données restent dans la région de votre choix, Paris (eu-west-3) par exemple. Nous signons un accord de confidentialité avant tout accès." },
+            { question: "Que me livre-t-on à la fin ?", good: "Exigez l'infrastructure décrite en code, une documentation et un rapport, qui vous appartiennent.", us: "Tout est écrit en code et documenté, et le rapport vous appartient : vous ne dépendez jamais de nous." },
+            { question: "Quel engagement me demande-t-on ?", good: "Méfiez-vous d'un contrat long dès le départ. Commencez par une mission courte, pour vous faire votre propre idée.", us: "L'audit dure deux semaines. Ensuite, vous décidez si nous continuons, sans engagement." },
+            { question: "Comment le prix est-il fixé ?", good: "Préférez un prix annoncé avant de commencer, avec un périmètre écrit.", us: "Le prix de l'audit est fixe et annoncé avant de démarrer. La suite est chiffrée au forfait ou en accompagnement mensuel." },
+          ],
         },
         faqKey: "cloudFaqConsultantFr",
       },
@@ -418,9 +490,27 @@ const cloudFr = {
   },
 
   cloudFaqConsultantFr: {
-    header: ["FAQ / France", "Nearshore AWS"],
-    title: "Travailler avec nous à distance",
+    header: ["FAQ / France", "Conseil AWS nearshore"],
+    title: "Vos questions sur le consultant AWS",
     items: [
+      {
+        question: "Qu'est-ce qu'un consultant cloud AWS ?",
+        answer: [
+          "C'est un ingénieur, ou une équipe, qui aide une entreprise à concevoir, déplacer, sécuriser et optimiser son infrastructure sur Amazon Web Services (AWS), puis la transmet à ses équipes. Il intervient sur un projet précis ou en accompagnement continu.",
+        ],
+      },
+      {
+        question: "Combien coûte un consultant AWS ?",
+        answer: [
+          "À Paris, un architecte cloud en prestation de services est facturé en moyenne de 580 à 780 € HT par jour selon son expérience (étude des rémunérations 2026 de Hays France). Chez KOYOTEC, l'audit de deux semaines est à prix fixe, annoncé avant tout travail, après un premier appel gratuit de 30 minutes.",
+        ],
+      },
+      {
+        question: "Consultant AWS freelance ou société : que choisir ?",
+        answer: [
+          "Un freelance convient bien à une mission courte et bien cadrée. Une équipe protège mieux un projet critique ou durable : le savoir ne repose pas sur une seule personne et plusieurs compétences peuvent intervenir. Le tableau comparatif de cette page détaille les différences.",
+        ],
+      },
       {
         question: "Vos données sortent-elles de France ?",
         answer: [
@@ -449,6 +539,18 @@ const cloudFr = {
         question: "Faut-il s'engager sur la durée ?",
         answer: [
           "Non. L'audit de deux semaines est à prix fixe et le rapport vous appartient. Ensuite, vous décidez si nous continuons ensemble, en projet ou en accompagnement mensuel.",
+        ],
+      },
+      {
+        question: "Que se passe-t-il après l'audit de deux semaines ?",
+        answer: [
+          "Vous recevez un rapport écrit en langage simple, avec les risques, les gains rapides, les économies possibles et un plan sur 90 jours. Vous l'appliquez avec votre équipe, ou nous le faisons ensemble, en projet ou en accompagnement mensuel.",
+        ],
+      },
+      {
+        question: "Travaillez-vous avec des entreprises hors de France ?",
+        answer: [
+          "Oui. Nous travaillons depuis Tunis avec des entreprises en Europe, dans le Golfe, en Asie et en Afrique. Les clients de KOYOTEC sont notamment en France, en Allemagne et au Canada.",
         ],
       },
     ],

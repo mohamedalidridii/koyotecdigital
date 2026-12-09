@@ -73,18 +73,19 @@ const CLOUD_TYPE = {
   consultantFr: "Nearshore AWS cloud consulting",
 };
 
-export function cloudSchema({ lang, key, route, title, description }) {
+export function cloudSchema({ lang, key, route, title, description, dateModified }) {
   const crumbs = [
     { name: "Koyotec Engineering", route: "/" },
     { name: "Cloud", route: "/cloud" },
   ];
   if (route !== "/cloud") crumbs.push({ name: title, route });
-  return serviceSchema({ lang, route, name: title, serviceType: CLOUD_TYPE[key], description, areaServed: CLOUD_AREA[key], crumbs });
+  return serviceSchema({ lang, route, name: title, serviceType: CLOUD_TYPE[key], description, areaServed: CLOUD_AREA[key], crumbs, dateModified });
 }
 
 // any service page (cloud pages, nearshore audit, AWS cost audit): the Service offered by the organisation, the
-// WebPage written by the founder, and its breadcrumb trail; crumbs = [{ name, route }] from the Engineering home down
-export function serviceSchema({ lang, route, name, serviceType, description, areaServed, crumbs }) {
+// WebPage written by the founder, and its breadcrumb trail; crumbs = [{ name, route }] from the Engineering home down;
+// dateModified (ISO date, optional) is added to the WebPage when the page's content states when it was last reworked
+export function serviceSchema({ lang, route, name, serviceType, description, areaServed, crumbs, dateModified }) {
   const url = pageUrl(lang, route);
   return {
     "@context": "https://schema.org",
@@ -112,6 +113,7 @@ export function serviceSchema({ lang, route, name, serviceType, description, are
         about: { "@id": `${url}#service` },
         author: { "@id": FOUNDER_ID },
         breadcrumb: { "@id": `${url}#breadcrumb` },
+        ...(dateModified ? { dateModified } : {}),
       },
       {
         "@type": "BreadcrumbList",

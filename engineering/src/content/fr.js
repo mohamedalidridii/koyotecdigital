@@ -26,7 +26,7 @@ const fr = {
       "cloud": "Cloud Tunisie et France : ingénieur cloud AWS | Koyotec",
       "cloud/consultant-aws-tunisie": "Consultant AWS en Tunisie · Ingénieur cloud | Koyotec",
       "cloud/migration-cloud-tunisie": "Migration cloud en Tunisie vers AWS | Koyotec",
-      "cloud/consultant-aws-france": "Consultant AWS nearshore pour la France | Koyotec",
+      "cloud/consultant-aws-france": "Consultant cloud AWS nearshore pour la France | Koyotec",
       medalydridi: "Med Ali Dridi, fondateur et stratège cloud & IA | Koyotec",
       "cloud-costs": "Coûts AWS : NAT, inter-zones, Spot | Koyotec",
       "cloud-costs/nat-instance": "NAT Gateway ou instance NAT : le vrai coût par Région AWS",
@@ -71,7 +71,7 @@ const fr = {
       "cloud/migration-cloud-tunisie":
         "Migration cloud en Tunisie et partout dans le monde vers AWS, étape par étape et sans arrêter votre activité : inventaire, plan, bascule. Audit à prix fixe.",
       "cloud/consultant-aws-france":
-        "Consultant cloud AWS pour la France et le monde entier, depuis Tunis : migration AWS nearshore, horaires proches, données dans votre région.",
+        "Consultant cloud AWS pour la France et le monde, depuis Tunis : audit de 2 semaines à prix fixe, horaires proches de Paris, données dans votre région AWS.",
       medalydridi:
         "Mohamed Ali Dridi, fondateur de KOYOTEC : double ingénieur, ingénieur cloud et DevOps, stratège business IA et cloud. Parcours, conférences et profils.",
     },
