@@ -271,7 +271,8 @@ const cloudFr = {
         // premier écran : le délai de réponse sous les boutons, puis la ligne de preuves (LIFT urgence et anxiété)
         heroTrust: true,
         // 9 déc. 2026 : comparaison, prix, questions à poser et bande d'audit à mi-page (LIFT : valeur, anxiété, clarté), date pour le schéma
-        updated: "2026-12-09",
+        // 10 déc. 2026 : titre et description réécrits (accroche : offre claire + repères de prix), voir lift-consultant-aws-france, section 10
+        updated: "2026-12-10",
         auditBand: true,
         explain: {
           header: ["01", "Le nearshore, simplement"],

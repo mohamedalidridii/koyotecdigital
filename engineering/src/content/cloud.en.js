@@ -269,7 +269,8 @@ const cloudEn = {
         // first screen: the reply time under the buttons, then the proof row (LIFT urgency and anxiety)
         heroTrust: true,
         // 9 Dec 2026: comparison, price, questions to ask and a mid-page audit band (LIFT: value, anxiety, clarity), date for the schema
-        updated: "2026-12-09",
+        // 10 Dec 2026: title and description rewritten (hook: clear offer + price benchmark), see lift-consultant-aws-france, section 10
+        updated: "2026-12-10",
         auditBand: true,
         explain: {
           header: ["01", "Nearshore, plainly"],
