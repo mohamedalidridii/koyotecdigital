@@ -32,14 +32,19 @@ const loadTurnstile = () =>
     document.head.appendChild(sc);
   }));
 
+// a Turnstile token lasts 5 minutes: past 4, treat it as spent
+const TOKEN_FRESH_MS = 4 * 60 * 1000;
+
 function turnstileWidget(slot, lang) {
   let id = null;
   let token = "";
+  let issuedAt = 0;
   let waiting = [];
   let dead = false;
   let onToken = null;
   const settle = (t) => {
     token = t;
+    issuedAt = t ? Date.now() : 0;
     waiting.forEach((fn) => fn(t));
     waiting = [];
     if (t && onToken) onToken(t);
@@ -74,7 +79,18 @@ function turnstileWidget(slot, lang) {
     // tokens are single-use: get a fresh one after every submission
     reset: () => {
       token = "";
+      issuedAt = 0;
       if (id !== null) window.turnstile?.reset(id);
+    },
+    // a visitor may take longer than a token lasts to fill the form. Before sending, replace a token
+    // that is old or gone: background tabs throttle timers, so the expiry callback can come late or never
+    // (8 Dec: a submit after 8 minutes left with no token and got a 403)
+    ensureFresh: () => {
+      if (id === null || slot.offsetHeight > 0) return; // not rendered, or a challenge is waiting for the visitor
+      if (token && Date.now() - issuedAt < TOKEN_FRESH_MS) return;
+      token = "";
+      issuedAt = 0;
+      window.turnstile?.reset(id);
     },
     destroy: () => {
       dead = true;
@@ -273,7 +289,7 @@ export function careersForm(scope, { ready = Promise.resolve() } = {}) {
     label.textContent = labelText;
     progress(0, 0.6);
   };
-  const fail = (code) => {
+  const fail = (code, reason = "") => {
     idle();
     if (code === 413 || code === 415) {
       input.value = "";
@@ -281,6 +297,8 @@ export function careersForm(scope, { ready = Promise.resolve() } = {}) {
       err.textContent = code === 413 ? form.dataset.cvBig : form.dataset.cvBad;
       return say("");
     }
+    // 400: the server refused a field, and "try again in a moment" cannot fix that
+    if (code === 400) return say((reason === "email" ? form.dataset.badEmail : form.dataset.invalid) || form.dataset.error, true);
     say(code === 429 ? form.dataset.limit : code === 403 ? form.dataset.captcha : form.dataset.error, true);
   };
   const success = () => {
@@ -331,6 +349,7 @@ export function careersForm(scope, { ready = Promise.resolve() } = {}) {
     say("");
     progress(0.04);
     if (human) {
+      human.ensureFresh();
       // usually the token is already there; otherwise give Cloudflare a moment
       let t = await human.token(4000);
       if (!t && human.challenged()) {
@@ -353,7 +372,16 @@ export function careersForm(scope, { ready = Promise.resolve() } = {}) {
     xhr.timeout = 90000;
     // the upload is most of the wait; keep the last tenth for the server sending the mail
     xhr.upload.onprogress = (ev) => ev.lengthComputable && progress(0.04 + (ev.loaded / ev.total) * 0.86);
-    xhr.onload = () => (xhr.status === 200 ? success() : fail(xhr.status));
+    xhr.onload = () => {
+      if (xhr.status === 200) return success();
+      let reason = "";
+      try {
+        reason = JSON.parse(xhr.responseText).error || "";
+      } catch {
+        // not JSON: the generic message will do
+      }
+      fail(xhr.status, reason);
+    };
     xhr.onerror = xhr.ontimeout = () => fail(0);
     xhr.send(body);
   });

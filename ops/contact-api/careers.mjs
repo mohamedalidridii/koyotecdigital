@@ -143,6 +143,7 @@ function validate({ fields, file }, { oneLine, EMAIL }) {
   const contractKey = f("contract", 20);
   const message = String(fields.message ?? "").trim().slice(0, 3000);
   let link = f("link", 300);
+  let linkNote = "";
 
   if (!name) throw new HttpError(400, "name");
   if (!EMAIL.test(email)) throw new HttpError(400, "email");
@@ -151,14 +152,18 @@ function validate({ fields, file }, { oneLine, EMAIL }) {
   if (roleKey === "other" && !other) throw new HttpError(400, "other");
   if (!CONTRACTS[contractKey]) throw new HttpError(400, "contract");
   if (fields.consent !== "yes") throw new HttpError(400, "consent");
+  // optional field typed by hand ("non", "N/A", a name…): a value that is not a web address must
+  // never cost an application. It reaches the founder as plain text, not as a link.
   if (link) {
+    const typed = link;
     if (!/^https?:\/\//i.test(link)) link = `https://${link}`;
     try {
       const u = new URL(link);
       if (!/^https?:$/.test(u.protocol) || !u.hostname.includes(".")) throw 0;
       link = u.href;
     } catch {
-      throw new HttpError(400, "link");
+      link = "";
+      linkNote = typed;
     }
   }
 
@@ -168,7 +173,7 @@ function validate({ fields, file }, { oneLine, EMAIL }) {
   if (!type || !type.magic(file.content)) throw new HttpError(415, "cv type");
 
   return {
-    lang, name, email, phone, link, message,
+    lang, name, email, phone, link, linkNote, message,
     pole: pole.label,
     role: roleKey === "other" ? `Autre : ${other}` : pole.roles[roleKey],
     contract: CONTRACTS[contractKey],
@@ -184,7 +189,7 @@ function founderMail(a, ip) {
     ["Pôle", a.pole],
     ["Profil", a.role],
     ["Contrat", a.contract],
-    ["Lien", a.link || "—"],
+    ["Lien", a.link || (a.linkNote ? `${a.linkNote} (non reconnu)` : "—")],
     ["Langue du formulaire", a.lang.toUpperCase()],
   ];
   const text = `Nouvelle candidature spontanée\n\n${rows.map(([k, v]) => `${k} : ${v}`).join("\n")}\n\n${a.message ? `Message :\n${a.message}\n\n` : ""}CV en pièce jointe : ${a.attachment.filename}\n(IP ${ip})`;
@@ -260,9 +265,18 @@ export async function handleCareers(req, res, ctx) {
       return send(res, 429, { error: "daily limit" }, origin);
     }
     app = validate(parsed, ctx);
-    if (!(await humanCheck(parsed.fields["cf-turnstile-response"], ip))) return send(res, 403, { error: "captcha" }, origin);
+    const token = parsed.fields["cf-turnstile-response"];
+    if (!(await humanCheck(token, ip))) {
+      // humanCheck only logs what Cloudflare refused; a token that never arrived would leave no trace
+      console.warn(`careers rejected: 403 captcha, ${token ? "token refused" : "no token sent"}`);
+      return send(res, 403, { error: "captcha" }, origin);
+    }
   } catch (err) {
-    if (err instanceof HttpError) return send(res, err.status, { error: err.message }, origin);
+    if (err instanceof HttpError) {
+      // refusals leave no other trace: log the reason only (no personal data) to trace "the form doesn't work" reports
+      console.warn(`careers rejected: ${err.status} ${err.message}`);
+      return send(res, err.status, { error: err.message }, origin);
+    }
     console.error("careers parse error:", err.message);
     return send(res, 400, { error: "invalid body" }, origin);
   }
