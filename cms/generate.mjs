@@ -202,6 +202,15 @@ const icon = (k) => `<svg class="mega-svg" viewBox="0 0 24 24" aria-hidden="true
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+// Umami replays + heatmaps: recorder.js (~190 KB) is injected after the load event, on the live domain only.
+// A defer tag would hold /scripts/main.js (a module script runs after every defer script) until the analytics
+// VPS answers. Off the live domain the tracker sends nothing, so the recorder would have no session to attach to.
+// What is recorded (on/off, sample rates, masking) is set in Umami: website settings, "Replays & Heatmaps".
+const recorderLoader = (a) =>
+  `addEventListener("load",function(){if(["www.koyotec.digital","koyotec.digital"].indexOf(location.hostname)<0)return;` +
+  `var s=document.createElement("script");s.src=${JSON.stringify(a.recorder)};` +
+  `s.setAttribute("data-website-id",${JSON.stringify(a.id)});document.head.appendChild(s)})`;
+
 // [[word]] -> highlighted word, applied after escaping
 const inline = (s) => esc(s).replace(/\[\[(.+?)\]\]/g, '<span class="highlight">$1</span>');
 
@@ -382,7 +391,7 @@ ${altFr ? `    <link rel="alternate" hreflang="fr" href="${esc(SITE + altFr)}" /
     <link rel="preload" href="/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/geist-variable.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/css/main.css" />
-${G.analytics?.id ? `    <script defer src="${esc(G.analytics.src)}" data-website-id="${esc(G.analytics.id)}" data-domains="www.koyotec.digital,koyotec.digital" data-performance="true" data-errors="true"></script>\n` : ""}    <script type="application/ld+json">${ldJson(ld)}</script>
+${G.analytics?.id ? `    <script defer src="${esc(G.analytics.src)}" data-website-id="${esc(G.analytics.id)}" data-domains="www.koyotec.digital,koyotec.digital" data-performance="true" data-errors="true"></script>\n` : ""}${G.analytics?.id && G.analytics.recorder ? `    <script>${recorderLoader(G.analytics)}</script>\n` : ""}    <script type="application/ld+json">${ldJson(ld)}</script>
   </head>`;
   }
 
