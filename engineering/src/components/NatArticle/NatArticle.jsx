@@ -180,7 +180,7 @@ export default function NatArticle() {
 
         <Block title={s.fit.title}>
           <ol className={styles.questions}>{s.fit.questions.map((q) => <li key={q}>{q}</li>)}</ol>
-          {s.fit.paras.map((x) => <p key={x.slice(0, 32)} className={styles.para}>{x}</p>)}
+          {(s.fit.paras || []).map((x) => <p key={x.slice(0, 32)} className={styles.para}>{x}</p>)}
         </Block>
 
         <Block title={s.setup.title}>
