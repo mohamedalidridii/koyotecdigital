@@ -448,6 +448,7 @@ AWS Skill Builder propose plus de 900 cours en ligne gratuits, dont les cours of
 ### Et le programme réservé aux partenaires AWS ?
 
 Vous avez peut-être entendu parler de vouchers à 100 % via « AWS Partner Certification Readiness ». Ce programme est réservé aux employés des entreprises partenaires d'AWS. On s'y inscrit avec l'e-mail professionnel de l'entreprise, ce qui permet à AWS de vérifier l'éligibilité. Chez KOYOTEC, partenaire AWS, notre équipe suit les sessions de novembre 2026. Si vous travaillez chez un partenaire AWS, renseignez-vous auprès de votre entreprise. Sinon, les programmes ci-dessus sont la voie officielle.
+Si vous êtes plutôt côté entreprise que côté examen, nous accompagnons aussi les équipes sur leur compte AWS. Voir notre offre de [consultant AWS en France](/engineering/cloud/consultant-aws-france/) ou de [consultant AWS en Tunisie](/engineering/cloud/consultant-aws-tunisie/).
 
 ### Le plan le plus rapide
 
@@ -1087,6 +1088,7 @@ AWS Skill Builder offers more than 900 free online courses, including the offici
 ### What about the program for AWS partners?
 
 You may have heard of 100% vouchers through "AWS Partner Certification Readiness". That program is reserved for employees of AWS partner companies. You register with the company's work email, which is how AWS checks eligibility. At KOYOTEC, an AWS partner, our team is taking the November 2026 sessions. If you work for an AWS partner, ask your company. Otherwise, the programs above are the official route.
+If you are on the company side rather than the exam side, we also help teams with their AWS accounts. See what we do as an [AWS consultant in France](/engineering/en/cloud/consultant-aws-france/) or an [AWS consultant in Tunisia](/engineering/en/cloud/consultant-aws-tunisie/).
 
 ### The fastest plan
 

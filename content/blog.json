@@ -48,7 +48,7 @@
         ],
         [
           "Et le programme réservé aux partenaires AWS ?",
-          "Vous avez peut-être entendu parler de vouchers à 100 % via « AWS Partner Certification Readiness ». Ce programme est réservé aux employés des entreprises partenaires d'AWS. On s'y inscrit avec l'e-mail professionnel de l'entreprise, ce qui permet à AWS de vérifier l'éligibilité. Chez KOYOTEC, partenaire AWS, notre équipe suit les sessions de novembre 2026. Si vous travaillez chez un partenaire AWS, renseignez-vous auprès de votre entreprise. Sinon, les programmes ci-dessus sont la voie officielle."
+          "Vous avez peut-être entendu parler de vouchers à 100 % via « AWS Partner Certification Readiness ». Ce programme est réservé aux employés des entreprises partenaires d'AWS. On s'y inscrit avec l'e-mail professionnel de l'entreprise, ce qui permet à AWS de vérifier l'éligibilité. Chez KOYOTEC, partenaire AWS, notre équipe suit les sessions de novembre 2026. Si vous travaillez chez un partenaire AWS, renseignez-vous auprès de votre entreprise. Sinon, les programmes ci-dessus sont la voie officielle.\n\nSi vous êtes plutôt côté entreprise que côté examen, nous accompagnons aussi les équipes sur leur compte AWS. Voir notre offre de [consultant AWS en France](/engineering/cloud/consultant-aws-france/) ou de [consultant AWS en Tunisie](/engineering/cloud/consultant-aws-tunisie/)."
         ],
         [
           "Le plan le plus rapide",
@@ -78,15 +78,15 @@
           "Cloud Practitioner pour les bases du cloud, ou AI Practitioner si vous visez l'IA. Ensuite, le voucher de -50 % rend Solutions Architect – Associate beaucoup moins chère."
         ]
       ],
-      "cta_h": "Vous préparez une certification AWS ?",
+      "cta_h": "Côté entreprise ? Commencez par un audit cloud & DevOps en deux semaines, à prix fixe.",
       "cta_links": [
         [
-          "/engineering/",
-          "KOYOTEC Engineering"
+          "/engineering/contact/?need=devops-audit#project-form",
+          "Demander l’audit"
         ],
         [
-          "/contact",
-          "Nous contacter"
+          "https://wa.me/21652405699?text=Bonjour%20KOYOTEC%20Engineering%2C%20je%20souhaite%20un%20devis%20pour%20l%E2%80%99audit%20cloud%20%26%20DevOps%20de%20deux%20semaines.",
+          "Ou écrire sur WhatsApp"
         ]
       ]
     },
@@ -311,7 +311,7 @@
         ],
         [
           "What about the program for AWS partners?",
-          "You may have heard of 100% vouchers through \"AWS Partner Certification Readiness\". That program is reserved for employees of AWS partner companies. You register with the company's work email, which is how AWS checks eligibility. At KOYOTEC, an AWS partner, our team is taking the November 2026 sessions. If you work for an AWS partner, ask your company. Otherwise, the programs above are the official route."
+          "You may have heard of 100% vouchers through \"AWS Partner Certification Readiness\". That program is reserved for employees of AWS partner companies. You register with the company's work email, which is how AWS checks eligibility. At KOYOTEC, an AWS partner, our team is taking the November 2026 sessions. If you work for an AWS partner, ask your company. Otherwise, the programs above are the official route.\n\nIf you are on the company side rather than the exam side, we also help teams with their AWS accounts. See what we do as an [AWS consultant in France](/engineering/en/cloud/consultant-aws-france/) or an [AWS consultant in Tunisia](/engineering/en/cloud/consultant-aws-tunisie/)."
         ],
         [
           "The fastest plan",
@@ -341,15 +341,15 @@
           "Cloud Practitioner for cloud basics, or AI Practitioner if you are aiming for AI. After that, the 50% voucher makes Solutions Architect – Associate much cheaper."
         ]
       ],
-      "cta_h": "Preparing for an AWS certification?",
+      "cta_h": "On the company side? Start with a cloud & DevOps audit in two weeks, at a fixed price.",
       "cta_links": [
         [
-          "/engineering/en/",
-          "KOYOTEC Engineering"
+          "/engineering/en/contact/?need=devops-audit#project-form",
+          "Request the audit"
         ],
         [
-          "/en/contact",
-          "Contact us"
+          "https://wa.me/21652405699?text=Hello%20KOYOTEC%20Engineering%2C%20I%20would%20like%20a%20quote%20for%20the%20two-week%20cloud%20%26%20DevOps%20audit.",
+          "Or message us on WhatsApp"
         ]
       ]
     },
