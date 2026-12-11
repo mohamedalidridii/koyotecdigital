@@ -6,7 +6,7 @@ import { DICTS } from "@/lib/i18n";
 import { founderSchema } from "@/lib/schema";
 
 // the founder on the Engineering site: who leads the team, his two jobs (engineering and strategy),
-// path, talks and verifiable profiles; the full personal story lives on koyotec.digital/medalydridi
+// story, path, talks and verifiable profiles (the former koyotec.digital/medalydridi pages were merged in on 11 Dec 2026)
 export default function FounderPage({ lang }) {
   const t = DICTS[lang];
   const f = t.founderPage;

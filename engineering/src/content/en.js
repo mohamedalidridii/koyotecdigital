@@ -26,7 +26,7 @@ const en = {
       "cloud/consultant-aws-tunisie": "AWS Consultant in Tunisia · Cloud Engineer | Koyotec",
       "cloud/migration-cloud-tunisie": "Cloud Migration in Tunisia to AWS | Koyotec",
       "cloud/consultant-aws-france": "AWS Cloud Consultant France: 2-Week Fixed-Price Audit | KOYOTEC", // 53 chars
-      medalydridi: "Med Ali Dridi, founder and AI/cloud strategist | Koyotec",
+      medalydridi: "Mohamed Ali Dridi (Med Ali Dridi) · Founder of KOYOTEC", // 54 chars: the name people search, both spellings
       "cloud-costs": "AWS cost scenarios: NAT, cross-AZ, Spot | Koyotec",
       "cloud-costs/nat-instance": "AWS NAT Gateway vs fck-nat Instance: Cost by AWS Region",
       "cloud-costs/kubernetes-gpu": "Kubernetes GPU cost optimization: MIG, time-slicing, DRA",
@@ -78,7 +78,7 @@ const en = {
       "cloud/consultant-aws-france":
         "How much does an AWS consultant cost? 2026 benchmarks in Paris: €580 to €780 per day excl. VAT. With us: a 2-week fixed-price audit, then no commitment.",
       medalydridi:
-        "Mohamed Ali Dridi, founder of KOYOTEC: double engineer, cloud and DevOps engineer, AI/cloud business strategist. Path, talks and public profiles.",
+        "Mohamed Ali Dridi (Med Ali Dridi), founder of KOYOTEC: double engineer, cloud and DevOps, AI/cloud strategist. Path, talks and public profiles.",
     },
   },
 

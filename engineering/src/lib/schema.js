@@ -3,6 +3,9 @@ import { localize } from "@/lib/i18n";
 export const SITE = "https://www.koyotec.digital/engineering";
 export const ORG_ID = `${SITE}/#organization`;
 export const pageUrl = (lang, route) => `${SITE}${localize(lang, route)}/`.replace(/\/\/$/, "/");
+// the founder is one Person entity for the whole website; his page is the Engineering profile since 11 Dec 2026
+// (the former koyotec.digital/medalydridi page now 301s to it). cms/generate.mjs uses the same id.
+export const FOUNDER_ID = "https://www.koyotec.digital/engineering/medalydridi/#person";
 
 // Koyotec Engineering, the engineering arm of KOYOTEC (same organisation data as koyotec.digital)
 export const ORGANIZATION = {
@@ -43,7 +46,7 @@ export const ORGANIZATION = {
         "Predictive maintenance",
       ],
       parentOrganization: { "@id": "https://www.koyotec.digital/#organization" },
-      founder: { "@id": "https://www.koyotec.digital/medalydridi#person" },
+      founder: { "@id": FOUNDER_ID },
       sameAs: ["https://www.linkedin.com/company/88672837"],
     },
     {
@@ -59,7 +62,6 @@ export const ORGANIZATION = {
 
 // cloud pages (/cloud and its three landing pages): a Service offered by the organisation, written and
 // delivered by the founder, plus the breadcrumb trail Engineering > Cloud > page
-const FOUNDER_ID = "https://www.koyotec.digital/medalydridi#person";
 const CLOUD_AREA = {
   hub: ["Tunisia", "France", "Europe", "Middle East", "Asia"],
   consultantTn: ["Tunisia", "Europe", "Middle East", "Asia"],
@@ -166,8 +168,7 @@ export function serviceSchema({ lang, route, name, serviceType, description, are
   };
 }
 
-// founder page of the Engineering site: a ProfilePage about the same Person entity as koyotec.digital/medalydridi,
-// so search engines merge both pages into one identity
+// founder page of the Engineering site: the ProfilePage of the founder, the only one on the website
 export function founderSchema({ lang, title, description, jobTitles, sameAs }) {
   const url = pageUrl(lang, "/medalydridi");
   return {
@@ -189,7 +190,7 @@ export function founderSchema({ lang, title, description, jobTitles, sameAs }) {
           jobTitle: jobTitles,
           image: "https://www.koyotec.digital/founder/portrait.webp",
           worksFor: { "@id": ORG_ID },
-          sameAs: ["https://www.koyotec.digital/medalydridi", ...sameAs],
+          sameAs,
         },
       },
       {

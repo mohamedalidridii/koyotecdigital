@@ -1,6 +1,7 @@
 // Copy for the founder page of the Engineering site (/medalydridi). Written in the third person, with the
-// engineering and strategy angle; the full personal story stays on koyotec.digital/medalydridi.
-// founder.en.js mirrors these keys exactly. Merged into fr.js. Facts only, as published on the main founder page.
+// engineering and strategy angle. Since 11 Dec 2026 this is the only founder page: the former koyotec.digital/medalydridi
+// pages (story, full timeline, photos, social profiles) were merged in here and now 301 to it.
+// founder.en.js mirrors these keys exactly. Merged into fr.js. Facts only, as published on the former main founder page.
 
 const founderFr = {
   founderPage: {
@@ -11,7 +12,7 @@ const founderFr = {
     portraitAlt: "Portrait de Mohamed Ali Dridi (Med Ali Dridi), fondateur de KOYOTEC",
     stageAlt: "Med Ali Dridi en conférence, expliquant un réseau de neurones",
     ctaWork: "Travailler avec nous",
-    ctaStory: "Son histoire complète",
+    ctaStory: "Son histoire",
 
     numbers: {
       header: ["En chiffres", "Depuis 2022"],
@@ -38,13 +39,40 @@ const founderFr = {
       },
     },
 
+    story: {
+      header: ["L'histoire", "Du diplôme au cloud"],
+      title: "De la mécatronique au cloud, en quatre chapitres.",
+      chapters: [
+        ["De la mécatronique au code", "Mohamed Ali Dridi est diplômé ingénieur en mécatronique, robotique et automatisation en 2020. Ces bases d'ingénierie lui ont appris la rigueur ; c'est pourtant l'informatique qui l'a happé. Après une année de freelance en développement full stack, il a fondé KOYOTEC en 2022."],
+        ["KOYOTEC", "KOYOTEC est une agence digitale qui livre des solutions web créatives dans le monde entier. Avec l'équipe, il a livré plus de 50 projets pour des startups, et accompagné 38 startups de bout en bout comme partenaire technique de la Westerwelle Foundation, entre Tunis, Kigali et Arusha. Côté infrastructure, il conçoit des architectures cloud qui tiennent la charge : Kubernetes, Kafka, PostgreSQL, Terraform, CI/CD. C'est aujourd'hui la spécialité de Koyotec Engineering : l'ingénierie cloud AWS, partout dans le monde."],
+        ["Revenir aux bancs de l'école", "En 2024, il est retourné en école d'ingénieurs, en génie informatique, pour maîtriser le machine learning. Avec un objectif précis : construire un modèle d'IA capable d'aider à détecter tôt la sclérodermie. Un projet né d'une histoire personnelle, qu'il a présenté sous le titre « The Algorithm of Grief »."],
+        ["Enseigner la tech, en tunisien", "Depuis 2025, il partage chaque semaine du contenu sur le DevOps, le cloud, l'architecture logicielle et Linux, sur Instagram, TikTok et YouTube, et en live sur Kick. Il l'explique en dialecte tunisien, pour démystifier ces métiers et aider d'autres développeurs à passer au DevOps et au cloud. Il a aussi fondé Localhost Community, un espace d'entraide pour les passionnés d'IT du monde arabe, devenu O'Reilly Community Partner."],
+      ],
+    },
+
     timeline: {
-      header: ["Parcours", "2022 à aujourd'hui"],
-      title: "Les étapes depuis 2022.",
+      header: ["Parcours", "2015 à aujourd'hui"],
+      title: "Les grandes étapes.",
       items: [
+        { year: "2015–2020", text: "Diplôme d'ingénieur en mécatronique, robotique et automatisation." },
+        { year: "2021", text: "Développeur full stack freelance." },
         { year: "2022", text: "Fondation de KOYOTEC à Tunis." },
-        { year: "2025", text: "Fondation de Localhost Community, devenue O'Reilly Community Partner. TN-Container, une alternative open source à Docker écrite en Go." },
-        { year: "2026", text: "Speaker aux AI Community Days Tunis. Finaliste JCI Ten Outstanding Young Persons of the World, Tunisie 2026." },
+        { year: "2024", text: "Retour en génie informatique, spécialisation machine learning." },
+        { year: "2025", text: "Premières vidéos tech. Instructeur « Docker 101 » à Orbit 1.0 (IEEE INSAT). Conférence à Fork it! sur la détection précoce de la sclérodermie." },
+        { year: "2025", text: "Fondation de Localhost Community, devenue O'Reilly Community Partner. TN-Container, une alternative open source à Docker écrite en Go. LSSA, une extension Git open source." },
+        { year: "2025", text: "Speaker au Gigwave Forum (Bizerte) et à PyFAC (Sfax) : du freelance à l'agence digitale." },
+        { year: "2026", text: "AI Community Days Tunis : conférence « The Algorithm of Truth » à l'AI Innovation Summit de Leaders University (29 avril, IACE Tunis)." },
+        { year: "2026", text: "Finaliste JCI Ten Outstanding Young Persons of the World (TOYP) Tunisie 2026, catégorie Développement scientifique et/ou technologique, sur proposition de la JCI Ouardanine." },
+      ],
+    },
+
+    photos: {
+      header: ["En images", "Sur scène et sur le terrain"],
+      items: [
+        { src: "talk-name", alt: "Mohamed Ali Dridi sur scène, présenté comme fondateur de KOYOTEC et créateur de contenu" },
+        { src: "talk-network", alt: "Mohamed Ali Dridi expliquant un réseau de neurones pendant sa conférence" },
+        { src: "talk-llm", alt: "Mohamed Ali Dridi expliquant le fonctionnement d'un grand modèle de langage" },
+        { src: "field", alt: "Mohamed Ali Dridi dans un champ, devant des collines et des éoliennes" },
       ],
     },
 
@@ -75,6 +103,9 @@ const founderFr = {
         { label: "Sessionize", handle: "mohamed-ali-dridi", href: "https://sessionize.com/mohamed-ali-dridi/" },
         { label: "AI Community Days", handle: "speaker", href: "https://aicommunitydays.ai/speakers/mohamed-ali-dridi" },
         { label: "dev.to", handle: "medalydridi", href: "https://dev.to/medalydridi" },
+        { label: "Community Days", handle: "speaker", href: "https://www.communitydays.org/profile/spk/07e3ca0a-9cf0-41e7-92b2-72d9d04dc030" },
+        { label: "TikTok", handle: "@medaly.dridi", href: "https://www.tiktok.com/@medaly.dridi" },
+        { label: "Kick", handle: "medaly-dridi", href: "https://kick.com/medaly-dridi" },
       ],
     },
   },

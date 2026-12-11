@@ -24,10 +24,9 @@ function Head({ header }) {
 }
 
 export default function FounderProfile() {
-  const { t, lang, href } = useLang();
+  const { t, href } = useLang();
   const f = t.founderPage;
   const heroRef = useRef(null);
-  const storyHref = lang === "en" ? "https://www.koyotec.digital/en/medalydridi" : "https://www.koyotec.digital/medalydridi";
 
   // the name, roles and actions are on screen at once (they used to fade in after a second)
   return (
@@ -65,7 +64,7 @@ export default function FounderProfile() {
             <Button variant="primary" href={href("/contact")} event="founder-cta" eventPlace="engineering-founder">
               {f.ctaWork}
             </Button>
-            <Button variant="secondary" href={storyHref} event="founder-story" eventPlace="engineering-founder">
+            <Button variant="secondary" href="#story" event="founder-story" eventPlace="engineering-founder">
               {f.ctaStory}
             </Button>
           </div>
@@ -109,6 +108,24 @@ export default function FounderProfile() {
         </div>
       </section>
 
+      <section id="story" className={styles.section}>
+        <Head header={f.story.header} />
+        <div className="container">
+          <Copy>
+            <h2 className={styles.h2}>{f.story.title}</h2>
+          </Copy>
+          <ol className={styles.chapters}>
+            {f.story.chapters.map(([title, text], n) => (
+              <li key={title}>
+                <span className={styles.chapterNo}>{String(n + 1).padStart(2, "0")}</span>
+                <h3 className={styles.h3}>{title}</h3>
+                <p>{text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       <section className={styles.section}>
         <Head header={f.timeline.header} />
         <div className={`container ${styles.split}`}>
@@ -128,6 +145,29 @@ export default function FounderProfile() {
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section className={styles.section}>
+        <Head header={f.photos.header} />
+        <div className="container">
+          {/* the photos live on the main site (/founder), same domain: one copy for the whole website */}
+          <ul className={styles.photos}>
+            {f.photos.items.map((ph) => (
+              <li key={ph.src}>
+                <img
+                  src={`/founder/${ph.src}-640.webp`}
+                  srcSet={`/founder/${ph.src}-640.webp 640w, /founder/${ph.src}.webp 1280w`}
+                  sizes="(max-width: 768px) 46vw, 22vw"
+                  alt={ph.alt}
+                  width="640"
+                  height="853"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

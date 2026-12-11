@@ -471,3 +471,59 @@
     mask-image: none;
   }
 }
+
+/* ---------- story: the four chapters (merged from the former koyotec.digital/medalydridi page) ---------- */
+.chapters {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 4vw, 3.5rem) clamp(2rem, 5vw, 5rem);
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+  padding-top: clamp(1.5rem, 3vw, 3rem);
+  border-top: 1px solid var(--base-400);
+}
+
+.chapters li {
+  max-width: 36rem;
+}
+
+.chapterNo {
+  display: block;
+  margin-bottom: 1rem;
+  font-family: var(--font-google-sans-code), monospace;
+  font-size: 0.8rem;
+  color: var(--base-300);
+}
+
+.chapters p {
+  margin-top: 0.9rem;
+  font-size: 1.1rem;
+  line-height: 1.55;
+}
+
+/* ---------- photos ---------- */
+.photos {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: clamp(1.5rem, 3vw, 3rem);
+}
+
+.photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: rgba(13, 13, 13, 0.06);
+}
+
+@media (max-width: 1000px) {
+  .chapters {
+    grid-template-columns: 1fr;
+  }
+  .photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
