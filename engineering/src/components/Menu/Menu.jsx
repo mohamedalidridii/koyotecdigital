@@ -12,9 +12,9 @@ import { SplitText } from "gsap/SplitText";
 import { useLenis } from "lenis/react";
 
 import Logo from "@/components/Logo";
+import LangSwitch from "@/components/LangSwitch";
 
 import { useLang } from "@/lib/useLang";
-import { localize } from "@/lib/i18n";
 import { CLOUD_PAGES } from "@/lib/cloudPages";
 import { CLOUD_COSTS } from "@/content/cloudCosts";
 
@@ -77,7 +77,6 @@ function MenuPanel() {
   const lenis = useLenis();
   const { t, lang, route, href } = useLang();
   const NAV_LINKS = t.nav.map((link) => ({ ...link, href: href(link.route) }));
-  const other = lang === "en" ? "fr" : "en";
 
   isOpenRef.current = isOpen;
 
@@ -401,17 +400,7 @@ function MenuPanel() {
               <a href={t.menu.backHref}>{t.menu.back}</a>
             </div>
           </div>
-          <Link
-            href={localize(other, route)}
-            hrefLang={other}
-            lang={other}
-            data-track="lang-switch"
-            data-track-to={other}
-            aria-label={t.menu.switchName}
-            className={`${styles.deskLink} ${styles.lang}`}
-          >
-            {t.menu.switchLabel}
-          </Link>
+          <LangSwitch className={styles.lang} />
           <Link href={href("/contact")} className={styles.deskCta} data-track="nav-contact">
             {t.navContact.title} <FiArrowRight aria-hidden="true" />
           </Link>
@@ -453,17 +442,7 @@ function MenuPanel() {
           <a href={t.menu.backHref} className={`mono sm ${styles.reveal}`}>
             {t.menu.back}
           </a>
-          <Link
-            href={localize(other, route)}
-            hrefLang={other}
-            lang={other}
-            data-track="lang-switch"
-            data-track-to={other}
-            aria-label={t.menu.switchName}
-            className={`mono sm ${styles.reveal}`}
-          >
-            {t.menu.switchLabel}
-          </Link>
+          <LangSwitch variant="list" className={`mono sm ${styles.reveal}`} />
         </div>
 
         <Link href={href("/contact")} className={styles.contact}>
