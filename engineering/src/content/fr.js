@@ -33,6 +33,9 @@ const fr = {
       "cloud-costs/kubernetes-gpu": "Coûts GPU sur Kubernetes : MIG, time-slicing et DRA",
       "cloud-costs/aws-cost-audit": "Audit des coûts AWS en 2 semaines | Koyotec",
       "devops-trends-2027": "Tendances DevOps 2027–2028 : 6 changements à préparer",
+      "cloud/consultant-aws-france": "Consultant AWS France : accompagnement & audit 2 semaines", // 57 chars
+      "cloud-costs/nat-instance": "NAT Gateway AWS ou instance NAT (fck-nat) : coût par Région", // 59 chars
+      "devops-trends-2027": "Tendances DevOps 2027–2028 : 6 changements & feuille de route", // 61 chars
       architecture: "Architecture cloud de référence en 3D | Koyotec",
     },
     descriptions: {
@@ -62,6 +65,13 @@ const fr = {
         "NAT Gateways en dev et staging ou instance NAT t4g.nano : prix vérifiés pour 5 Régions AWS, exemple chiffré, calculateur et pièges à éviter.",
       "cloud-costs/aws-cost-audit":
         "Audit des coûts AWS en 2 semaines, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Prix fixe.",
+      "devops-trends-2027":
+        "Tendances et feuille de route DevOps 2027–2028 : coûts GPU Kubernetes (DRA), identité des agents IA, TLS post-quantique, CEL, eBPF et confidential compute.", // 155 chars
+      "cloud-costs/nat-instance":
+        "NAT Gateways en dev/staging ou instance NAT t4g.nano (fck-nat) : prix vérifiés pour 5 Régions AWS, exemple chiffré, calculateur et pièges.", // 138 chars
+      "cloud/consultant-aws-france":
+        "Combien coûte un consultant AWS en France ? Repères 2026 à Paris : 580 à 780 € HT/j. Accompagnement vers AWS et audit de 2 semaines à prix fixe.", // 144 chars
+        
       nearshore:
         "Une équipe DevOps et cloud nearshore à Tunis, pour des entreprises partout dans le monde : Europe, Golfe, Asie, Afrique. Audit de 2 semaines à prix fixe.",
       "cloud":
@@ -215,9 +225,10 @@ const fr = {
       calcLink: "Essayer le calculateur de GPU inactifs",
     },
     "cloud-costs/nat-instance": {
-      title: "NAT Gateway",
-      subtitle: "ou instance NAT",
-      description: "Ce que coûtent les NAT Gateways dans chaque compte de dev et de staging, ce que coûte une petite instance NAT, et quand ne pas changer. Prix pour cinq Régions AWS.",
+      title: "NAT Gateway AWS",
+      subtitle: "ou instance NAT (fck-nat)",
+      description:
+        "Ce que coûtent les NAT Gateways (zonales et Regional) dans chaque compte de dev et staging face à une instance NAT fck-nat, et quand ne pas changer.",
     },
     "cloud-costs/aws-cost-audit": {
       title: "Audit des coûts AWS,",

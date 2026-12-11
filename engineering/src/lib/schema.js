@@ -72,7 +72,49 @@ const CLOUD_TYPE = {
   migrationTn: "Cloud migration",
   consultantFr: "Nearshore AWS cloud consulting",
 };
-
+// Technical guides (/cloud-costs/nat-instance, /cloud-costs/kubernetes-gpu, /devops-trends-2027):
+// TechArticle linked to ORG_ID and FOUNDER_ID + BreadcrumbList (FAQPage is handled by <FAQ />)
+export function guideSchema({
+  lang,
+  route,
+  headline,
+  description,
+  datePublished,
+  dateModified,
+  about = [],
+  crumbs,
+}) {
+  const url = pageUrl(lang, route);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": `${url}#article`,
+        headline,
+        description,
+        inLanguage: lang,
+        url,
+        datePublished,
+        dateModified,
+        author: { "@id": FOUNDER_ID },
+        publisher: { "@id": ORG_ID },
+        isPartOf: { "@id": `${SITE}/#website` },
+        ...(about.length ? { about } : {}),
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: crumbs.map((c, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: c.name,
+          item: pageUrl(lang, c.route),
+        })),
+      },
+    ],
+  };
+}
 export function cloudSchema({ lang, key, route, title, description, dateModified }) {
   const crumbs = [
     { name: "Koyotec Engineering", route: "/" },

@@ -7,31 +7,29 @@ import JsonLd from "@/components/JsonLd";
 
 import { DICTS, localize } from "@/lib/i18n";
 import { CLOUD_COSTS } from "@/content/cloudCosts";
-import { ORG_ID, pageUrl } from "@/lib/schema";
+import { guideSchema } from "@/lib/schema";
 import { NAT_PRICES_CHECKED } from "@/content/cloudPrices";
 
 const ROUTE = "/cloud-costs/nat-instance";
-// first published with the prices of 22 Nov; dateModified follows the last price check and content edit
 const PUBLISHED = "2026-11-22";
 
-// NAT Gateways vs NAT instances in non-production accounts: the guide, then the calculator for this
-// scenario only (same component and prices as the /cloud-costs hub), then its FAQ
 export default function NatInstancePage({ lang }) {
   const t = DICTS[lang];
   const page = t.pages["cloud-costs/nat-instance"];
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
+  const schema = guideSchema({
+    lang,
+    route: ROUTE,
     headline: t.meta.pages["cloud-costs/nat-instance"],
     description: t.natInstance.articleDescription,
-    inLanguage: lang,
-    url: pageUrl(lang, ROUTE),
     datePublished: PUBLISHED,
     dateModified: NAT_PRICES_CHECKED,
-    author: { "@type": "Person", name: "Mohamed Ali Dridi", url: pageUrl(lang, "/medalydridi") },
-    publisher: { "@id": ORG_ID },
-    about: ["Amazon VPC", "NAT Gateway", "AWS cost optimization"],
-  };
+    about: ["Amazon VPC", "NAT Gateway", "fck-nat", "AWS cost optimization"],
+    crumbs: [
+      { name: "Koyotec Engineering", route: "/" },
+      { name: CLOUD_COSTS[lang].kicker, route: "/cloud-costs" },
+      { name: page.title, route: ROUTE },
+    ],
+  });
 
   return (
     <>

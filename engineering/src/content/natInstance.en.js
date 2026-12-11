@@ -1,14 +1,13 @@
-// English copy for /cloud-costs/nat-instance (NAT Gateways vs NAT instances in non-production accounts).
-// Figures are not written here: the article component computes them from content/cloudPrices.js.
-// Mirrors natInstance.fr.js key for key. Merged into en.js.
+// English copy for /cloud-costs/nat-instance (NAT Gateways vs NAT instances in non-prod accounts).
+// Exact prices and the calculator math live in cloudPrices.js so this file stays pure copy.
 
 const natInstanceEn = {
   natInstance: {
     header: ["Guide / NAT", "Non-production accounts"],
-    title: "Three NAT Gateways per dev account is parity nobody needs.",
+    title: "AWS NAT Gateway vs. NAT Instance (fck-nat): Non-Prod Cost & Trade-Offs",
     intro: [
       "Many landing zones deploy the same network in every account: three Availability Zones, three NAT Gateways, \"for parity with production\". In production that is the right call. In dev, QA and staging accounts that move a few hundred gigabytes a month, it is mostly a fixed fee.",
-      "We priced the alternative, a single small NAT instance per account, with AWS list prices for Europe, the Middle East and US East, and wrote down when you should not make the switch.",
+      "We priced the alternative—a single t4g.nano NAT instance running fck-nat—against zonal and Regional AWS NAT Gateways across five Regions, and wrote down when you should not make the switch.",
     ],
     byline: { by: "By", checked: "Prices checked {date}" },
     sections: {
@@ -20,7 +19,7 @@ const natInstanceEn = {
         ],
       },
       glance: {
-        title: "NAT Gateway vs NAT instance at a glance",
+        title: "NAT Gateway vs. NAT instance at a glance",
         cols: ["", "NAT Gateway", "NAT instance"],
         rows: [
           ["Availability", "Highly available: redundant within its Availability Zone. AWS recommends one per zone.", "You manage failover between instances, for example with a script."],
@@ -37,7 +36,7 @@ const natInstanceEn = {
         source: "Source: AWS, Compare NAT gateways and NAT instances.",
       },
       today: {
-        title: "NAT Gateway pricing: what one account pays",
+        title: "NAT Gateway pricing: what one non-production account pays today",
         paras: [
           "A NAT Gateway is billed per hour and per gigabyte it processes. A public NAT Gateway also uses an Elastic IP, billed like any public IPv4 address. That is before a single gigabyte moves.",
         ],
@@ -45,28 +44,28 @@ const natInstanceEn = {
         cols: ["Region", "NAT Gateway / hour", "Per GB processed", "3 gateways + 3 public IPv4 / month"],
       },
       instance: {
-        title: "The alternative: one t4g.nano NAT instance",
+        title: "The alternative: one t4g.nano NAT instance (fck-nat)",
         paras: [
           "There is no data processing fee on an instance. But if one instance serves three zones, traffic from the other two zones crosses an Availability Zone boundary, billed $0.01 per GB in each direction: about $0.0133 per GB on average, against $0.045 to $0.0528 per GB on a NAT Gateway. Internet egress costs the same in both setups.",
         ],
         cols: ["Region", "t4g.nano / hour", "Instance + 8 GB gp3 + 1 public IPv4 / month"],
       },
       example: {
-        title: "A worked example: {region}, {gb} GB a month",
+        title: "NAT Gateway vs. NAT instance cost: {region}, {gb} GB a month",
         cols: ["", "NAT Gateways ({zones} zones)", "One NAT instance"],
         rows: { hours: "Hourly fees", ipv4: "Public IPv4", disk: "Disk", traffic: "Traffic", total: "Total per month" },
         na: "n/a",
         result: "That is {month} a month saved, or {year} a year, for one account.",
       },
       accounts: {
-        title: "Across accounts",
+        title: "Savings across non-production AWS accounts",
         paras: ["Same assumptions: {zones} zones and {gb} GB a month per account, the cheaper NAT instance setup in each case."],
         colAccounts: "Non-production accounts",
         perYear: "per year",
         note: "In US East (N. Virginia), the cheapest of the five Regions, 10 accounts still save {us} a year.",
       },
       regional: {
-        title: "Regional NAT Gateway vs zonal NAT Gateway",
+        title: "Regional NAT Gateway vs. zonal NAT Gateway",
         paras: [
           "A public zonal NAT Gateway, the classic kind, lives in one Availability Zone and in a public subnet, and AWS recommends one per zone. A Regional NAT Gateway is a single gateway for the VPC that automatically expands across Availability Zones based on where your workloads run.",
         ],
@@ -83,7 +82,7 @@ const natInstanceEn = {
         note: "So the regional mode makes the network simpler, but it does not change the comparison with a NAT instance.",
       },
       fckNat: {
-        title: "fck-nat vs NAT Gateway",
+        title: "fck-nat vs. NAT Gateway",
         paras: [
           "fck-nat is an open-source NAT instance image under the MIT license, maintained by its author and contributors, not by AWS. It publishes arm64 and x86_64 AMIs built on Amazon Linux 2023, so it runs on t4g instances.",
         ],
@@ -97,18 +96,16 @@ const natInstanceEn = {
         ],
       },
       fit: {
-        title: "Is this for you?",
+        title: "When to choose a NAT instance vs. NAT Gateway",
         questions: [
           "Do you run more than three non-production AWS accounts with their own NAT Gateways?",
           "Does each one process less than about 1 TB a month through NAT?",
-          "Can someone on the team own a small Terraform module and its patching?",
-        ],
-        paras: [
-          "Three yes answers: the saving is real. With one or two accounts it is about $1,500 a year each, which is often not worth running your own network appliance.",
+          "Can those accounts tolerate a few minutes of interrupted egress while an instance restarts?",
+          "Do you already manage your networks with Terraform, CDK or CloudFormation?",
         ],
       },
       setup: {
-        title: "How to set it up",
+        title: "How to deploy fck-nat in Terraform or CDK",
         items: [
           "Use a maintained NAT image (the open-source fck-nat project builds ARM images for t4g), or Amazon Linux 2023 with IP forwarding and an iptables or nftables masquerade rule.",
           "In Bahrain (me-south-1), fck-nat has not published public AMIs since May 2026. There, build the image with fck-nat's Packer template, or use Amazon Linux 2023 with IP forwarding and a masquerade rule.",
@@ -119,7 +116,7 @@ const natInstanceEn = {
         ],
       },
       gotchas: {
-        title: "Gotchas",
+        title: "NAT instance limits and gotchas",
         items: [
           "Bandwidth: a t4g.nano has 0.032 Gbps of baseline network bandwidth and can burst to 5 Gbps. 500 GB a month averages about 1.5 Mbps, so dev traffic fits, but large image pulls or data loads use burst credits and slow down when they run out. A t4g.micro doubles the baseline for about $3 more a month.",
           "Memory: 0.5 GiB is enough for NAT, not for anything else on the same box.",
@@ -132,42 +129,42 @@ const natInstanceEn = {
         ],
       },
     },
-    calcTitle: "Try it with your own numbers",
+    calcTitle: "NAT Gateway vs. NAT instance cost calculator",
     backLabel: "All AWS cost scenarios",
     articleDescription:
-      "What three NAT Gateways cost in every non-production AWS account, what a t4g.nano NAT instance costs instead, and when not to switch, priced for five Regions.",
+      "Compare AWS NAT Gateway, Regional NAT Gateway, and t4g.nano fck-nat instance pricing across five Regions. Interactive calculator and Terraform setup guide.",
   },
 
   natFaq: {
     header: ["FAQ / 04", "NAT instances"],
-    title: "Questions before you switch",
+    title: "NAT Gateway vs. NAT instance FAQ",
     items: [
       {
         question: "Is a NAT instance safe for production?",
         answer: [
-          "We do not recommend it. A managed NAT Gateway scales on its own, is redundant within its zone and needs no patching. The saving matters in non-production accounts, where a few minutes of interruption during a replacement is acceptable.",
+          "We do not use it in production. A single instance fails over in minutes instead of seconds, has a lower bandwidth ceiling and relies on OS patching you own. Keep managed NAT Gateways in production and use NAT instances in dev, QA and staging.",
         ],
       },
       {
-        question: "What about the new Regional NAT Gateway?",
+        question: "How does Regional NAT Gateway compare to a NAT instance?",
         answer: [
           "It simplifies the design (one gateway that spans zones, no public subnet), but AWS still bills it for each hour it is configured in each zone, plus per GB processed, at the same rates as a zonal gateway. Configured in three zones, its hourly and per-GB fees are the same as three zonal gateways.",
         ],
       },
       {
-        question: "Why count the public IPv4 address?",
+        question: "Why count the public IPv4 address in NAT pricing?",
         answer: [
           "Since February 2024 AWS bills public IPv4 addresses $0.005 per hour, in use or idle, including the Elastic IPs used by public NAT Gateways. Three gateways means three addresses, about $11 a month.",
         ],
       },
       {
-        question: "Can we avoid NAT completely?",
+        question: "Can we avoid NAT Gateways and NAT instances completely?",
         answer: [
           "Sometimes. Gateway endpoints remove S3 and DynamoDB traffic, interface endpoints cover other AWS services, and IPv6-only subnets with an egress-only internet gateway work for destinations that support IPv6. Many public services are still IPv4-only, so most accounts keep some form of NAT.",
         ],
       },
       {
-        question: "Can you do this in our accounts?",
+        question: "Can you implement fck-nat in our AWS accounts?",
         answer: [
           "Yes. It is one of the checks in our two-week AWS cost audit: we measure the NAT traffic of each account first, then deliver the Terraform change you can review.",
         ],

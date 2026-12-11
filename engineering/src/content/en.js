@@ -25,15 +25,15 @@ const en = {
       "cloud": "Cloud in Tunisia & France: AWS cloud engineer | Koyotec",
       "cloud/consultant-aws-tunisie": "AWS Consultant in Tunisia · Cloud Engineer | Koyotec",
       "cloud/migration-cloud-tunisie": "Cloud Migration in Tunisia to AWS | Koyotec",
-      "cloud/consultant-aws-france": "AWS Cloud Consultant: 2-Week Fixed-Price Audit | Koyotec",
+      "cloud/consultant-aws-france": "AWS Cloud Consultant France: 2-Week Fixed-Price Audit | KOYOTEC", // 53 chars
       medalydridi: "Med Ali Dridi, founder and AI/cloud strategist | Koyotec",
       "cloud-costs": "AWS cost scenarios: NAT, cross-AZ, Spot | Koyotec",
-      "cloud-costs/nat-instance": "NAT Gateway vs NAT instance: real cost by AWS Region",
+      "cloud-costs/nat-instance": "AWS NAT Gateway vs fck-nat Instance: Cost by AWS Region",
       "cloud-costs/kubernetes-gpu": "Kubernetes GPU cost optimization: MIG, time-slicing, DRA",
       "cloud-costs/aws-cost-audit": "AWS Cost Optimization Audit in 2 Weeks | Koyotec",
-      "devops-trends-2027": "DevOps trends 2027–2028: 6 changes to plan for now",
+      "devops-trends-2027": "DevOps Trends 2027–2028: 6 Shifts & 2027 Roadmap | Koyotec",
       architecture: "Cloud reference architecture in 3D | Koyotec",
-    },
+     },
     descriptions: {
       expertise:
         "Five disciplines in one team: AI and RAG, cloud and Kubernetes, DevOps and SRE, cybersecurity, data and BI. How we build systems that last.",
@@ -61,6 +61,12 @@ const en = {
         "NAT Gateways in dev and staging accounts vs a t4g.nano NAT instance: verified prices for 5 AWS Regions, a worked example, a calculator and the gotchas.",
       "cloud-costs/aws-cost-audit":
         "A 2-week AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access, fixed price.",
+      "devops-trends-2027":
+        "DevOps trends & 2027 roadmap with sources: Kubernetes GPU costs (DRA), AI agent identity, post-quantum TLS, CEL policies, eBPF & confidential compute.", // 150 chars
+      "cloud-costs/nat-instance":
+        "AWS NAT Gateway & Regional NAT vs t4g.nano fck-nat instance in dev/staging: verified prices for 5 Regions, worked example, calculator & gotchas.", // 144 chars
+      "cloud/consultant-aws-france":
+        "How much does an AWS consultant cost in France? 2026 Paris benchmarks: €580–€780/day excl. VAT. Nearshore AWS support & 2-week fixed-price audit.", // 145 chars
       nearshore:
         "A nearshore DevOps and cloud team in Tunis for companies worldwide: Europe, the Gulf, Asia, Africa. Start with a fixed-price two-week DevOps & Cloud audit.",
       "cloud":
@@ -213,10 +219,10 @@ const en = {
       calcLink: "Try the idle-GPU calculator",
     },
     "cloud-costs/nat-instance": {
-      title: "NAT Gateway",
-      subtitle: "vs NAT instance",
-      description: "What NAT Gateways cost in every dev and staging account, what a small NAT instance costs instead, and when not to switch. Prices for five AWS Regions.",
-    },
+      title: "AWS NAT Gateway",
+      subtitle: "vs fck-nat instance",
+      description: 
+        "What zonal and Regional NAT Gateways cost in dev and staging accounts vs a t4g.nano fck-nat instance, and when not to switch. Prices for five AWS Regions.",    },
     "cloud-costs/aws-cost-audit": {
       title: "AWS cost optimization audit,",
       subtitle: "in 2 weeks",
