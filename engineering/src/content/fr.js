@@ -26,14 +26,13 @@ const fr = {
       "cloud": "Cloud Tunisie et France : ingénieur cloud AWS | Koyotec",
       "cloud/consultant-aws-tunisie": "Consultant AWS en Tunisie · Ingénieur cloud | Koyotec",
       "cloud/migration-cloud-tunisie": "Migration cloud en Tunisie vers AWS | Koyotec",
-      "cloud/consultant-aws-france": "Consultant cloud AWS : audit en 2 semaines, prix fixe | Koyotec",
       medalydridi: "Med Ali Dridi, fondateur et stratège cloud & IA | Koyotec",
       "cloud-costs": "Coûts AWS : NAT, inter-zones, Spot | Koyotec",
       "cloud-costs/nat-instance": "NAT Gateway ou instance NAT : le vrai coût par Région AWS",
       "cloud-costs/kubernetes-gpu": "Coûts GPU sur Kubernetes : MIG, time-slicing et DRA",
       "cloud-costs/aws-cost-audit": "Audit des coûts AWS en 2 semaines | Koyotec",
       "devops-trends-2027": "Tendances DevOps 2027–2028 : 6 changements à préparer",
-      "cloud/consultant-aws-france": "Consultant AWS France : accompagnement & audit 2 semaines", // 57 chars
+      "cloud/consultant-aws-france": "Consultant cloud AWS : accompagnement & audit en 2 semaines", // 59 chars
       "cloud-costs/nat-instance": "NAT Gateway AWS ou instance NAT (fck-nat) : coût par Région", // 59 chars
       "devops-trends-2027": "Tendances DevOps 2027–2028 : 6 changements & feuille de route", // 61 chars
       architecture: "Architecture cloud de référence en 3D | Koyotec",

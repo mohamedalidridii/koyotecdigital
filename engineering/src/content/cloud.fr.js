@@ -286,7 +286,7 @@ const cloudFr = {
         },
         services: {
           header: ["02", "Ce que nous faisons pour vous"],
-          title: "Migration AWS nearshore, où que soient vos clients.",
+          title: "Accompagnement vers AWS : migration nearshore, où que soient vos clients.",
           items: [
             { title: "Migration vers AWS Paris", copy: "Vos applications déplacées vers la région AWS de Paris, vos données restent en France." },
             { title: "Renfort de votre équipe", copy: "Nous rejoignons vos rituels (Slack, Jira, revues de code) comme des membres de l'équipe." },
@@ -498,6 +498,12 @@ const cloudFr = {
         question: "Qu'est-ce qu'un consultant cloud AWS ?",
         answer: [
           "C'est un ingénieur, ou une équipe, qui aide une entreprise à concevoir, déplacer, sécuriser et optimiser son infrastructure sur Amazon Web Services (AWS), puis la transmet à ses équipes. Il intervient sur un projet précis ou en accompagnement continu.",
+        ],
+      },
+      {
+        question: "Comment se faire accompagner vers AWS ?",
+        answer: [
+          "On commence par un audit de deux semaines, à prix fixe. En accès lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité et des coûts, puis vous recevez un rapport écrit : les risques, les gains rapides et un plan sur 90 jours. Ensuite, vous appliquez le plan avec votre équipe, ou nous le faisons ensemble, en projet au forfait ou en accompagnement mensuel. Vos données peuvent rester dans la région AWS de Paris (eu-west-3).",
         ],
       },
       {
