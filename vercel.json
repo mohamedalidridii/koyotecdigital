@@ -35,14 +35,6 @@
       "destination": "/en/careers.html"
     },
     {
-      "source": "/medalydridi",
-      "destination": "/medalydridi.html"
-    },
-    {
-      "source": "/en/medalydridi",
-      "destination": "/en/medalydridi.html"
-    },
-    {
       "source": "/creation-site-web-tunis",
       "destination": "/creation-site-web-tunis.html"
     },
@@ -116,6 +108,36 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/medalydridi",
+      "destination": "/engineering/medalydridi/",
+      "permanent": true
+    },
+    {
+      "source": "/medalydridi/",
+      "destination": "/engineering/medalydridi/",
+      "permanent": true
+    },
+    {
+      "source": "/medalydridi.html",
+      "destination": "/engineering/medalydridi/",
+      "permanent": true
+    },
+    {
+      "source": "/en/medalydridi",
+      "destination": "/engineering/en/medalydridi/",
+      "permanent": true
+    },
+    {
+      "source": "/en/medalydridi/",
+      "destination": "/engineering/en/medalydridi/",
+      "permanent": true
+    },
+    {
+      "source": "/en/medalydridi.html",
+      "destination": "/engineering/en/medalydridi/",
+      "permanent": true
+    },
     {
       "source": "/engineering/en/cloud/consultant-aws-france/",
       "destination": "/engineering/en/cloud/aws-consultant-france/",
@@ -257,12 +279,12 @@
       "permanent": true
     },
     {
-      "source": "/:page(services|medalydridi|contact|carrieres|art-de-la-difference|creation-site-web-tunis|creation-logo-identite-visuelle|referencement-seo-tunis|creation-site-e-commerce-tunisie|sous-traitance-web).html",
+      "source": "/:page(services|contact|carrieres|art-de-la-difference|creation-site-web-tunis|creation-logo-identite-visuelle|referencement-seo-tunis|creation-site-e-commerce-tunisie|sous-traitance-web).html",
       "destination": "/:page",
       "permanent": true
     },
     {
-      "source": "/en/:page(services|medalydridi|contact|careers|art-of-difference|web-design-tunisia|logo-brand-identity-design|seo-agency-tunisia|ecommerce-website-tunisia|outsource-web-design).html",
+      "source": "/en/:page(services|contact|careers|art-of-difference|web-design-tunisia|logo-brand-identity-design|seo-agency-tunisia|ecommerce-website-tunisia|outsource-web-design).html",
       "destination": "/en/:page",
       "permanent": true
     },

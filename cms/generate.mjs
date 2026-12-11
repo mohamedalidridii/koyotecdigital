@@ -37,7 +37,8 @@ const PATHS = {
   blog: ["/blog", "/en/blog"],
   contact: ["/contact", "/en/contact"],
   careers: ["/carrieres", "/en/careers"],
-  founder: ["/medalydridi", "/en/medalydridi"],
+  // the founder's only page is the Engineering profile; /medalydridi and /en/medalydridi 301 to it (vercel.json)
+  founder: ["/engineering/medalydridi/", "/engineering/en/medalydridi/"],
 };
 const LANGS = ["fr", "en"];
 const LOCALE = { fr: "fr_TN", en: "en_US" };
@@ -58,7 +59,7 @@ const ENG_EN_SLUG = {
   "cloud/migration-cloud-tunisie": "cloud/cloud-migration-tunisia",
 };
 const engEn = (r) => { const bare = r.replace(/^\/|\/$/g, ""); return ENG_EN_SLUG[bare] ? r.replace(bare, ENG_EN_SLUG[bare]) : r; };
-const full = (k) => (k === "engineering" || k === "architecture" ? " data-barba-prevent" : "");
+const full = (k) => (k === "engineering" || k === "architecture" || k === "founder" ? " data-barba-prevent" : "");
 
 // Services mega menu (desktop bar): every service in categories, the web ones and the engineering ones.
 // Engineering routes live in the separate Next app (/engineering/ and /engineering/en/): full page loads.
@@ -356,7 +357,7 @@ export function generate(root = ROOT, content = loadContent(root), { write = tru
       hasMap: G.maps,
       sameAs: [G.instagram, G.youtube, G.maps, G.linkedin, G.facebook, G.designrush].filter(Boolean),
       ...(G.founded && { foundingDate: G.founded }),
-      founder: { "@id": SITE + "/medalydridi#person" },
+      founder: { "@id": SITE + "/engineering/medalydridi/#person" },
       knowsAbout: [...t.home.cards.map(([n]) => n), ...t.home.engineering.items.map(([n]) => n)],
       makesOffer: t.home.cards.map(([n]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n } })),
     };
@@ -553,7 +554,7 @@ ${items.map(([k, v]) => `            <div data-line><dt>${esc(k)}</dt><dd>${esc(
             <li><a class="lang-item" href="${esc(sw)}" hreflang="${other}" lang="${other}">${FLAG[other]}<span>${LANG_NAME[other]}</span></a></li>
           </ul>
         </div>
-        <a class="nav-founder" href="${PATHS.founder[i]}" data-magnetic${page === "founder" ? ' aria-current="page"' : ""} aria-label="${esc(site[lang].founder.h1)} · ${esc(site[lang].founder.chip_hover)}"><img src="/founder/avatar.webp" alt="${esc(site[lang].founder.h1)}" width="28" height="28" /><span class="nav-founder-label" aria-hidden="true"><span>${esc(site[lang].founder.chip)}</span><span>${esc(site[lang].founder.chip_hover)} →</span></span><i class="nav-founder-dot" aria-hidden="true"></i></a>
+        <a class="nav-founder" href="${PATHS.founder[i]}"${full("founder")} data-magnetic${page === "founder" ? ' aria-current="page"' : ""} aria-label="${esc(site[lang].founder.h1)} · ${esc(site[lang].founder.chip_hover)}"><img src="/founder/avatar.webp" alt="${esc(site[lang].founder.h1)}" width="28" height="28" /><span class="nav-founder-label" aria-hidden="true"><span>${esc(site[lang].founder.chip)}</span><span>${esc(site[lang].founder.chip_hover)} →</span></span><i class="nav-founder-dot" aria-hidden="true"></i></a>
         <a class="nav-cta" href="${esc(contact)}" data-magnetic${ev("quote-cta", "nav")}><span>${esc(ui.nav_cta)}</span>${GLYPH.arrow}</a>
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn-label" data-open="${esc(ui.menu)}" data-close="${esc(ui.close)}">${esc(ui.menu)}</span></button>
       </div>
@@ -568,7 +569,7 @@ ${items}
 ${artCard}
       </nav>
       <div class="menu-foot">
-        <a href="${PATHS.founder[i]}">${esc(site[lang].founder.chip_hover)}</a>
+        <a href="${PATHS.founder[i]}"${full("founder")}>${esc(site[lang].founder.chip_hover)}</a>
         <a href="mailto:${esc(G.email)}"${ev("email", "menu")}>${esc(G.email)}</a>
         <a href="tel:${esc(G.phone)}"${ev("phone", "menu")}>${esc(G.phoneDisplay)}</a>
         <a href="${esc(waUrl(lang))}"${WA_OUT}${ev("whatsapp", "menu")}>${esc(ui.wa_short)}</a>
@@ -605,7 +606,7 @@ ${artCard}
             <a href="${PATHS.blog[i]}">${esc(ui.nav.blog)}</a>
             <a href="${PATHS.contact[i]}">${esc(ui.nav.contact)}</a>
             <a href="${PATHS.careers[i]}">${esc(ui.nav.careers)}</a>
-            <a href="${PATHS.founder[i]}">${esc(ui.nav.founder)}${lang === "fr" ? " : " : ": "}${esc(site[lang].founder.h1)}</a>
+            <a href="${PATHS.founder[i]}"${full("founder")}>${esc(ui.nav.founder)}${lang === "fr" ? " : " : ": "}${esc(site[lang].founder.h1)}</a>
           </div>
           <div>
             <h2 class="footer-h">${esc(ui.nav.services)}</h2>
@@ -852,7 +853,7 @@ ${poles}
                 <span class="reel-dots" aria-hidden="true"><i data-on="true"></i><i></i><i></i></span>
                 <button class="reel-btn" type="button" data-reel="next" aria-label="${lang === "fr" ? "Photo suivante" : "Next photo"}">→</button>
               </div>
-              <a class="tlink reel-more" href="${PATHS.founder[idx(lang)]}"><span class="tlink-label">${esc(p.more)}</span><span class="tlink-arrow" aria-hidden="true">→</span></a>
+              <a class="tlink reel-more" href="${PATHS.founder[idx(lang)]}"${full("founder")}><span class="tlink-label">${esc(p.more)}</span><span class="tlink-arrow" aria-hidden="true">→</span></a>
             </div>
           </section>
         </div>`;
@@ -1076,122 +1077,6 @@ ${ctaSection(lang, { h: l.cta_h, button: l.cta, topic: l.label, href: contact })
     // pages written for clients abroad default to English for searchers in other languages
     const head = headTag({ lang, title: l.title, desc: l.desc, canon: own, altFr: PATHS[key][0], altEn: PATHS[key][1], xDefault: EN_DEFAULT.has(key) ? PATHS[key][1] : null, ld });
     return page({ head, lang, ns: "services", pageKey: "services", switchTo: PATHS[key][idx(other)], main, contact });
-  }
-
-  // the founder's page: a dark, cinematic portrait driven by scripts/sections/founder.js
-  function founder(lang) {
-    const f = site[lang].founder; const ui = site[lang].ui; const i = idx(lang);
-    const own = PATHS.founder[i];
-    const alt = Object.fromEntries(f.photos);
-    const [hero] = f.photos;
-    const reel = f.photos.filter(([file]) => file !== hero[0] && !f.stage_photos.includes(file));
-    // every photo ships at 1280 px and 640 px (stage-pyfac only exists at 720): the browser picks
-    const fimg = (file, a, sizes, extra = "") => {
-      const big = file === "stage-pyfac" ? 720 : 1280;
-      return `<img src="/founder/${esc(file)}.webp" srcset="/founder/${esc(file)}-640.webp 640w, /founder/${esc(file)}.webp ${big}w" sizes="${sizes}" alt="${esc(a)}"${extra} />`;
-    };
-    const handle = (href) => "@" + href.replace(/\/+$/, "").split("/").pop().replace(/^@/, "");
-    const words = f.manifesto.split(" ").map((w) => `<span class="fw">${esc(w)}</span>`).join(" ");
-    const name = f.h1.split(" ").map((w) => `<span class="fh-word">${esc(w)}</span>`).join(" ");
-    const ld = graph(
-      {
-        "@type": "ProfilePage", name: f.title, url: SITE + own, inLanguage: lang,
-        mainEntity: {
-          "@type": "Person", "@id": SITE + "/medalydridi#person", name: f.h1, alternateName: ["Med Ali Dridi", "Medaly Dridi"],
-          givenName: "Mohamed Ali", familyName: "Dridi", url: SITE + PATHS.founder[0],
-          jobTitle: f.job_titles || f.role.split(" · ")[1] || f.role, description: f.desc, image: SITE + `/founder/${hero[0]}.webp`,
-          worksFor: { "@id": SITE + "/#organization" }, founder: { "@id": SITE + "/#organization" },
-          homeLocation: { "@type": "Place", name: "Tunis, Tunisia" },
-          knowsAbout: f.topics, sameAs: [...f.links.map(([, href]) => href), ...(f.profiles || [])],
-        },
-      },
-      crumbs([ui.nav.home, url("home", lang)], [f.h1, SITE + own]),
-      // past talks: CreativeWork, not Event. Google's event markup is for pages about one bookable event;
-      // Event nodes here made Search Console count the talks as event rich-result items
-      ...(f.talks || []).map(([, ev, what, href, iso]) => ({ "@type": "CreativeWork", name: what, description: ev, creator: { "@id": SITE + "/medalydridi#person" }, ...(iso ? { dateCreated: iso } : {}), ...(href ? { url: href } : {}) })),
-    );
-    const marquee = (dir) => `<div class="fm-row" data-dir="${dir}"><div class="fm-track">${[0, 1].map(() => f.topics.map((t) => `<span>${esc(t)}</span><i aria-hidden="true">✳</i>`).join("")).join("")}</div></div>`;
-    const main = `      <section class="fh" data-gl="off" data-cursor="Hey">
-        <div class="fh-meta shell" aria-hidden="true">
-          <span>${esc(G.latitude)}° N / ${esc(G.longitude)}° E</span>
-          <span>${esc(G.locality)}</span>
-        </div>
-        <figure class="fh-portrait">${fimg(hero[0], hero[1], "(max-width: 960px) 70vw, 36vw", ' width="1280" height="1280" fetchpriority="high"')}</figure>
-        <div class="fh-foot shell">
-          <p class="fh-kicker">${stamp(G.name, f.label)} <span class="fh-ticker" aria-label="${esc(f.ticker.join(", "))}"><span class="fh-ticker-track" aria-hidden="true">${f.ticker.map((t) => `<span>${esc(t)}</span>`).join("")}</span></span></p>
-          <h1 class="fh-name">${name}</h1>
-          <div class="fh-aside">
-            <p class="fh-intro">${esc(f.intro)}</p>
-            <p class="fh-cue" aria-hidden="true">${esc(site[lang].home.scroll_hint)} ↓</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="fmani shell" data-gl="off">
-        <h2 class="visually-hidden">${esc(f.label)}</h2>
-        <p class="fmani-text">${words}</p>
-      </section>
-
-      <section class="fstats shell" data-gl="off" aria-label="${esc(f.label)}">
-${f.stats.map(([v, l]) => `        <div class="fstat" data-line><strong class="fstat-n" data-count="${esc(v)}">${esc(v)}</strong><span>${esc(l)}</span></div>`).join("\n")}
-      </section>
-
-      <section class="freel" data-gl="off" aria-labelledby="reel-h">
-        <div class="freel-head shell"><h2 class="sec-title" id="reel-h">${esc(f.reel_h)}</h2><p class="freel-count" aria-hidden="true"><span class="freel-n">01</span> / ${pad(reel.length)}</p></div>
-        <div class="freel-stage">
-          <ol class="freel-track">
-${reel.map(([file, a], n) => `            <li class="freel-item"><figure><div class="freel-frame">${fimg(file, a, "(max-width: 960px) 70vw, 32vw", ' loading="lazy" decoding="async"')}</div><figcaption><span>${pad(n + 1)}</span> ${esc(a)}</figcaption></figure></li>`).join("\n")}
-          </ol>
-        </div>
-      </section>
-
-      <section class="fmarq" data-gl="off" aria-hidden="true">
-        ${marquee(1)}
-        ${marquee(-1)}
-      </section>
-
-      <section class="fchap shell" data-gl="off" aria-labelledby="chap-h">
-        <h2 class="visually-hidden" id="chap-h">${esc(f.chapters_h)}</h2>
-        <div class="fchap-side" aria-hidden="true">
-          <p class="fchap-label">${esc(f.chapters_h)}</p>
-          <p class="fchap-num"><span class="fchap-roll">${f.chapters.map((_, n) => `<span>${pad(n + 1)}</span>`).join("")}</span></p>
-        </div>
-        <div class="fchap-list">
-${f.chapters.map(([h, t], n) => `          <article class="fchap-item" data-index="${n}"><h3 data-split><span class="fchap-mini">${pad(n + 1)}</span> ${esc(h)}</h3>${bodyHtml(t)}</article>`).join("\n")}
-        </div>
-      </section>
-
-      <section class="ftime shell" data-gl="off" aria-labelledby="time-h">
-        ${sectionHead(f.timeline_h, f.timeline.length, "time-h")}
-        <ol class="ftime-list">
-${f.timeline.map(([y, t]) => `          <li data-line><span class="ftime-y">${esc(y)}</span><p>${esc(t)}</p></li>`).join("\n")}
-        </ol>
-      </section>
-
-      <section class="fstage" data-gl="off" aria-labelledby="stage-h">
-        <div class="fstage-media">${fimg(f.stage_photos[0], alt[f.stage_photos[0]] || "", "100vw", ' loading="lazy" decoding="async"')}</div>
-        <div class="fstage-copy shell">
-          <p class="fstage-kicker" id="stage-h">${esc(f.stage_h)}</p>
-          <h2 class="fstage-title">${esc(f.stage_title)}</h2>
-          <p class="fstage-text">${esc(f.stage_text)}</p>
-${f.talks ? `          <ol class="fstage-talks">
-${f.talks.map(([when, ev, what, href]) => `            <li><span class="fstage-when">${esc(when)}</span><p><strong>${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(ev)}</a>` : esc(ev)}</strong> <span>${esc(what)}</span></p></li>`).join("\n")}
-          </ol>${f.talks_link ? `
-          <p class="fstage-more"><a href="${esc(f.talks_link[1])}" target="_blank" rel="noopener">${esc(f.talks_link[0])} ↗</a></p>` : ""}
-` : ""}          ${f.stage_photos[1] ? `<figure class="fstage-second">${fimg(f.stage_photos[1], alt[f.stage_photos[1]] || "", "(max-width: 960px) 90vw, 24rem", ' loading="lazy" decoding="async"')}</figure>` : ""}
-        </div>
-      </section>
-
-      <section class="ffollow shell" data-gl="off" aria-labelledby="follow-h">
-        <p class="fstage-kicker" id="follow-h">${esc(f.links_h)}</p>
-        <ul class="ffollow-list">
-${f.links.map(([label, href], n) => `          <li data-line><a href="${esc(href)}" target="_blank" rel="noopener noreferrer" data-cursor="Follow"><span class="ffollow-n">${pad(n + 1)}</span><span class="ffollow-name">${esc(label)}</span><span class="ffollow-handle">${esc(handle(href))} ↗</span></a></li>`).join("\n")}
-        </ul>
-      </section>
-
-${ctaSection(lang, { h: f.cta_h, button: f.cta })}`;
-    const head = headTag({ lang, title: f.title, desc: f.desc, canon: own, altFr: PATHS.founder[0], altEn: PATHS.founder[1], ld, ogType: "profile", theme: "#0b0b0b", htmlClass: "is-founder" });
-    return page({ head, lang, ns: "founder", pageKey: "founder", main });
   }
 
   function contact(lang) {
@@ -1648,7 +1533,7 @@ ${bodyTracked}
 
   function sitemap(files) {
     const entries = [];
-    for (const page of ["home", "services", ...Object.keys(LANDINGS).filter((k) => site.fr[k] && site.en[k]), "art", "mesh", "blog", "contact", "careers", "founder"]) {
+    for (const page of ["home", "services", ...Object.keys(LANDINGS).filter((k) => site.fr[k] && site.en[k]), "art", "mesh", "blog", "contact", "careers"]) {
       entries.push({ fr: PATHS[page][0], en: PATHS[page][1], ...(EN_DEFAULT.has(page) && { xdef: "en" }) });
     }
     for (const p of art) {
@@ -1728,7 +1613,6 @@ ${bodyTracked}
         `## ${L.pages} (${lang === "fr" ? "français" : "English"})`, "",
         item(url("home", lang), t.home.title, t.home.desc),
         item(url("services", lang), t.services.title, t.services.desc),
-        item(url("founder", lang), t.founder.title, t.founder.desc),
         item(url("contact", lang), t.contact.title, t.contact.desc),
         item(url("careers", lang), t.careers.title, t.careers.desc),
         item(url("engineering", lang), t.home.engineering.kicker, t.home.engineering.lead),
@@ -1798,7 +1682,6 @@ ${bodyTracked}
     "art-de-la-difference.html": artPage("fr"), "en/art-of-difference.html": artPage("en"),
     "projets.html": meshPage("fr"), "en/projects.html": meshPage("en"),
     "blog/index.html": blogIndex("fr"), "en/blog/index.html": blogIndex("en"),
-    "medalydridi.html": founder("fr"), "en/medalydridi.html": founder("en"),
   };
   for (const lang of LANGS) {
     for (const k of Object.keys(LANDINGS)) {
