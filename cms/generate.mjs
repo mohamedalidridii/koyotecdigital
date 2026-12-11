@@ -358,8 +358,8 @@ export function generate(root = ROOT, content = loadContent(root), { write = tru
       sameAs: [G.instagram, G.youtube, G.maps, G.linkedin, G.facebook, G.designrush].filter(Boolean),
       ...(G.founded && { foundingDate: G.founded }),
       founder: { "@id": SITE + "/engineering/medalydridi/#person" },
-      knowsAbout: [...t.home.cards.map(([n]) => n), ...t.home.engineering.items.map(([n]) => n)],
-      makesOffer: t.home.cards.map(([n]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n } })),
+      knowsAbout: [...t.home.eng_services.items.map(([n]) => n), ...t.home.cards.map(([n]) => n)],
+      makesOffer: [...t.home.eng_services.items, ...t.home.cards].map(([n]) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n } })),
     };
   }
 
@@ -737,12 +737,12 @@ ${items.map(([a, b], n) => `            <li data-line><a class="svc-row" href="$
           </ol>
           ${more ? `<p class="svc-more">${link(href, more)}</p>` : ""}`;
 
-  // home teaser for the engineering section: the services list again, one row per discipline
-  function engineeringTeaser(lang) {
-    const e = site[lang].home.engineering; const i = idx(lang);
+  // home: the engineering services come first, one row per discipline, each row to its own Engineering page
+  function engineeringServices(lang) {
+    const e = site[lang].home.eng_services; const i = idx(lang);
     const href = PATHS.engineering[i];
-    const rows = e.items.map(([a, b], n) => `            <li data-line><a class="svc-row" href="${href}expertise/" data-barba-prevent data-shape="${SHAPES[(n + 2) % SHAPES.length]}" data-cursor="${CURSOR[lang].enter}"><span class="svc-num">${pad(n + 1)}</span><span class="svc-name">${esc(a)}</span><span class="svc-desc">${esc(b)}</span></a></li>`).join("\n");
-    return `      <section class="services-home eng-teaser" id="engineering" data-gl="constellation" data-gl-dim="0.22">
+    const rows = e.items.map(([a, b, to], n) => `            <li data-line><a class="svc-row" href="${href}${to}" data-barba-prevent data-shape="${SHAPES[(n + 2) % SHAPES.length]}" data-cursor="${CURSOR[lang].enter}"><span class="svc-num">${pad(n + 1)}</span><span class="svc-name">${esc(a)}</span><span class="svc-desc">${esc(b)}</span></a></li>`).join("\n");
+    return `      <section class="services-home eng-teaser" id="services" data-gl="constellation" data-gl-dim="0.22">
         <div class="shell">
           <div class="label-row" data-line><span>${esc(e.kicker)} (${pad(e.items.length)})</span><span class="label-lead">${esc(e.lead)}</span></div>
           <h2 class="eng-teaser-title" data-split>${esc(e.title)}</h2>
@@ -873,19 +873,19 @@ ${poles}
           <h1 class="doors-h1" data-focus>${esc(d.h1)}</h1>
         </div>
         <div class="shell doors">
-          <article class="door door-web" aria-labelledby="door-web-h">
-            <p class="lift-kicker"><i aria-hidden="true"></i>${esc(d.web.kicker)}</p>
-            <h2 class="door-h" id="door-web-h">${esc(d.web.h)}</h2>
-            <p class="door-lede">${esc(h.sub)}</p>
-            <div class="lift-actions">${btn(PATHS.contact[i], h.cta_primary, ev("quote-cta", "hero") + " data-focus")}${link(PATHS.services[i], h.cta_secondary, ev("services-cta", "hero"))}</div>
-            <p class="lift-note">${esc(d.web.note)}</p>
-          </article>
           <article class="door door-eng" aria-labelledby="door-eng-h">
             <p class="lift-kicker"><i aria-hidden="true"></i>${esc(d.eng.kicker)}</p>
             <h2 class="door-h" id="door-eng-h">${esc(d.eng.h)}</h2>
             <p class="door-lede">${esc(e.lead)}</p>
             <div class="lift-actions">${btn(engAudit, d.eng.cta, ev("eng-audit-cta", "home-door") + " data-barba-prevent data-focus", "btn-ink btn-light")}${link(engHome, e.cta, ev("home-door") + ' data-track-to="engineering" data-barba-prevent')}</div>
             <p class="lift-note">${esc(d.eng.note)}</p>
+          </article>
+          <article class="door door-web" aria-labelledby="door-web-h">
+            <p class="lift-kicker"><i aria-hidden="true"></i>${esc(d.web.kicker)}</p>
+            <h2 class="door-h" id="door-web-h">${esc(d.web.h)}</h2>
+            <p class="door-lede">${esc(h.sub)}</p>
+            <div class="lift-actions">${btn(PATHS.contact[i], h.cta_primary, ev("quote-cta", "hero") + " data-focus")}${link(PATHS.services[i], h.cta_secondary, ev("services-cta", "hero"))}</div>
+            <p class="lift-note">${esc(d.web.note)}</p>
           </article>
         </div>
 ${heroReel(lang)}
@@ -894,15 +894,15 @@ ${heroReel(lang)}
         </div>
       </section>
 
-      <section class="services-home" id="services">
+${engineeringServices(lang)}
+
+      <section class="services-home" id="agency">
         <div class="shell">
           <div class="label-row" data-line><span>${esc(h.services_kicker)} (${pad(h.cards.length)})</span><span class="label-lead">${esc(h.services_lead)}</span></div>
           <h2 class="visually-hidden">${esc(h.services_outline)} ${esc(h.services_bold)}</h2>
 ${serviceList(lang, h.cards, PATHS.services[i], h.cards.length, h.cards_more)}
         </div>
       </section>
-
-${engineeringTeaser(lang)}
 
       <section class="home-work" id="work" aria-labelledby="work-h">
         <div class="shell">
@@ -922,6 +922,7 @@ ${work.map((p) => `            ${workFigure(lang, p, "home-work")}`).join("\n")}
           <div class="statement-foot">
             <div class="statement-copy">${h.about.map((x) => `<p>${esc(x)}</p>`).join("")}</div>
             <ul class="link-list">
+              <li data-line>${link(PATHS.engineering[i], site[lang].ui.nav.engineering, " data-barba-prevent")}</li>
               <li data-line>${link(PATHS.services[i], site[lang].ui.nav.services)}</li>
               <li data-line>${link(PATHS.contact[i], site[lang].ui.nav.contact)}</li>
             </ul>
@@ -947,8 +948,8 @@ ${faqSection(h.faq_h, h.faq)}
           <p class="cta-kicker">${esc(h.cta_sub)}</p>
           <h2 class="pick-h" id="pick-h">${esc(d.pick_h)}</h2>
           <ul class="pick-list">
-            <li><a class="pick-row" href="${PATHS.contact[i]}"${ev("quote-cta", "home-pick")}><span class="pick-label">${esc(d.pick_web)}</span><span class="pick-go" aria-hidden="true">→</span></a></li>
             <li><a class="pick-row pick-eng" href="${engContact}"${ev("eng-contact-cta", "home-pick")} data-barba-prevent><span class="pick-label">${esc(d.pick_eng)}</span><span class="pick-go" aria-hidden="true">→</span></a></li>
+            <li><a class="pick-row" href="${PATHS.contact[i]}"${ev("quote-cta", "home-pick")}><span class="pick-label">${esc(d.pick_web)}</span><span class="pick-go" aria-hidden="true">→</span></a></li>
           </ul>
           <div class="cta-links">
             ${link(waUrl(lang), site[lang].ui.wa_label, WA_OUT + ev("whatsapp", "cta"))}
