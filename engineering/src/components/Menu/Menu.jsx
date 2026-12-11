@@ -45,7 +45,8 @@ function previewItems(r, t, lang) {
     case "/nearshore":
       return t.nearshoreAudit.map((step) => ({ label: step.title, sub: step.copy, to: "/nearshore" }));
     case "/cloud-costs":
-      return CLOUD_COSTS[lang].scenarios.map((sc) => ({ label: sc.title, to: "/cloud-costs", hash: sc.id }));
+      // a scenario that has its own guide (NAT) links straight to it; the others jump to their block on the hub
+      return CLOUD_COSTS[lang].scenarios.map((sc) => (sc.page ? { label: sc.title, to: sc.page } : { label: sc.title, to: "/cloud-costs", hash: sc.id }));
     case "/devops":
       return t.devopsCases.cases.map((c) => ({ label: c.short, sub: c.sector, to: `/devops/${c.slug}` }));
     case "/ai":
