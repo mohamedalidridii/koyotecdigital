@@ -117,6 +117,36 @@
   ],
   "redirects": [
     {
+      "source": "/engineering/en/cloud/consultant-aws-france/",
+      "destination": "/engineering/en/cloud/aws-consultant-france/",
+      "permanent": true
+    },
+    {
+      "source": "/engineering/en/cloud/consultant-aws-france",
+      "destination": "/engineering/en/cloud/aws-consultant-france/",
+      "permanent": true
+    },
+    {
+      "source": "/engineering/en/cloud/consultant-aws-tunisie/",
+      "destination": "/engineering/en/cloud/aws-consultant-tunisia/",
+      "permanent": true
+    },
+    {
+      "source": "/engineering/en/cloud/consultant-aws-tunisie",
+      "destination": "/engineering/en/cloud/aws-consultant-tunisia/",
+      "permanent": true
+    },
+    {
+      "source": "/engineering/en/cloud/migration-cloud-tunisie/",
+      "destination": "/engineering/en/cloud/cloud-migration-tunisia/",
+      "permanent": true
+    },
+    {
+      "source": "/engineering/en/cloud/migration-cloud-tunisie",
+      "destination": "/engineering/en/cloud/cloud-migration-tunisia/",
+      "permanent": true
+    },
+    {
       "source": "/culture",
       "destination": "/services",
       "permanent": true

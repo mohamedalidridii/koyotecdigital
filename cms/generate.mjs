@@ -51,6 +51,13 @@ const AI_CASES = [
 ];
 const DEVOPS_CASES = ["oncall-copilot", "predictive-autoscaling", "iac-security-review", "self-healing-ci", "idp-scaffolder", "gpu-cost-optimization"];
 const ENGINEERING_ROUTES = ["", "expertise", "cloud", "cloud/consultant-aws-tunisie", "cloud/migration-cloud-tunisie", "cloud/consultant-aws-france", "medalydridi", "systems", "ai", ...AI_CASES.map((s) => `ai/${s}`), "devops", ...DEVOPS_CASES.map((s) => `devops/${s}`), "work", "studio", "engagements", "nearshore", "cloud-costs", "cloud-costs/nat-instance", "cloud-costs/aws-cost-audit", "cloud-costs/kubernetes-gpu", "devops-trends-2027", "architecture", "contact"];
+// three Engineering pages have an English URL of their own (same map as EN_SLUGS in engineering/src/lib/i18n.js)
+const ENG_EN_SLUG = {
+  "cloud/consultant-aws-france": "cloud/aws-consultant-france",
+  "cloud/consultant-aws-tunisie": "cloud/aws-consultant-tunisia",
+  "cloud/migration-cloud-tunisie": "cloud/cloud-migration-tunisia",
+};
+const engEn = (r) => { const bare = r.replace(/^\/|\/$/g, ""); return ENG_EN_SLUG[bare] ? r.replace(bare, ENG_EN_SLUG[bare]) : r; };
 const full = (k) => (k === "engineering" || k === "architecture" ? " data-barba-prevent" : "");
 
 // Services mega menu (desktop bar): every service in categories, the web ones and the engineering ones.
@@ -503,7 +510,7 @@ ${items.map(([k, v]) => `            <div data-line><dt>${esc(k)}</dt><dd>${esc(
     // top bar: the brand already links home, so the bar lists the sections, then the showcase as a pill
     const sm = SERVICES_MEGA[lang];
     const engBase = PATHS.engineering[i].replace(/\/$/, "");
-    const megaHref = (h) => (h.startsWith("/") ? `${engBase}${h}` : PATHS[h][i]);
+    const megaHref = (h) => (h.startsWith("/") ? `${engBase}${i === 1 ? engEn(h) : h}` : PATHS[h][i]);
     const mega = `<div class="mega" data-lenis-prevent>
           <div class="mega-intro">
             <p class="mega-path">${esc(sm.kicker)}</p>
@@ -1649,7 +1656,7 @@ ${bodyTracked}
     }
     for (const r of ENGINEERING_ROUTES) {
       // Engineering sells worldwide in English: its x-default is the English page (agency pages keep French)
-      entries.push({ fr: PATHS.engineering[0] + (r && `${r}/`), en: PATHS.engineering[1] + (r && `${r}/`), xdef: "en" });
+      entries.push({ fr: PATHS.engineering[0] + (r && `${r}/`), en: PATHS.engineering[1] + (r && `${engEn(r)}/`), xdef: "en" });
     }
     const seen = new Set();
     for (const lang of LANGS) {
