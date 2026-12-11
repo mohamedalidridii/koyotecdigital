@@ -169,7 +169,7 @@ export function serviceSchema({ lang, route, name, serviceType, description, are
 }
 
 // founder page of the Engineering site: the ProfilePage of the founder, the only one on the website
-export function founderSchema({ lang, title, description, jobTitles, sameAs }) {
+export function founderSchema({ lang, title, description, jobTitles, sameAs, knowsAbout = [], talks = [] }) {
   const url = pageUrl(lang, "/medalydridi");
   return {
     "@context": "https://schema.org",
@@ -187,9 +187,14 @@ export function founderSchema({ lang, title, description, jobTitles, sameAs }) {
           "@id": FOUNDER_ID,
           name: "Mohamed Ali Dridi",
           alternateName: ["Med Ali Dridi", "Medaly Dridi"],
+          givenName: "Mohamed Ali",
+          familyName: "Dridi",
           jobTitle: jobTitles,
+          description,
           image: "https://www.koyotec.digital/founder/portrait.webp",
           worksFor: { "@id": ORG_ID },
+          homeLocation: { "@type": "Place", name: "Tunis, Tunisia" },
+          knowsAbout,
           sameAs,
         },
       },
@@ -200,6 +205,15 @@ export function founderSchema({ lang, title, description, jobTitles, sameAs }) {
           { "@type": "ListItem", position: 2, name: "Mohamed Ali Dridi", item: url },
         ],
       },
+      // past talks: CreativeWork, not Event (Google's event markup is for pages about one bookable event)
+      ...talks.map((talk) => ({
+        "@type": "CreativeWork",
+        name: talk.title,
+        description: talk.event,
+        creator: { "@id": FOUNDER_ID },
+        ...(talk.iso ? { dateCreated: talk.iso } : {}),
+        ...(talk.href ? { url: talk.href } : {}),
+      })),
     ],
   };
 }

@@ -16,6 +16,8 @@ export default function FounderPage({ lang }) {
     description: t.meta.descriptions.medalydridi,
     jobTitles: f.roles.slice(1),
     sameAs: f.profiles.items.map((p) => p.href),
+    knowsAbout: f.topics,
+    talks: f.talks.items,
   });
   return (
     <div data-theme="white">

@@ -12,6 +12,9 @@ const founderEn = {
     ctaWork: "Work with us",
     ctaStory: "His story",
 
+    // what he works with: the knowsAbout of the Person schema
+    topics: ["Linux", "Docker", "Kubernetes", "AWS", "Cloud", "DevOps", "CI/CD", "Terraform", "Kafka", "PostgreSQL", "Machine Learning", "AI", "Industry 4.0", "IIoT", "SCADA", "Go", "Rust", "WebAssembly", "TCP/IP", "OSI"],
+
     numbers: {
       header: ["In numbers", "Since 2022"],
       items: [
@@ -83,10 +86,10 @@ const founderEn = {
       header: ["On stage", "Talks and workshops"],
       title: "He talks about AI, cloud and DevOps the way he practises them: with real systems.",
       items: [
-        { date: "29 April 2026", event: "AI Community Days · AI Innovation Summit, IACE Tunis", title: "The Algorithm of Truth: How to Talk to Machines When Lives Are on the Line" },
-        { date: "2025", event: "Fork it!", title: "The Algorithm of Grief: a machine learning model for the early detection of scleroderma" },
-        { date: "2025", event: "Orbit 1.0 · IEEE INSAT", title: "Docker 101 workshop" },
-        { date: "2025", event: "Gigwave Forum (Bizerte) and PyFAC (Sfax)", title: "From freelancing to a digital agency" },
+        { date: "29 April 2026", iso: "2026-04-29", href: "https://aicommunitydays.ai/events/AIiS-tunis-2026", event: "AI Community Days · AI Innovation Summit, IACE Tunis", title: "The Algorithm of Truth: How to Talk to Machines When Lives Are on the Line" },
+        { date: "2025", iso: "2025", event: "Fork it!", title: "The Algorithm of Grief: a machine learning model for the early detection of scleroderma" },
+        { date: "2025", iso: "2025", event: "Orbit 1.0 · IEEE INSAT", title: "Docker 101 workshop" },
+        { date: "2025", iso: "2025", event: "Gigwave Forum (Bizerte) and PyFAC (Sfax)", title: "From freelancing to a digital agency" },
       ],
     },
 
