@@ -1477,7 +1477,8 @@ ${rows}
       + (a.faq ? `\n          <h2>${esc(a.faq_h || "FAQ")}</h2>\n` + a.faq.map(([q, r]) => `          <h3 class="article-q">${esc(q)}</h3>\n          ${bodyHtml(r)}`).join("\n") : "");
     // analytics: which articles send readers to Engineering (pilots, contact)
     const artEv = ` data-track="article-to-engineering" data-track-article="${esc(a.slug)}"`;
-    const bodyTracked = body.replace(/<a href="(\/engineering[^"]*)"/g, (_, h) => `<a href="${h}"${artEv}`);
+    // Engineering is a separate Next.js app: a Barba transition cannot swap it in, so these links must load the page normally
+    const bodyTracked = body.replace(/<a href="(\/engineering[^"]*)"/g, (_, h) => `<a href="${h}"${artEv} data-barba-prevent`);
     const ctaEv = (href) => ` data-track="article-cta" data-track-article="${esc(a.slug)}" data-track-href="${esc(href)}"`;
     const modified = a.updated || a.date;
     const ld = graph(
@@ -1505,7 +1506,7 @@ ${bodyTracked}
         <aside class="article-cta shell">
           <h2>${esc(a.cta_h || b.cta_h)}</h2>
           <div class="cta-links">${a.cta_links
-            ? a.cta_links.map(([href, label]) => link(href, label, (/^https:/.test(href) ? ' target="_blank" rel="noopener"' : "") + ctaEv(href))).join(" ")
+            ? a.cta_links.map(([href, label]) => link(href, label, (/^https:/.test(href) ? ' target="_blank" rel="noopener"' : href.startsWith("/engineering") ? " data-barba-prevent" : "") + ctaEv(href))).join(" ")
             : `${link(PATHS.contact[i], b.cta)} ${landingsFor(lang, a).map(([href, label]) => link(href, label)).join(" ") || link(PATHS.services[i], t.ui.nav.services)}`}</div>
         </aside>
       </article>`;
