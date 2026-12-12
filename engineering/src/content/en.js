@@ -55,10 +55,6 @@ const en = {
         "Five AWS defaults that inflate cloud bills, priced for Paris, Frankfurt, the UAE and Bahrain, with calculators and the optimised design for each.",
       "cloud-costs/kubernetes-gpu":
         "Cut Kubernetes GPU costs: measure idle GPUs with DCGM, share them with MIG, time-slicing or DRA, scale GPU nodes down. With an idle-cost calculator.",
-      "devops-trends-2027":
-        "DevOps trends 2027–2028 with dates and sources: Kubernetes GPU costs (DRA), workload identity, post-quantum TLS, CEL policies, eBPF, confidential computing.",
-      "cloud-costs/nat-instance":
-        "NAT Gateways in dev and staging accounts vs a t4g.nano NAT instance: verified prices for 5 AWS Regions, a worked example, a calculator and the gotchas.",
       "cloud-costs/aws-cost-audit":
         "A 2-week AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access, fixed price.",
       "devops-trends-2027":
@@ -75,8 +71,6 @@ const en = {
         "AWS consultant in Tunisia: cloud engineers who design and deliver your infrastructure themselves, for clients all over the world. Fixed-price audit.",
       "cloud/migration-cloud-tunisie":
         "Cloud migration to AWS in Tunisia and worldwide, step by step and without stopping your business: inventory, plan, cutover. Fixed-price audit.",
-      "cloud/consultant-aws-france":
-        "How much does an AWS consultant cost? 2026 benchmarks in Paris: €580 to €780 per day excl. VAT. With us: a 2-week fixed-price audit, then no commitment.",
       medalydridi:
         "Mohamed Ali Dridi (Med Ali Dridi), founder of KOYOTEC: double engineer, cloud and DevOps, AI/cloud strategist. Path, talks and public profiles.",
     },

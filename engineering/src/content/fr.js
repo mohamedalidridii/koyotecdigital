@@ -58,10 +58,6 @@ const fr = {
         "Cinq réglages AWS par défaut qui gonflent la facture, chiffrés pour Paris, Francfort, les Émirats et Bahreïn, avec un calculateur et la solution optimisée.",
       "cloud-costs/kubernetes-gpu":
         "Réduire les coûts GPU sur Kubernetes : mesurer les GPU inactifs avec DCGM, les partager (MIG, time-slicing, DRA), éteindre les nœuds. Avec un calculateur.",
-      "devops-trends-2027":
-        "Tendances DevOps 2027–2028, dates et sources : coûts GPU sur Kubernetes (DRA), identité, TLS post-quantique, CEL, eBPF, informatique confidentielle.",
-      "cloud-costs/nat-instance":
-        "NAT Gateways en dev et staging ou instance NAT t4g.nano : prix vérifiés pour 5 Régions AWS, exemple chiffré, calculateur et pièges à éviter.",
       "cloud-costs/aws-cost-audit":
         "Audit des coûts AWS en 2 semaines, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Prix fixe.",
       "devops-trends-2027":
@@ -79,8 +75,6 @@ const fr = {
         "Consultant AWS en Tunisie : des ingénieurs cloud qui conçoivent et livrent eux-mêmes votre infrastructure, pour le monde entier. Audit à prix fixe.",
       "cloud/migration-cloud-tunisie":
         "Migration cloud en Tunisie et partout dans le monde vers AWS, étape par étape et sans arrêter votre activité : inventaire, plan, bascule. Audit à prix fixe.",
-      "cloud/consultant-aws-france":
-        "Combien coûte un consultant AWS ? Repères 2026 à Paris : 580 à 780 € HT par jour. Chez nous : audit de 2 semaines à prix fixe, puis sans engagement.",
       medalydridi:
         "Mohamed Ali Dridi (Med Ali Dridi), fondateur de KOYOTEC : double ingénieur, cloud et DevOps, stratège IA et cloud. Parcours, conférences et profils.",
     },
