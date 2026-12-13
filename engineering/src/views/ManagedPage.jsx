@@ -4,11 +4,13 @@ import { Explainer, Services, Process, Founder, RelatedLinks } from "@/component
 import FAQ from "@/components/FAQ";
 import ContactBanner from "@/components/ContactBanner";
 import JsonLd from "@/components/JsonLd";
+import MeshGraph from "@/components/MeshGraph";
 
 import { DICTS, localize } from "@/lib/i18n";
 import { MANAGED_BASE, MANAGED_PAGES, managedRoute } from "@/lib/managedPages";
 import { serviceSchema } from "@/lib/schema";
 import { CONTACT } from "@/content/shared";
+import MESH from "@/content/managedMesh";
 
 const AREA = ["Europe", "Middle East", "Asia", "Africa", "North America"];
 const UPDATED = "2026-12-13";
@@ -47,6 +49,8 @@ export default function ManagedPage({ lang, pageKey }) {
     external: true,
   };
 
+  const mesh = MESH[pageKey];
+
   // one card per other offer; the anchor text is the search phrase of the page it leads to
   const cards = MANAGED_PAGES.filter((p) => p.key !== pageKey).map((p) => ({
     route: managedRoute(p),
@@ -67,6 +71,7 @@ export default function ManagedPage({ lang, pageKey }) {
         secondary={whatsapp}
         reassure={common.reassure}
         trust={<TrustRow />}
+        aside={<MeshGraph mesh={mesh[lang]} edges={mesh.edges} routes={entry ? null : MANAGED_PAGES.map(managedRoute)} />}
         compact
       />
       {entry ? null : <RelatedLinks header={page.servicesHeader} title={page.servicesTitle} cards={cards} />}

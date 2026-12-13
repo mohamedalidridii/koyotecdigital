@@ -6,7 +6,7 @@ const frManaged = {
   managed: {
     common: {
       hubName: "Infogérance",
-      cta: "Demander un audit",
+      cta: "Demander un audit gratuit",
       ctaWeb: "Demander un état des lieux",
       whatsapp: "Écrire sur WhatsApp",
       whatsappText: "Bonjour KOYOTEC, je voudrais parler d’infogérance.",

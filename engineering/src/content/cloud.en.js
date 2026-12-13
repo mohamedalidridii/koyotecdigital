@@ -10,7 +10,7 @@ const cloudEn = {
       cta: "Explore our cloud services",
     },
     common: {
-      ctaAudit: "Request an audit",
+      ctaAudit: "Request a free audit",
       ctaWhatsapp: "Message us on WhatsApp",
       whatsappText: "Hello KOYOTEC, I would like to talk about my cloud project.",
       // reply promise under the hero buttons (the 24 h and 48 h already promised in the audit offer and FAQ)

@@ -6,7 +6,7 @@ const enManaged = {
   managed: {
     common: {
       hubName: "Managed services",
-      cta: "Request an audit",
+      cta: "Request a free audit",
       ctaWeb: "Request a site review",
       whatsapp: "Message us on WhatsApp",
       whatsappText: "Hello KOYOTEC, I would like to talk about managed services.",

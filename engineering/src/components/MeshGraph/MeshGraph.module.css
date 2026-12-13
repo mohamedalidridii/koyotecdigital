@@ -1,0 +1,168 @@
+/* sits in the hero's aside column, on the brand colour: white lines, nodes filled with the background colour */
+.mesh {
+  width: 100%;
+  max-width: 560px;
+  margin: auto; /* centred beside the hero text */
+  color: var(--base-100);
+  container-type: inline-size;
+}
+
+.title {
+  margin-bottom: 0.75rem;
+  text-align: center;
+  color: var(--on-red-dim);
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 0.9;
+}
+
+.lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.lines line {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+  transition: opacity 0.2s ease;
+}
+
+.edge {
+  stroke: rgba(255, 255, 255, 0.32);
+  stroke-width: 1px;
+}
+
+.spoke {
+  stroke: rgba(255, 255, 255, 0.6);
+  stroke-width: 1.5px;
+}
+
+.flow {
+  stroke: var(--base-100);
+  stroke-width: 4px;
+  stroke-linecap: round;
+  stroke-dasharray: 0.1 28;
+  animation: flow 2.2s linear infinite;
+}
+
+@keyframes flow {
+  from {
+    stroke-dashoffset: 28.1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.edge.lit {
+  stroke: var(--base-100);
+  stroke-width: 2px;
+}
+
+.edge.dim,
+.dim line {
+  opacity: 0.18;
+}
+
+.center,
+.nodes li {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.center {
+  left: 50%;
+  top: 50%;
+  z-index: 2;
+  width: max-content;
+  max-width: 36%;
+  padding: 0.85em 1.1em;
+  background: var(--base-100);
+  color: var(--base-300);
+  font-size: clamp(0.95rem, 0.8rem + 0.45vw, 1.2rem);
+  line-height: 1.2;
+  text-align: center;
+}
+
+.nodes {
+  list-style: none;
+}
+
+.nodes li {
+  z-index: 1;
+  width: max-content;
+  max-width: 31%;
+}
+
+.node {
+  display: block;
+  padding: 0.5em 0.75em;
+  background: var(--base-300);
+  color: var(--base-100);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.65);
+  font-size: clamp(0.78rem, 0.68rem + 0.25vw, 0.95rem);
+  line-height: 1.25;
+  text-align: center;
+  cursor: default;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.link {
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(255, 255, 255, 0.55);
+}
+
+.node.lit,
+.link:hover {
+  background: var(--base-100);
+  color: var(--base-300);
+}
+
+.node.dim {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.node:focus-visible {
+  outline: 2px solid var(--base-100);
+  outline-offset: 3px;
+}
+
+/* a narrow column (the aside around 1000 px) or a small phone: taller stage, tighter labels */
+@container (max-width: 340px) {
+  .stage {
+    aspect-ratio: 1 / 1.2;
+  }
+
+  .center {
+    max-width: 34%;
+    padding: 0.6em 0.5em;
+    font-size: 0.82rem;
+  }
+
+  .nodes li {
+    max-width: 30%;
+  }
+
+  .node {
+    padding: 0.35em 0.35em;
+    font-size: 0.68rem;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow {
+    display: none;
+  }
+}

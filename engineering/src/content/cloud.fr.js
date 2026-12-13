@@ -12,7 +12,7 @@ const cloudFr = {
       cta: "Découvrir notre offre cloud",
     },
     common: {
-      ctaAudit: "Demander un audit",
+      ctaAudit: "Demander un audit gratuit",
       ctaWhatsapp: "Nous écrire sur WhatsApp",
       whatsappText: "Bonjour KOYOTEC, je voudrais parler de mon projet cloud.",
       // délai de réponse sous les boutons du haut (les 24 h et 48 h déjà promis dans l'offre d'audit et la FAQ)
