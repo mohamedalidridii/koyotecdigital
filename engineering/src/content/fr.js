@@ -16,7 +16,7 @@ const fr = {
     pages: {
       expertise: "Nos expertises : IA, Cloud, DevOps, Sécurité, Data | Koyotec",
       systems: "Ce que nous construisons | Koyotec Engineering",
-      ai: "Études de cas IA | Koyotec Engineering",
+      ai: "Agents IA en entreprise : cas d’usage | Koyotec", // 47 chars
       devops: "Études de cas DevOps | Koyotec Engineering",
       work: "Solutions types | Koyotec Engineering",
       studio: "Le studio | Koyotec Engineering",
@@ -42,7 +42,7 @@ const fr = {
         "Cinq disciplines, une équipe : IA et RAG, cloud et Kubernetes, DevOps et SRE, cybersécurité, data et BI. Comment nous bâtissons des systèmes durables.",
       systems:
         "Ce que nous construisons et exploitons : assistants IA, plateformes cloud, CI/CD et observabilité, data et IoT industriel, de l’audit à la production.",
-      ai: "Cas IA illustratifs : assistants RAG, agents, extraction de documents et évaluation, avec le contexte, l’architecture et le plan de livraison.",
+      ai: "Agents IA en entreprise : cas d’usage illustratifs (onboarding, conformité, analyse de données), avec contexte, architecture et plan de livraison.",
       devops:
         "Cas DevOps illustratifs : copilote d’astreinte, CI/CD auto-réparant, autoscaling prédictif, coûts GPU et plateforme développeur, avec leur architecture.",
       work: "Solutions types : assistant RAG, migration cloud, CI/CD sur Kubernetes, audit de sécurité et tableaux BI. Des modèles que nous adaptons à votre stack.",
@@ -770,10 +770,10 @@ const fr = {
     header: {
       title: "Intelligence",
       subtitle: "artificielle",
-      description: "Douze études de cas : des solutions d’IA que nous livrons aux entreprises, du besoin à la mise en production.",
+      description: "Douze études de cas : des agents IA et d’autres solutions d’IA que nous livrons aux entreprises, du besoin à la mise en production.",
     },
     intro: {
-      kicker: ["Études de cas", "IA pour l’entreprise"],
+      kicker: ["Études de cas", "Agents IA pour l’entreprise"],
       title: "L’IA qui travaille vraiment : connectée à vos outils, mesurée, sous contrôle.",
       text: "Chaque cas part d’un problème d’entreprise concret et montre, étape par étape, ce que nous avons construit et ce que cela change au quotidien.",
     },
@@ -2047,8 +2047,8 @@ const fr = {
       copy: "Un périmètre, un calendrier et des livrables clairs : une migration, une plateforme, un assistant IA ou un entrepôt de données.",
     },
     {
-      title: "Run",
-      copy: "Un accompagnement mensuel : supervision, maintenance, mises à jour de sécurité et évolutions, avec un interlocuteur dédié.",
+      title: "Infogérance",
+      copy: "Au mois, pour vos applications et votre cloud : supervision, maintenance, mises à jour de sécurité et évolutions, avec un interlocuteur dédié.",
     },
   ],
 

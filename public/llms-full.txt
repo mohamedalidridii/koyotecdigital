@@ -322,7 +322,7 @@ Souvent, oui. Selon la technologie de votre site, nous ajoutons une boutique ou 
 ## Sous-traitance développement web en marque blanche
 URL: https://www.koyotec.digital/sous-traitance-web
 
-Vous êtes une agence qui manque de bras sur un pic de projets, ou une entreprise qui veut un site sur mesure sans le budget d'une équipe locale ? KOYOTEC est une agence web installée à Ennasr, Tunis. Depuis 2022, nous avons livré plus de 50 projets, pour des clients en Tunisie, en France, en Allemagne et au Canada, et nous travaillons à distance avec des équipes en Europe, dans le Golfe et au-delà.
+Vous êtes une agence qui manque de bras sur un pic de projets, ou une entreprise qui veut un site internet sur mesure sans le budget d'une équipe locale ? KOYOTEC est une agence web installée à Ennasr, Tunis. Depuis 2022, nous avons livré plus de 50 projets, pour des clients en Tunisie, en France, en Allemagne et au Canada, et nous travaillons à distance avec des équipes en Europe, dans le Golfe et au-delà.
 
 ### Pour les agences : sous-traitance de développement web en marque blanche
 
@@ -341,7 +341,7 @@ Qui garde quoi, en clair :
 | Le crédit sur le site livré | Aucune mention de KOYOTEC |
 | Vos fichiers et vos accès | Nous n'y accédons qu'après la signature d'un NDA |
 
-### Pour les entreprises : un site sur mesure, en direct
+### Pour les entreprises : un site internet sur mesure, en direct
 
 Site vitrine, site d'entreprise, boutique en ligne ou plateforme : nous partons de votre activité, pas d'un thème acheté. Chaque site est rapide, lisible sur mobile et pensé pour Google dès la première ligne de code.
 Vous recevez un devis détaillé, ligne par ligne, sous 24 h. Le code et le nom de domaine restent à vous.
@@ -396,7 +396,7 @@ Oui, avant tout échange de fichiers ou d'accès. En marque blanche, KOYOTEC n'a
 **Travaillez-vous avec des clients hors de Tunisie ?**
 Oui. Nous avons des clients en France, en Allemagne et au Canada, et nous travaillons à distance, avec des réunions en visio à vos horaires.
 
-**Pouvez-vous reprendre un site existant ?**
+**Pouvez-vous reprendre un site internet existant ?**
 Oui. Nous faisons d'abord un état des lieux (code, performance, SEO), puis nous proposons de corriger, de faire évoluer ou de refaire.
 
 **Dans quelles langues livrez-vous ?**
