@@ -10,11 +10,10 @@ const costAuditFr = {
     facts: {
       title: "L’audit en bref",
       items: [
-        ["Durée", "2 semaines"],
         ["Point de départ", "Votre Cost and Usage Report"],
         ["Accès", "Lecture seule, comptes nominatifs avec MFA"],
         ["Vous recevez", "Des économies classées par effort, risque et montant mensuel"],
-        ["Prix", "Fixe, proposé après un premier échange gratuit"],
+        ["Prix", "Gratuit"],
       ],
     },
     header: ["01", "L’audit"],
@@ -23,7 +22,7 @@ const costAuditFr = {
       {
         title: "Ce que nous passons en revue",
         paras: [
-          "Votre compte AWS, en deux semaines : réseau (NAT, endpoints, trafic inter-zones), calcul (dimensionnement, Spot, Savings Plans), stockage et bases de données.",
+          "Votre compte AWS : réseau (NAT, endpoints, trafic inter-zones), calcul (dimensionnement, Spot, Savings Plans), stockage et bases de données.",
           "Nous partons de votre Cost and Usage Report : les chiffres sont les vôtres, pas des estimations.",
         ],
       },
@@ -50,10 +49,10 @@ const costAuditFr = {
     ],
     compare: {
       header: ["02", "Outils, scan ou audit"],
-      title: "Les outils d’AWS, un scan automatique ou notre audit de 2 semaines",
+      title: "Les outils d’AWS, un scan automatique ou notre audit gratuit",
       intro: "Trois façons de chercher des économies sur une facture AWS. Elles ne répondent pas aux mêmes questions, et elles se combinent.",
       corner: "Critère",
-      cols: ["", "Les outils d’AWS", "Un scan automatique", "Notre audit de 2 semaines"],
+      cols: ["", "Les outils d’AWS", "Un scan automatique", "Notre audit gratuit"],
       colNotes: ["", "Cost Explorer, Compute Optimizer, Cost Optimization Hub", "Un logiciel qui applique une liste fixe de règles", "Des ingénieurs, à partir de votre Cost and Usage Report"],
       rows: [
         [
@@ -84,7 +83,7 @@ const costAuditFr = {
           "Coût",
           "L’interface de Cost Explorer est gratuite. Les recommandations par défaut de Compute Optimizer sont sans coût supplémentaire.",
           "Selon l’outil.",
-          "Un prix fixe, proposé après un premier échange gratuit.",
+          "Gratuit.",
         ],
       ],
       note: "Vous n’avez jamais ouvert Cost Explorer ? Commencez par là : son interface est gratuite. Appelez-nous quand vous voulez que des ingénieurs aillent plus loin.",
@@ -110,7 +109,7 @@ const costAuditFr = {
       {
         question: "Que couvre l’audit des coûts AWS ?",
         answer: [
-          "Une revue de votre compte AWS en deux semaines : réseau (NAT, endpoints, trafic inter-zones), calcul (dimensionnement, Spot, Savings Plans), stockage et bases de données.",
+          "Une revue de votre compte AWS : réseau (NAT, endpoints, trafic inter-zones), calcul (dimensionnement, Spot, Savings Plans), stockage et bases de données.",
           "Nous travaillons à partir de votre Cost and Usage Report : les chiffres sont les vôtres, pas des estimations.",
         ],
       },
@@ -120,7 +119,7 @@ const costAuditFr = {
       },
       {
         question: "Combien coûte l’audit ?",
-        answer: ["Un prix fixe : après un premier échange gratuit, nous proposons le périmètre et le prix avant tout travail. Réponse sous 24 h ouvrées."],
+        answer: ["Rien : l’audit est gratuit. Après un premier échange, nous convenons du périmètre avant tout travail. Réponse sous 24 h ouvrées."],
       },
       {
         question: "De quels accès avez-vous besoin ?",
@@ -138,7 +137,7 @@ const costAuditFr = {
       {
         question: "Travaillez-vous aussi sur Azure et Google Cloud ?",
         answer: [
-          "Oui. Les mêmes réglages par défaut existent (NAT, sortie de données, trafic entre zones, capacité inutilisée) ; cette page utilise AWS car la plupart de nos clients y sont.",
+          "Oui. Les mêmes réglages par défaut existent (NAT, sortie de données, trafic entre zones, capacité inutilisée) ; cette page détaille la version AWS de l’audit ; pour Azure ou Google Cloud, écrivez-nous.",
         ],
       },
     ],

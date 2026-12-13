@@ -166,7 +166,7 @@ const natInstanceEn = {
       {
         question: "Can you implement fck-nat in our AWS accounts?",
         answer: [
-          "Yes. It is one of the checks in our two-week AWS cost audit: we measure the NAT traffic of each account first, then deliver the Terraform change you can review.",
+          "Yes. It is one of the checks in our free AWS cost audit: we measure the NAT traffic of each account first, then deliver the Terraform change you can review.",
         ],
       },
     ],

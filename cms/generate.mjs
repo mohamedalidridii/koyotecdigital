@@ -51,12 +51,16 @@ const AI_CASES = [
   "vlm-document-extraction", "text-to-sql-agent", "legacy-modernization", "soc-triage-agent", "supply-chain-radar",
 ];
 const DEVOPS_CASES = ["oncall-copilot", "predictive-autoscaling", "iac-security-review", "self-healing-ci", "idp-scaffolder", "gpu-cost-optimization"];
-const ENGINEERING_ROUTES = ["", "expertise", "cloud", "cloud/consultant-aws-tunisie", "cloud/migration-cloud-tunisie", "cloud/consultant-aws-france", "medalydridi", "systems", "ai", ...AI_CASES.map((s) => `ai/${s}`), "devops", ...DEVOPS_CASES.map((s) => `devops/${s}`), "work", "studio", "engagements", "nearshore", "cloud-costs", "cloud-costs/nat-instance", "cloud-costs/aws-cost-audit", "cloud-costs/kubernetes-gpu", "devops-trends-2027", "architecture", "contact"];
-// three Engineering pages have an English URL of their own (same map as EN_SLUGS in engineering/src/lib/i18n.js)
+// the managed-services pages, [French slug, English slug]: same list as engineering/src/lib/managedPages.js
+const MANAGED = [["cloud", "cloud"], ["devops-kubernetes", "devops-kubernetes"], ["applicative", "applications"], ["site-web", "website"], ["e-commerce", "ecommerce"], ["data-bi", "data-bi"], ["securite", "security"], ["ia-mlops", "ai-mlops"]];
+const ENGINEERING_ROUTES = ["", "expertise", "cloud", "cloud/consultant-aws-tunisie", "cloud/migration-cloud-tunisie", "cloud/consultant-aws-france", "medalydridi", "systems", "ai", ...AI_CASES.map((s) => `ai/${s}`), "devops", ...DEVOPS_CASES.map((s) => `devops/${s}`), "work", "studio", "engagements", "nearshore", "cloud-costs", "cloud-costs/nat-instance", "cloud-costs/aws-cost-audit", "cloud-costs/kubernetes-gpu", "devops-trends-2027", "architecture", "contact", "infogerance", ...MANAGED.map(([fr]) => `infogerance/${fr}`)];
+// some Engineering pages have an English URL of their own (same map as EN_SLUGS in engineering/src/lib/i18n.js)
 const ENG_EN_SLUG = {
   "cloud/consultant-aws-france": "cloud/aws-consultant-france",
   "cloud/consultant-aws-tunisie": "cloud/aws-consultant-tunisia",
   "cloud/migration-cloud-tunisie": "cloud/cloud-migration-tunisia",
+  infogerance: "managed-services",
+  ...Object.fromEntries(MANAGED.map(([fr, en]) => [`infogerance/${fr}`, `managed-services/${en}`])),
 };
 const engEn = (r) => { const bare = r.replace(/^\/|\/$/g, ""); return ENG_EN_SLUG[bare] ? r.replace(bare, ENG_EN_SLUG[bare]) : r; };
 const full = (k) => (k === "engineering" || k === "architecture" || k === "founder" ? " data-barba-prevent" : "");
@@ -77,11 +81,11 @@ const SERVICES_MEGA = {
         ["lp_outsource", "Sous-traitance web", "Marque blanche pour agences et entreprises"],
       ] },
       { title: "Cloud et DevOps", items: [
-        ["/cloud/", "Ingénierie cloud AWS", "Mise en place, migration et sécurité"],
-        ["/cloud/migration-cloud-tunisie/", "Migration cloud", "Déplacer vos applications vers AWS"],
+        ["/cloud/", "Ingénierie cloud", "AWS, Azure, Google Cloud"],
+        ["/cloud/migration-cloud-tunisie/", "Migration cloud", "Vers AWS, Azure ou Google Cloud"],
         ["/cloud/consultant-aws-tunisie/", "Consultant AWS Tunisie", "Un ingénieur cloud à Tunis"],
         ["/cloud/consultant-aws-france/", "Consultant AWS France", "Pour les équipes en France"],
-        ["/cloud-costs/", "Coûts cloud", "Prix vérifiés, calculateurs, audit AWS"],
+        ["/cloud-costs/", "Coûts cloud", "Prix vérifiés, calculateurs, audit gratuit"],
         ["/devops/", "Cas DevOps", "CI/CD, autoscaling, IaC, coûts GPU"],
       ] },
       { title: "IA et systèmes", items: [
@@ -91,7 +95,8 @@ const SERVICES_MEGA = {
         ["/expertise/", "Expertise", "IA, cloud, DevOps, sécurité, données"],
       ] },
       { title: "Audit et collaboration", items: [
-        ["/nearshore/", "Audit en 2 semaines", "DevOps et cloud, à prix fixe"],
+        ["/nearshore/", "Audit gratuit", "DevOps et cloud, sans engagement"],
+        ["/infogerance/", "Infogérance", "Cloud, applications, sites et données"],
         ["/engagements/", "Modes de collaboration", "Audit, projet ou accompagnement"],
         ["/work/", "Blueprints", "Architectures de référence adaptées à votre stack"],
       ] },
@@ -110,11 +115,11 @@ const SERVICES_MEGA = {
         ["lp_outsource", "Web outsourcing", "White label for agencies and companies"],
       ] },
       { title: "Cloud and DevOps", items: [
-        ["/cloud/", "AWS cloud engineering", "Set-up, migration and security"],
-        ["/cloud/migration-cloud-tunisie/", "Cloud migration", "Move your applications to AWS"],
+        ["/cloud/", "Cloud engineering", "AWS, Azure, Google Cloud"],
+        ["/cloud/migration-cloud-tunisie/", "Cloud migration", "To AWS, Azure or Google Cloud"],
         ["/cloud/consultant-aws-tunisie/", "AWS consultant Tunisia", "A cloud engineer in Tunis"],
         ["/cloud/consultant-aws-france/", "AWS consultant France", "For teams in France"],
-        ["/cloud-costs/", "Cloud costs", "Verified prices, calculators, AWS audit"],
+        ["/cloud-costs/", "Cloud costs", "Verified prices, calculators, free audit"],
         ["/devops/", "DevOps cases", "CI/CD, autoscaling, IaC, GPU costs"],
       ] },
       { title: "AI and systems", items: [
@@ -124,9 +129,62 @@ const SERVICES_MEGA = {
         ["/expertise/", "Expertise", "AI, cloud, DevOps, security, data"],
       ] },
       { title: "Audit and collaboration", items: [
-        ["/nearshore/", "Two-week audit", "DevOps and cloud, fixed price"],
+        ["/nearshore/", "Free audit", "DevOps and cloud, no commitment"],
+        ["/infogerance/", "Managed services", "Cloud, applications, websites and data"],
         ["/engagements/", "Ways to engage", "An audit, a project or ongoing support"],
         ["/work/", "Blueprints", "Reference designs adapted to your stack"],
+      ] },
+    ],
+  },
+};
+
+// "Infogérance" sits next to "Services" in the bar with its own hover panel: one link per service page.
+const MANAGED_MEGA = {
+  fr: {
+    label: "Infogérance",
+    kicker: "/infogerance/",
+    desc: "Supervision, maintenance, mises à jour de sécurité et évolutions, au mois, avec un interlocuteur dédié.",
+    all: "Voir toutes nos offres",
+    cats: [
+      { title: "Cloud et DevOps", items: [
+        ["/infogerance/cloud/", "Infogérance cloud", "AWS, Azure et Google Cloud"],
+        ["/infogerance/devops-kubernetes/", "Kubernetes et DevOps", "Montées de version, CI/CD, alertes"],
+      ] },
+      { title: "Web", items: [
+        ["/infogerance/site-web/", "Site web", "Mises à jour, sauvegardes, sécurité"],
+        ["/infogerance/e-commerce/", "Boutique e-commerce", "Commande, paiement, évolutions"],
+      ] },
+      { title: "Applications et données", items: [
+        ["/infogerance/applicative/", "Applications (TMA)", "Web et API : corrections, évolutions"],
+        ["/infogerance/data-bi/", "Data et BI", "Pipelines ETL et tableaux de bord"],
+      ] },
+      { title: "Sécurité et IA", items: [
+        ["/infogerance/securite/", "Sécurité", "Correctifs, accès, journaux"],
+        ["/infogerance/ia-mlops/", "IA et MLOps", "Agents IA et RAG en production"],
+      ] },
+    ],
+  },
+  en: {
+    label: "Managed services",
+    kicker: "/managed-services/",
+    desc: "Monitoring, maintenance, security updates and improvements, every month, with a dedicated contact.",
+    all: "See all our services",
+    cats: [
+      { title: "Cloud and DevOps", items: [
+        ["/infogerance/cloud/", "Managed cloud", "AWS, Azure and Google Cloud"],
+        ["/infogerance/devops-kubernetes/", "Kubernetes and DevOps", "Upgrades, CI/CD, alerts"],
+      ] },
+      { title: "Web", items: [
+        ["/infogerance/site-web/", "Websites", "Updates, backups, security"],
+        ["/infogerance/e-commerce/", "Online shops", "Checkout, payment, new features"],
+      ] },
+      { title: "Applications and data", items: [
+        ["/infogerance/applicative/", "Application maintenance", "Web applications and APIs"],
+        ["/infogerance/data-bi/", "Data and BI", "ETL pipelines and dashboards"],
+      ] },
+      { title: "Security and AI", items: [
+        ["/infogerance/securite/", "Security", "Patching, access, logs"],
+        ["/infogerance/ia-mlops/", "AI and MLOps", "AI agents and RAG in production"],
       ] },
     ],
   },
@@ -180,7 +238,7 @@ const SERVICE_ICON = {
   lp_ecommerce: '<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>',
   // white label: a price tag with no name on it
   lp_outsource: '<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V4h9l8.6 8.6a2 2 0 0 1 0 2.8z"/><path d="M7.5 8.5h.01"/>',
-  // AWS cloud engineering: a cloud with code inside
+  // cloud engineering: a cloud with code inside
   "/cloud/": `<path d="${CLOUD}"/><path d="m10 11-2 2 2 2M14 11l2 2-2 2"/>`,
   // migration: a cloud with an arrow rising into it
   "/cloud/migration-cloud-tunisie/": `<path d="${CLOUD}"/><path d="M12 16.5V10m-2.5 2.5L12 10l2.5 2.5"/>`,
@@ -197,12 +255,22 @@ const SERVICE_ICON = {
   // architecture: a diagram of connected blocks
   "/architecture/": '<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>',
   "/expertise/": '<circle cx="12" cy="9" r="5"/><path d="m8.5 13.5-1.5 7.5 5-3 5 3-1.5-7.5"/>',
-  // two-week audit: a checked clipboard
+  // free audit: a checked clipboard
   "/nearshore/": '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 14l2 2 4-4"/>',
   // ways to engage: two people
   "/engagements/": '<path d="M9 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3 2.7-5 6-5s6 2 6 5M16.5 11.5a2.5 2.5 0 1 0 0-5M17 15c2.5.3 4 2 4 5"/>',
   // blueprints: a drafting set square
   "/work/": '<path d="M4 4v16h16z"/><path d="M4 9h2.5M4 14h3.5M9 20v-2.5M14 20v-3.5"/>',
+  // managed services: two arrows going round, the monthly cycle
+  "/infogerance/": '<path d="M19.5 10.5A7.5 7.5 0 0 0 6 7.5L4.5 9.5M4.5 5v4.5H9M4.5 13.5A7.5 7.5 0 0 0 18 16.5l1.5-2M19.5 19v-4.5H15"/>',
+  "/infogerance/cloud/": `<path d="${CLOUD}"/><path d="m9.5 12.5 2 2 3.5-3.5"/>`,
+  "/infogerance/devops-kubernetes/": '<path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><circle cx="12" cy="12" r="2.5"/>',
+  "/infogerance/site-web/": '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 14.5l2 2 4-4"/>',
+  "/infogerance/e-commerce/": '<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8m-5.5 6 2 2 3-3.5"/>',
+  "/infogerance/applicative/": '<path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/>',
+  "/infogerance/data-bi/": '<path d="M4 4v16h16M8 17v-5M12 17V8M16 17v-7"/>',
+  "/infogerance/securite/": '<path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/>',
+  "/infogerance/ia-mlops/": '<path d="m11 3 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/>',
 };
 const icon = (k) => `<svg class="mega-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${SERVICE_ICON[k] || ""}</svg>`;
 
@@ -509,31 +577,38 @@ ${items.map(([k, v]) => `            <div data-line><dt>${esc(k)}</dt><dd>${esc(
     const sw = switchTo || PATHS[page][idx(other)];
     const cur = (k) => (k === page ? ' aria-current="page"' : "");
     // top bar: the brand already links home, so the bar lists the sections, then the showcase as a pill
-    const sm = SERVICES_MEGA[lang];
+    const sm = SERVICES_MEGA[lang]; const mm = MANAGED_MEGA[lang];
     const engBase = PATHS.engineering[i].replace(/\/$/, "");
     const megaHref = (h) => (h.startsWith("/") ? `${engBase}${i === 1 ? engEn(h) : h}` : PATHS[h][i]);
-    const mega = `<div class="mega" data-lenis-prevent>
+    const panel = (m, title, allHref, full) => `<div class="mega" data-lenis-prevent>
           <div class="mega-intro">
-            <p class="mega-path">${esc(sm.kicker)}</p>
-            <p class="mega-title">${esc(ui.nav.services)}</p>
-            <p class="mega-desc">${esc(sm.desc)}</p>
-            <a class="mega-all" href="${PATHS.services[i]}">${esc(sm.all)} ${GLYPH.arrow}</a>
+            <p class="mega-path">${esc(m.kicker)}</p>
+            <p class="mega-title">${esc(title)}</p>
+            <p class="mega-desc">${esc(m.desc)}</p>
+            <a class="mega-all" href="${allHref}"${full}>${esc(m.all)} ${GLYPH.arrow}</a>
           </div>
-          <div class="mega-cats">${sm.cats.map((c) => `
+          <div class="mega-cats">${m.cats.map((c) => `
             <div class="mega-cat">
               <p class="mega-cat-title">${esc(c.title)}</p>
               <ul>${c.items.map(([h, label, sub]) => `<li><a href="${megaHref(h)}"${h.startsWith("/") ? " data-barba-prevent" : ""}><span class="mega-ico">${icon(h)}</span><span class="mega-txt"><span class="mega-label">${esc(label)}</span><span class="mega-sub">${esc(sub)}</span></span></a></li>`).join("")}</ul>
             </div>`).join("")}
           </div>
         </div>`;
-    const links = ["services", "mesh", "engineering", "blog", "contact"]
+    const chev = `<svg class="mega-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5l5-5"/></svg>`;
+    const managedHref = megaHref("/infogerance/");
+    const links = ["services", "managed", "mesh", "engineering", "blog", "contact"]
       .map((k) => k === "services"
-        ? `<li class="has-mega"><a href="${PATHS[k][i]}"${cur(k)}>${esc(ui.nav[k])}<svg class="mega-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5l5-5"/></svg></a>${mega}</li>`
+        ? `<li class="has-mega"><a href="${PATHS[k][i]}"${cur(k)}>${esc(ui.nav[k])}${chev}</a>${panel(sm, ui.nav.services, PATHS.services[i], "")}</li>`
+        : k === "managed"
+        ? `<li class="has-mega"><a href="${managedHref}" data-barba-prevent>${esc(mm.label)}${chev}</a>${panel(mm, mm.label, managedHref, " data-barba-prevent")}</li>`
         : `<li><a href="${PATHS[k][i]}"${full(k)}${cur(k)}>${esc(ui.nav[k])}</a></li>`)
       .join("");
     // full-screen menu: every page as a big serif line; the showcase gets its own card below the list
-    const items = ["home", "services", "mesh", "engineering", "blog", "contact", "careers"]
-      .map((k, n) => `        <li><a href="${PATHS[k][i]}"${full(k)}${cur(k)}><span class="menu-idx">(${pad(n + 1)})</span><span class="menu-name">${esc(ui.nav[k])}</span></a></li>`)
+    const items = ["home", "services", "managed", "mesh", "engineering", "blog", "contact", "careers"]
+      .map((k, n) => {
+        const [href, attrs, name] = k === "managed" ? [managedHref, " data-barba-prevent", mm.label] : [PATHS[k][i], `${full(k)}${cur(k)}`, ui.nav[k]];
+        return `        <li><a href="${href}"${attrs}><span class="menu-idx">(${pad(n + 1)})</span><span class="menu-name">${esc(name)}</span></a></li>`;
+      })
       .join("\n");
     const h = site[lang].home;
     const picks = ["nour-el-kamel", "ghoula-games", "studio-kif-kif"].map((slug) => art.find((p) => p.slug === slug)).filter(Boolean);
@@ -1583,13 +1658,15 @@ ${bodyTracked}
   // engineering pages listed in llms.txt next to the engineering home
   const ENG_LLMS = {
     fr: [
-      ["/engineering/cloud/", "Cloud Tunisie & France", "Consultant AWS en Tunisie, migration cloud et équipe AWS nearshore pour la France, expliqués simplement."],
-      ["/engineering/cloud-costs/aws-cost-audit/", "Audit des coûts AWS", "Audit des coûts AWS en 2 semaines, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Prix fixe."],
+      ["/engineering/cloud/", "Cloud Tunisie & France", "Cloud AWS, Azure et Google Cloud : migration, consultant AWS en Tunisie et équipe nearshore pour la France, expliqués simplement."],
+      ["/engineering/infogerance/", "Infogérance", "Cloud AWS, Azure et GCP, Kubernetes et DevOps, applications (TMA), sites web, e-commerce, data et BI, sécurité et IA : une page par besoin."],
+      ["/engineering/cloud-costs/aws-cost-audit/", "Audit des coûts AWS", "Audit gratuit des coûts AWS, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Accès en lecture seule."],
       ["/engineering/medalydridi/", "Med Ali Dridi, fondateur", "Fondateur de KOYOTEC, ingénieur cloud et DevOps, stratège business IA et cloud : parcours, conférences et profils."],
     ],
     en: [
-      ["/engineering/en/cloud/", "Cloud in Tunisia & France", "AWS consulting, cloud migration in Tunisia and a nearshore AWS team for France, explained plainly."],
-      ["/engineering/en/cloud-costs/aws-cost-audit/", "AWS cost optimization audit", "A 2-week AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access, fixed price."],
+      ["/engineering/en/cloud/", "Cloud in Tunisia & France", "AWS, Azure and Google Cloud: migration, AWS consulting in Tunisia and a nearshore team for France, explained plainly."],
+      ["/engineering/en/managed-services/", "Managed services", "AWS, Azure and GCP cloud, Kubernetes and DevOps, application maintenance, websites, e-commerce, data and BI, security and AI: one page per need."],
+      ["/engineering/en/cloud-costs/aws-cost-audit/", "AWS cost optimization audit", "A free AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access."],
       ["/engineering/en/medalydridi/", "Med Ali Dridi, founder", "Founder of KOYOTEC, cloud & DevOps engineer and AI/cloud business strategist: path, talks and public profiles."],
     ],
   };

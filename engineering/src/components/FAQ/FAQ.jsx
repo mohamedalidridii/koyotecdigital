@@ -11,8 +11,10 @@ import { useLang } from "@/lib/useLang";
 // Questions and answers, all readable at once on the page grid (LIFT anxiety: the objections are answered
 // where people look for them). They used to appear as chat bubbles that typed themselves in on scroll.
 // The FAQPage data is unchanged.
-export default function FAQ({ k = "faq" }) {
-  const c = useLang().t[k];
+// k = dictionary key of the block; block = the block itself, for pages that keep their FAQ with their copy
+export default function FAQ({ k = "faq", block }) {
+  const { t } = useLang();
+  const c = block || t[k];
 
   const schema = {
     "@context": "https://schema.org",

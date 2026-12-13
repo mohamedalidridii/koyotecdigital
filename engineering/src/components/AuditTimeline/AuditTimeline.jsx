@@ -6,7 +6,7 @@ import { useEffect, useRef } from "react";
 
 import { useLang } from "@/lib/useLang";
 
-// What the 2-week audit is, as a picture: three steps on one line, and what you leave with.
+// What the free audit is, as a picture: three steps on one line, and what you leave with.
 // An explanatory graphic (LIFT clarity: it shortens the time to understand the offer). The words are
 // always visible; only the connecting line draws itself once, when the timeline comes into view.
 const LABELS = {

@@ -1,6 +1,6 @@
 # KOYOTEC
 
-> KOYOTEC, AWS cloud, DevOps and AI engineering and digital agency in Tunis: Koyotec Engineering worldwide, custom websites and branding.
+> KOYOTEC, cloud (AWS, Azure, Google Cloud), DevOps and AI engineering and digital agency in Tunis: Koyotec Engineering worldwide, custom websites and branding.
 
 KOYOTEC is an engineering company and digital agency based in Tunis. We design cloud, DevOps and AI systems for companies worldwide, and we build websites and brand identities that bring in real customers.
 
@@ -20,13 +20,14 @@ Full text of the main pages: https://www.koyotec.digital/llms-full.txt
 
 ## Pages (English)
 
-- [KOYOTEC: Cloud, DevOps & AI Engineering | Web Agency Tunis](https://www.koyotec.digital/en/): AWS cloud, DevOps and AI engineering worldwide, starting with a fixed-price 2-week audit. Plus websites from $500, logos, branding. 50+ projects since 2022.
+- [KOYOTEC: Cloud, DevOps & AI Engineering | Web Agency Tunis](https://www.koyotec.digital/en/): AWS, Azure and Google Cloud, DevOps and AI worldwide, starting with a free audit. Plus websites from $500, logos, branding. 50+ projects since 2022.
 - [Websites from $500, Branding & SEO in Tunis](https://www.koyotec.digital/en/services): We build websites from $500, logos, brand identities and SEO from Tunis for clients worldwide. Free, itemised quote within 24 hours.
 - [Free Website Design Quote in Tunis | Contact](https://www.koyotec.digital/en/contact): Request a free quote for a website, logo, SEO or online store in Tunis, Tunisia. Reply within 24 hours. KOYOTEC, Ennasr: +216 52 405 699.
 - [Careers: join KOYOTEC Digital & Engineering in Tunis](https://www.koyotec.digital/en/careers): Spontaneous application to KOYOTEC, Tunis: web development, design, SEO, AI, cloud, DevOps, cybersecurity, data. Full-time, internship, freelance or work-study.
 - [Koyotec Engineering](https://www.koyotec.digital/engineering/en/): Our technical arm designs, ships and secures the systems your business runs on.
-- [Cloud in Tunisia & France](https://www.koyotec.digital/engineering/en/cloud/): AWS consulting, cloud migration in Tunisia and a nearshore AWS team for France, explained plainly.
-- [AWS cost optimization audit](https://www.koyotec.digital/engineering/en/cloud-costs/aws-cost-audit/): A 2-week AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access, fixed price.
+- [Cloud in Tunisia & France](https://www.koyotec.digital/engineering/en/cloud/): AWS, Azure and Google Cloud: migration, AWS consulting in Tunisia and a nearshore team for France, explained plainly.
+- [Managed services](https://www.koyotec.digital/engineering/en/managed-services/): AWS, Azure and GCP cloud, Kubernetes and DevOps, application maintenance, websites, e-commerce, data and BI, security and AI: one page per need.
+- [AWS cost optimization audit](https://www.koyotec.digital/engineering/en/cloud-costs/aws-cost-audit/): A free AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access.
 - [Med Ali Dridi, founder](https://www.koyotec.digital/engineering/en/medalydridi/): Founder of KOYOTEC, cloud & DevOps engineer and AI/cloud business strategist: path, talks and public profiles.
 
 ### Services
@@ -50,13 +51,14 @@ Full text of the main pages: https://www.koyotec.digital/llms-full.txt
 
 ## Pages (français)
 
-- [KOYOTEC : ingénierie cloud, DevOps et IA | Agence web Tunis](https://www.koyotec.digital/): Ingénierie cloud AWS, DevOps et IA dans le monde, avec un audit de 2 semaines à prix fixe. Sites web dès 800 DT, logos, branding. 50+ projets depuis 2022.
+- [KOYOTEC : ingénierie cloud, DevOps et IA | Agence web Tunis](https://www.koyotec.digital/): Cloud (AWS, Azure, Google Cloud), DevOps et IA dans le monde, avec un audit gratuit. Sites web dès 800 DT, logos, branding. 50+ projets depuis 2022.
 - [Site Web dès 800 DT, Branding & SEO à Tunis](https://www.koyotec.digital/services): Nous créons des sites web dès 800 DT, logos, identités visuelles et SEO, depuis Tunis pour des clients partout dans le monde. Devis gratuit sous 24 h.
 - [Devis Site Web Gratuit à Tunis | Contact](https://www.koyotec.digital/contact): Demandez votre devis gratuit pour un site web, un logo, le SEO ou une boutique en ligne à Tunis. Réponse sous 24 h. KOYOTEC, Ennasr : +216 52 405 699.
 - [Carrières : rejoindre KOYOTEC Digital & Engineering à Tunis](https://www.koyotec.digital/carrieres): Candidature spontanée chez KOYOTEC, à Tunis : développement web, design, SEO, IA, cloud, DevOps, cybersécurité, data. CDI, stage, PFE, freelance ou alternance.
 - [Koyotec Engineering](https://www.koyotec.digital/engineering/): Notre pôle technique conçoit, déploie et sécurise les systèmes qui font tourner votre entreprise.
-- [Cloud Tunisie & France](https://www.koyotec.digital/engineering/cloud/): Consultant AWS en Tunisie, migration cloud et équipe AWS nearshore pour la France, expliqués simplement.
-- [Audit des coûts AWS](https://www.koyotec.digital/engineering/cloud-costs/aws-cost-audit/): Audit des coûts AWS en 2 semaines, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Prix fixe.
+- [Cloud Tunisie & France](https://www.koyotec.digital/engineering/cloud/): Cloud AWS, Azure et Google Cloud : migration, consultant AWS en Tunisie et équipe nearshore pour la France, expliqués simplement.
+- [Infogérance](https://www.koyotec.digital/engineering/infogerance/): Cloud AWS, Azure et GCP, Kubernetes et DevOps, applications (TMA), sites web, e-commerce, data et BI, sécurité et IA : une page par besoin.
+- [Audit des coûts AWS](https://www.koyotec.digital/engineering/cloud-costs/aws-cost-audit/): Audit gratuit des coûts AWS, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Accès en lecture seule.
 - [Med Ali Dridi, fondateur](https://www.koyotec.digital/engineering/medalydridi/): Fondateur de KOYOTEC, ingénieur cloud et DevOps, stratège business IA et cloud : parcours, conférences et profils.
 
 ### Services

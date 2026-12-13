@@ -6,7 +6,7 @@ const cloudEn = {
     callout: {
       kicker: "Specialty · Worldwide",
       title: "Cloud is our specialty.",
-      copy: "AWS consulting, migration and nearshore: four pages explaining what we do, in plain words.",
+      copy: "AWS, Azure, Google Cloud, migration and nearshore: four pages explaining what we do, in plain words.",
       cta: "Explore our cloud services",
     },
     common: {
@@ -20,20 +20,20 @@ const cloudEn = {
       relatedTitle: "More cloud pages",
       relatedHeader: ["Cloud", "Read next"],
       processHeader: ["Method", "How we start"],
-      processTitle: "We start with a two-week audit, at a fixed price.",
+      processTitle: "We start with a free audit.",
       processCopy:
         "Before touching anything, we look at what you have. You leave with a clear report that you keep, even if you never work with us afterwards.",
       process: [
         {
-          title: "Week 1 · Where you stand",
+          title: "First · Where you stand",
           copy: "With read-only access, we review your servers, data, security, costs and the way you ship your applications. A few short conversations with your team.",
         },
         {
-          title: "Week 2 · Action plan",
+          title: "Then · Action plan",
           copy: "A report written in plain language: risks, quick wins, possible savings and a 90-day plan, with the effort each action takes.",
         },
         {
-          title: "Then · You decide",
+          title: "Finally · You decide",
           copy: "You run the plan with your own team, or we do it together, as a project or a monthly engagement. No lock-in.",
         },
       ],
@@ -52,7 +52,7 @@ const cloudEn = {
         { route: "/cloud-costs/nat-instance", label: "NAT Gateway vs NAT instance", copy: "We compare NAT Gateway and NAT instance costs by Region." },
         { route: "/devops", label: "Illustrative DevOps cases", copy: "Autoscaling, CI/CD and on-call, with context and architecture." },
       ],
-      partner: "KOYOTEC is a registered AWS Partner.",
+      partner: "KOYOTEC works with AWS, Azure and Google Cloud, and is a registered AWS Partner.",
       founder: {
         header: ["The founder", "Med Ali Dridi"],
         name: "Med Ali Dridi",
@@ -72,7 +72,7 @@ const cloudEn = {
     diagrams: {
       onprem: {
         title: "Servers in your office, or in the cloud",
-        desc: "A simple comparison: a server bought and kept in the office, versus servers rented on demand from AWS.",
+        desc: "A simple comparison: a server bought and kept in the office, versus servers rented on demand from a cloud provider.",
         leftTitle: "In the office",
         left: ["You buy the machine", "You pay even when it sleeps", "One failure stops everything"],
         rightTitle: "In the cloud",
@@ -81,17 +81,17 @@ const cloudEn = {
       },
       data: {
         title: "Where your data lives",
-        desc: "Simplified map: our engineers in Tunis work on your data in the AWS Region you choose, in Europe, the Gulf, Asia or North America.",
+        desc: "Simplified map: our engineers in Tunis work on your data in the cloud Region you choose, in Europe, the Gulf, Asia or North America.",
         you: "Our engineers, in Tunis",
         local: "Local hosting",
         localNote: "if the law keeps data in your country",
         regions: [
-          { name: "Paris", code: "eu-west-3" },
-          { name: "Frankfurt", code: "eu-central-1" },
-          { name: "Bahrain", code: "me-south-1" },
-          { name: "UAE", code: "me-central-1" },
-          { name: "N. Virginia", code: "us-east-1" },
-          { name: "Singapore", code: "ap-southeast-1" },
+          { name: "Paris" },
+          { name: "Frankfurt" },
+          { name: "Bahrain" },
+          { name: "UAE" },
+          { name: "N. Virginia" },
+          { name: "Singapore" },
         ],
       },
       steps: {
@@ -132,15 +132,15 @@ const cloudEn = {
       hub: {
         scene: "globe",
         kicker: "Cloud Tunisia · France · Worldwide",
-        title: "AWS cloud engineering",
-        subtitle: "from Tunis, for clients all over the world",
+        title: "Cloud engineering",
+        subtitle: "AWS, Azure and Google Cloud, for clients all over the world",
         lead: "Koyotec Engineering is a team of cloud engineers based in Tunis. We help companies in Tunisia, France and all over the world set up, move and secure their applications in the cloud, and pay a fair price for it.",
         explain: {
           header: ["01", "Cloud, plainly"],
           title: "The cloud means renting computers instead of buying them.",
           paras: [
             "Think of electricity. You don't own a power plant: you plug in and pay for what you use. The cloud is the same idea, for computers.",
-            "Instead of buying servers and keeping them in a cupboard, you rent the computing power you need from a provider such as AWS (Amazon Web Services, Amazon's cloud). When your business grows, capacity follows. When it slows down, so does the bill.",
+            "Instead of buying servers and keeping them in a cupboard, you rent the computing power you need from a provider such as AWS (Amazon Web Services), Microsoft Azure or Google Cloud. When your business grows, capacity follows. When it slows down, so does the bill.",
           ],
           diagram: "onprem",
         },
@@ -160,8 +160,8 @@ const cloudEn = {
           header: ["03", "Worldwide"],
           title: "Your data stays where your customers are.",
           paras: [
-            "AWS runs data centres in Regions all over the world. We put your data in the Region that fits your customers and your regulator: Paris or Frankfurt for Europe, Bahrain or the UAE for the Gulf, Singapore for Asia, N. Virginia for North America.",
-            "Our engineers work from Tunis with controlled, logged access. Your data does not move to Tunisia. If the law requires data to stay in a country with no AWS Region, Tunisia included, we use a local host or a hybrid setup. Our job is to tell you honestly where to put it, then build it.",
+            "AWS, Azure and Google Cloud run data centres in Regions all over the world. We put your data in the Region that fits your customers and your regulator: Paris or Frankfurt for Europe, a Gulf Region for the Middle East, Singapore for Asia, N. Virginia for North America.",
+            "Our engineers work from Tunis with controlled, logged access. Your data does not move to Tunisia. If the law requires data to stay in a country where those providers have no Region, Tunisia included, we use a local host or a hybrid setup. Our job is to tell you honestly where to put it, then build it.",
             "Day to day, we work with you as a [nearshore DevOps](/nearshore) team: 0 to 1 hour from Europe, 2 to 3 hours from the Gulf, close to your working hours.",
           ],
           diagram: "data",
@@ -174,7 +174,7 @@ const cloudEn = {
         kicker: "AWS consultant in Tunisia · Worldwide",
         title: "AWS consultant",
         subtitle: "cloud engineers, not another agency",
-        lead: "Looking for an AWS consultant in Tunisia? At KOYOTEC you talk directly to the engineers who design your infrastructure. No salespeople, no middlemen.",
+        lead: "Looking for an AWS consultant in Tunisia? At KOYOTEC you talk directly to the engineers who design your infrastructure. No salespeople, no middlemen. On Azure or Google Cloud? We work with those too.",
         terminal: [
           "$ terraform plan",
           "+ aws_vpc.main",
@@ -224,7 +224,7 @@ const cloudEn = {
         kicker: "Cloud migration in Tunisia · Worldwide",
         title: "Cloud migration",
         subtitle: "without stopping your business",
-        lead: "Are your servers ageing, failing or costing too much? We move your applications and data to AWS step by step, while your company keeps running.",
+        lead: "Are your servers ageing, failing or costing too much? We move your applications and data to the cloud (AWS, Azure or Google Cloud) step by step, while your company keeps running.",
         explain: {
           header: ["01", "Migration, plainly"],
           title: "Moving to the cloud is like moving house. Better organised.",
@@ -248,9 +248,9 @@ const cloudEn = {
         },
         market: {
           header: ["03", "Where to migrate"],
-          title: "AWS or a local host: where to migrate?",
+          title: "Public cloud or a local host: where to migrate?",
           paras: [
-            "For most companies, AWS in Paris or Frankfurt offers the best balance of reliability, tooling and speed from Tunis. For data that must stay in Tunisia, a local hosting provider can be the right answer, or a mix of both.",
+            "For most companies, a Paris or Frankfurt Region on AWS, Azure or Google Cloud offers a good balance of reliability, tooling and speed from Tunis. For data that must stay in Tunisia, a local hosting provider can be the right answer, or a mix of both.",
             "We don't sell hosting. So we have no reason to push you towards one provider rather than another: we recommend what suits you, and we run the migration.",
           ],
           diagram: "data",
@@ -264,7 +264,7 @@ const cloudEn = {
         title: "Nearshore AWS cloud consultant",
         subtitle: "from Tunis, on your hours",
         // the first sentence answers the search ("what is an AWS cloud consultant?"), the rest keeps the promise of proximity
-        lead: "An AWS cloud consultant designs, migrates and secures your infrastructure on Amazon Web Services, and keeps its cost under control. We work with companies in France and worldwide like an in-house team: close working hours, your language, the same tools. The difference shows on the invoice, not in the quality.",
+        lead: "An AWS cloud consultant designs, migrates and secures your infrastructure on Amazon Web Services, and keeps its cost under control. We work with companies in France and worldwide like an in-house team: close working hours, your language, the same tools. The difference shows on the invoice, not in the quality. On Azure or Google Cloud? We work with those too.",
         clocks: { paris: "Paris", tunis: "Tunis", note: "Live time" },
         // first screen: the reply time under the buttons, then the proof row (LIFT urgency and anxiety)
         heroTrust: true,
@@ -278,7 +278,7 @@ const cloudEn = {
           paras: [
             "Offshore means working with a team on the other side of the world: time differences, 6 a.m. calls, misunderstandings. Nearshore means working with a team close by, in your time zone and your language.",
             "Tunis is about two hours' flight from Paris, with no time difference in winter and one hour in summer. We work the same hours as you, in French or English, with the same tools as your team.",
-            "Our [nearshore DevOps](/nearshore) offer starts with a fixed-price, two-week audit, so you can judge on evidence.",
+            "Our [nearshore DevOps](/nearshore) offer starts with a free audit, so you can judge on evidence.",
           ],
           diagram: "nearshore",
         },
@@ -321,7 +321,7 @@ const cloudEn = {
             { label: "If the person is away", cells: ["The engagement stops (illness, another client).", "A replacement is possible, not always at the same level.", "Another engineer takes over: everything is written as code and documented."] },
             { label: "Expertise", cells: ["One person, strong in their specialities.", "Broad, but the person who sells is not always the one who delivers.", "A team of cloud and DevOps engineers who design and deliver themselves."] },
             { label: "Hours and language", cells: ["Depends on their location and availability.", "Usually yours.", "0 to 1 hour from Paris, in French or English."] },
-            { label: "Commitment", cells: ["By the day, fixed price or a long assignment.", "Often a framework contract and a minimum term.", "A fixed-price two-week audit, then no commitment."] },
+            { label: "Commitment", cells: ["By the day, fixed price or a long assignment.", "Often a framework contract and a minimum term.", "A free audit, with no commitment."] },
             { label: "What you keep", cells: ["Ask from the start.", "Ask from the start.", "The infrastructure written as code, the documentation and the audit report."] },
           ],
           note: "A freelancer suits a short, well-scoped job. A team protects a critical or long-running project better, because the knowledge doesn't rest on one person.",
@@ -334,7 +334,7 @@ const cloudEn = {
           paras: [
             "An AWS consultant's price depends mostly on experience and on the risk you hand over. To get your bearings, here are the average day rates recorded in Paris for a cloud architect working as a contractor.",
             "The day rate is not the cost of the project: a cheaper day on a slow job, or one where nothing is documented, costs more in the end. That is why we prefer a fixed price.",
-            "Our two-week audit has a fixed price, announced before any work, after a free 30-minute first call.",
+            "Our audit is free: it starts after a 30-minute first call, free too.",
           ],
           market: {
             title: "Average day rate in Paris, excl. VAT",
@@ -353,7 +353,7 @@ const cloudEn = {
           },
           modelsTitle: "How we bill",
           models: [
-            { title: "Two-week audit", copy: "A fixed price, announced before we start. The report is yours." },
+            { title: "Free audit", copy: "To see where you stand. The report is yours." },
             { title: "Project", copy: "A written scope and a fixed price: you know what you pay before you start." },
             { title: "Ongoing support", copy: "A monthly engagement, or a dedicated DevOps engineer embedded in your team." },
           ],
@@ -367,8 +367,8 @@ const cloudEn = {
             { question: "How can I judge their level?", good: "Beyond certifications, ask for a sample deliverable: an audit report, an architecture diagram.", us: "We publish our methods: an AWS cost calculator, sample cases and the detail of the audit, so you can judge on evidence." },
             { question: "What will they see of my systems, and where will my data be?", good: "Insist on access limited to what is needed, logged, and on an AWS Region you choose.", us: "Read-only access, on named accounts with multi-factor authentication, removed at the end of the audit. Your data stays in the Region of your choice, Paris (eu-west-3) for example. We sign an NDA before any access." },
             { question: "What do I get at the end?", good: "Insist on infrastructure described as code, documentation and a report, all yours.", us: "Everything is written as code and documented, and the report is yours: you never depend on us." },
-            { question: "What commitment will I be asked for?", good: "Be wary of a long contract from the start. Begin with a short engagement, to form your own view.", us: "The audit lasts two weeks. Then you decide whether we continue, with no commitment." },
-            { question: "How is the price set?", good: "Prefer a price announced before you start, with a written scope.", us: "The audit price is fixed and announced before we start. After that, work is priced as a fixed project or a monthly engagement." },
+            { question: "What commitment will I be asked for?", good: "Be wary of a long contract from the start. Begin with a short engagement, to form your own view.", us: "The audit is free and commits you to nothing. Then you decide whether we continue." },
+            { question: "How is the price set?", good: "Prefer a price announced before you start, with a written scope.", us: "Nothing to pay for the audit. After that, work is priced as a fixed project or a monthly engagement." },
           ],
         },
         faqKey: "cloudFaqConsultantFr",
@@ -396,13 +396,13 @@ const cloudEn = {
       {
         question: "Is there a French cloud?",
         answer: [
-          "There are French providers, such as OVHcloud. AWS is American but has a Region in France, in Paris, where your data stays in France. We help you choose based on your obligations.",
+          "There are French providers, such as OVHcloud. AWS, Microsoft Azure and Google Cloud are American, but each has a Region in Paris, where your data is hosted in France. We help you choose based on your obligations.",
         ],
       },
       {
-        question: "Do you only work with AWS?",
+        question: "Which clouds do you work with?",
         answer: [
-          "AWS is the cloud we use most, but we also work with Azure and Google Cloud. The principles are the same: we pick the tool for your need.",
+          "AWS, Microsoft Azure and Google Cloud, as well as local hosting providers. The principles are the same: we pick the tool for your need.",
         ],
       },
       {
@@ -427,7 +427,7 @@ const cloudEn = {
       {
         question: "How much does an AWS consultant in Tunisia cost?",
         answer: [
-          "We always start with a two-week audit at a fixed price, agreed before we begin. After that, the project is priced as a fixed fee or a monthly engagement, whichever you prefer.",
+          "We always start with a free audit. After that, the project is priced as a fixed fee or a monthly engagement, whichever you prefer.",
         ],
       },
       {
@@ -458,7 +458,7 @@ const cloudEn = {
       {
         question: "What is a cloud migration?",
         answer: [
-          "Moving your applications, data and servers from your own machines to servers rented in the cloud, such as AWS.",
+          "Moving your applications, data and servers from your own machines to servers rented in the cloud, such as AWS, Azure or Google Cloud.",
         ],
       },
       {
@@ -476,13 +476,13 @@ const cloudEn = {
       {
         question: "How much does a cloud migration cost?",
         answer: [
-          "It depends on the number of applications and how complex they are. After the two-week audit, you get a fixed-fee quote and a month-by-month estimate of your future cloud bill.",
+          "It depends on the number of applications and how complex they are. After the free audit, you get a fixed-fee quote and a month-by-month estimate of your future cloud bill.",
         ],
       },
       {
         question: "Can my data stay in Tunisia?",
         answer: [
-          "AWS has no data centre in Tunisia. If your data must stay in the country, we point you to a local hosting provider or a hybrid setup, and we handle the migration.",
+          "AWS, Azure and Google Cloud have no data centre in Tunisia. If your data must stay in the country, we point you to a local hosting provider or a hybrid setup, and we handle the migration.",
         ],
       },
     ],
@@ -501,7 +501,7 @@ const cloudEn = {
       {
         question: "How much does an AWS consultant cost?",
         answer: [
-          "In Paris, a cloud architect working as a contractor bills on average €580 to €780 excluding VAT per day depending on experience (Hays France 2026 salary study). At KOYOTEC, the two-week audit has a fixed price, announced before any work, after a free 30-minute first call.",
+          "In Paris, a cloud architect working as a contractor bills on average €580 to €780 excluding VAT per day depending on experience (Hays France 2026 salary study). At KOYOTEC, the audit is free; it starts after a 30-minute first call.",
         ],
       },
       {
@@ -531,17 +531,17 @@ const cloudEn = {
       {
         question: "Why an AWS consultant in Tunisia rather than in France?",
         answer: [
-          "For the same level of engineering, the cost is lower than an equivalent consultant in Paris, with the same language and hours. You start with a fixed-price audit to judge on evidence.",
+          "For the same level of engineering, the cost is lower than an equivalent consultant in Paris, with the same language and hours. You start with a free audit to judge on evidence.",
         ],
       },
       {
         question: "Do I have to commit long term?",
         answer: [
-          "No. The two-week audit has a fixed price and the report is yours. Then you decide whether we continue together, as a project or a monthly engagement.",
+          "No. The audit is free and the report is yours. Then you decide whether we continue together, as a project or a monthly engagement.",
         ],
       },
       {
-        question: "What happens after the two-week audit?",
+        question: "What happens after the free audit?",
         answer: [
           "You receive a written report in plain language, with the risks, the quick wins, the possible savings and a 90-day plan. You apply it with your team, or we do it together, as a project or a monthly engagement.",
         ],

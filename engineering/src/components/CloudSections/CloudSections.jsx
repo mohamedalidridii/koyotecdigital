@@ -88,9 +88,10 @@ export function Services({ block }) {
   );
 }
 
-export function Process() {
+// `block` replaces the cloud audit steps on pages that work differently (the managed-services pages)
+export function Process({ block }) {
   const { t } = useLang();
-  const c = t.cloud.common;
+  const c = block || t.cloud.common;
   return (
     <section className={styles.section}>
       <Head header={c.processHeader} />
@@ -315,25 +316,31 @@ export function Founder() {
 }
 
 export function Related({ pageKey }) {
-  const { t, href } = useLang();
+  const { t } = useLang();
   const c = t.cloud.common;
-  const others = CLOUD_PAGES.filter((p) => p.key !== pageKey);
+  const cards = CLOUD_PAGES.filter((p) => p.key !== pageKey).map((p) => {
+    const page = t.cloud.pages[p.key];
+    return { route: p.route, kicker: page.kicker, title: page.title, sub: page.subtitle };
+  });
+  return <RelatedLinks header={c.relatedHeader} title={c.relatedTitle} cards={cards} />;
+}
+
+// a grid of links to sibling pages: cards = [{ route, kicker, title, sub }]
+export function RelatedLinks({ header, title, cards }) {
+  const { href } = useLang();
   return (
     <section className={styles.section}>
-      <Head header={c.relatedHeader} />
+      <Head header={header} />
       <div className={`container ${styles.body}`}>
-        <h2 className={`${styles.h2} ${styles.small}`}>{c.relatedTitle}</h2>
+        <h2 className={`${styles.h2} ${styles.small}`}>{title}</h2>
         <div className={styles.related}>
-          {others.map((p) => {
-            const page = t.cloud.pages[p.key];
-            return (
-              <Link key={p.key} href={href(p.route)} className={styles.relatedCard}>
-                <span className="mono">{page.kicker}</span>
-                <span className={styles.relatedTitle}>{page.title}</span>
-                <span className={styles.relatedSub}>{page.subtitle}</span>
-              </Link>
-            );
-          })}
+          {cards.map((card) => (
+            <Link key={card.route} href={href(card.route)} className={styles.relatedCard}>
+              <span className="mono">{card.kicker}</span>
+              <span className={styles.relatedTitle}>{card.title}</span>
+              <span className={styles.relatedSub}>{card.sub}</span>
+            </Link>
+          ))}
         </div>
       </div>
     </section>

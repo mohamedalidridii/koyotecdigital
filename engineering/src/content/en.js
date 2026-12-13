@@ -5,6 +5,7 @@ import enNatInstance from "./natInstance.en";
 import enDevopsTrends from "./devopsTrends.en";
 import enGpuCosts from "./gpuCosts.en";
 import enCostAudit from "./costAudit.en";
+import enManaged from "./managed.en";
 
 const en = {
   lang: "en",
@@ -21,16 +22,16 @@ const en = {
       studio: "The studio | Koyotec Engineering",
       engagements: "Ways to engage | Koyotec Engineering",
       contact: "Contact | Koyotec Engineering",
-      nearshore: "Nearshore DevOps & Cloud Audit in 2 Weeks | Koyotec",
-      "cloud": "Cloud in Tunisia & France: AWS cloud engineer | Koyotec",
+      nearshore: "Free Nearshore DevOps & Cloud Audit | Koyotec",
+      "cloud": "Cloud in Tunisia & France: AWS, Azure & GCP | Koyotec",
       "cloud/consultant-aws-tunisie": "AWS Consultant in Tunisia · Cloud Engineer | Koyotec",
-      "cloud/migration-cloud-tunisie": "Cloud Migration in Tunisia to AWS | Koyotec",
-      "cloud/consultant-aws-france": "AWS Cloud Consultant France: 2-Week Fixed-Price Audit | KOYOTEC", // 53 chars
+      "cloud/migration-cloud-tunisie": "Cloud Migration in Tunisia: AWS, Azure, GCP | Koyotec",
+      "cloud/consultant-aws-france": "AWS Cloud Consultant France: Free AWS Audit | KOYOTEC",
       medalydridi: "Mohamed Ali Dridi (Med Ali Dridi) · Founder of KOYOTEC", // 54 chars: the name people search, both spellings
       "cloud-costs": "AWS cost scenarios: NAT, cross-AZ, Spot | Koyotec",
       "cloud-costs/nat-instance": "AWS NAT Gateway vs fck-nat Instance: Cost by AWS Region",
       "cloud-costs/kubernetes-gpu": "Kubernetes GPU cost optimization: MIG, time-slicing, DRA",
-      "cloud-costs/aws-cost-audit": "AWS Cost Optimization Audit in 2 Weeks | Koyotec",
+      "cloud-costs/aws-cost-audit": "Free AWS Cost Optimization Audit | Koyotec",
       "devops-trends-2027": "DevOps Trends 2027–2028: 6 Shifts & 2027 Roadmap | Koyotec",
       architecture: "Cloud reference architecture in 3D | Koyotec",
      },
@@ -56,21 +57,21 @@ const en = {
       "cloud-costs/kubernetes-gpu":
         "Cut Kubernetes GPU costs: measure idle GPUs with DCGM, share them with MIG, time-slicing or DRA, scale GPU nodes down. With an idle-cost calculator.",
       "cloud-costs/aws-cost-audit":
-        "A 2-week AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access, fixed price.",
+        "A free AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access.",
       "devops-trends-2027":
         "DevOps trends & 2027 roadmap with sources: Kubernetes GPU costs (DRA), AI agent identity, post-quantum TLS, CEL policies, eBPF & confidential compute.", // 150 chars
       "cloud-costs/nat-instance":
         "AWS NAT Gateway & Regional NAT vs t4g.nano fck-nat instance in dev/staging: verified prices for 5 Regions, worked example, calculator & gotchas.", // 144 chars
       "cloud/consultant-aws-france":
-        "How much does an AWS consultant cost in France? 2026 Paris benchmarks: €580–€780/day excl. VAT. Nearshore AWS support & 2-week fixed-price audit.", // 145 chars
+        "How much does an AWS consultant cost in France? 2026 Paris benchmarks: €580–€780/day excl. VAT. Nearshore AWS support and a free audit.",
       nearshore:
-        "A nearshore DevOps and cloud team in Tunis for companies worldwide: Europe, the Gulf, Asia, Africa. Start with a fixed-price two-week DevOps & Cloud audit.",
+        "A nearshore DevOps and cloud team in Tunis for companies worldwide: Europe, the Gulf, Asia, Africa. Start with a free DevOps & Cloud audit.",
       "cloud":
-        "Cloud in Tunisia, France and worldwide: we design, migrate and secure your AWS infrastructure, explained plainly. A cloud engineering team in Tunis.",
+        "Cloud in Tunisia, France and worldwide: we design, migrate and secure your AWS, Azure or Google Cloud infrastructure, explained plainly.",
       "cloud/consultant-aws-tunisie":
-        "AWS consultant in Tunisia: cloud engineers who design and deliver your infrastructure themselves, for clients all over the world. Fixed-price audit.",
+        "AWS consultant in Tunisia: cloud engineers who design and deliver your infrastructure themselves, for clients all over the world. Free audit.",
       "cloud/migration-cloud-tunisie":
-        "Cloud migration to AWS in Tunisia and worldwide, step by step and without stopping your business: inventory, plan, cutover. Fixed-price audit.",
+        "Cloud migration to AWS, Azure or Google Cloud in Tunisia and worldwide, without stopping your business: inventory, plan, cutover. Free audit.",
       medalydridi:
         "Mohamed Ali Dridi (Med Ali Dridi), founder of KOYOTEC: double engineer, cloud and DevOps, AI/cloud strategist. Path, talks and public profiles.",
     },
@@ -80,8 +81,9 @@ const en = {
   nav: [
     { route: "/", label: "Home" },
     { route: "/cloud", label: "Cloud" },
+    { route: "/infogerance", label: "Managed services" },
     { route: "/cloud-costs", label: "Cloud costs" },
-    { route: "/nearshore", label: "2-week audit" },
+    { route: "/nearshore", label: "Free audit" },
     { route: "/devops", label: "DevOps cases" },
     { route: "/ai", label: "AI cases" },
     { route: "/medalydridi", label: "The founder" },
@@ -135,11 +137,11 @@ const en = {
   home: {
     header: ["AI · Cloud · DevOps · Security · Data", "Tunis, Tunisia"],
     title: "Cloud, DevOps and AI, built to hold.",
-    lede: "An engineering team in Tunis for companies worldwide: a fixed-price two-week audit, then we take it to production with you.",
-    ctaPrimary: "Request the audit",
-    ctaSecondary: "The 2-week audit",
+    lede: "An engineering team in Tunis for companies worldwide: a free audit, then we take it to production with you.",
+    ctaPrimary: "Request the free audit",
+    ctaSecondary: "What the audit covers",
     // facts already published on the site (cloud and founder pages): proof next to the main action
-    proof: ["Registered AWS Partner", "50+ projects delivered since 2022", "Founded by a dual engineer (computing, electromechanics)", "French · English · Arabic"],
+    proof: ["AWS · Azure · Google Cloud", "Registered AWS Partner", "50+ projects delivered since 2022", "Founded by a dual engineer (computing, electromechanics)", "French · English · Arabic"],
     casesHeader: ["What we build", "Case studies"],
     casesTitle: "Concrete systems, from the need to production.",
     aboutHeader: ["Who we are", "The technical arm"],
@@ -219,15 +221,15 @@ const en = {
         "What zonal and Regional NAT Gateways cost in dev and staging accounts vs a t4g.nano fck-nat instance, and when not to switch. Prices for five AWS Regions.",    },
     "cloud-costs/aws-cost-audit": {
       title: "AWS cost optimization audit,",
-      subtitle: "in 2 weeks",
+      subtitle: "free of charge",
       description: "From your own Cost and Usage Report: a prioritised list of savings, with the effort, the risk and the expected monthly amount for each.",
     },
     // the H1 says what the title tag says, search words first; the place goes in the kicker
     nearshore: {
       kicker: "From Tunis · 0–1 h from Europe, 2–3 h from the Gulf",
       title: "Nearshore DevOps & cloud audit,",
-      subtitle: "in 2 weeks",
-      description: "A DevOps and cloud team in Tunis, for companies worldwide. We start with a fixed-price, two-week audit.",
+      subtitle: "free of charge",
+      description: "A DevOps and cloud team in Tunis, for companies worldwide. We start with a free audit.",
     },
     contact: {
       title: "Let’s build",
@@ -251,8 +253,8 @@ const en = {
     pickHint: "Click a block for details.",
     outroKicker: "And yours?",
     outroTitle: "Does your platform look like this?",
-    outroCopy: "In two weeks, we audit every layer of your infrastructure and hand you a prioritised action plan.",
-    ctaAudit: "The 2-week audit",
+    outroCopy: "We audit every layer of your infrastructure for free and hand you a prioritised action plan.",
+    ctaAudit: "The free audit",
     ctaContact: "Let’s talk",
     noGl: "Your browser can’t display 3D: here are the platform’s five layers.",
     layers: [
@@ -330,17 +332,17 @@ const en = {
   },
 
   auditCta: {
-    kicker: "The offer · 2-week audit",
-    title: "A cloud & DevOps audit in two weeks, at a fixed price.",
+    kicker: "The offer · Free audit",
+    title: "A free cloud & DevOps audit, before any commitment.",
     points: [
       "A review of your cloud, CI/CD pipelines, security, costs and monitoring, with read-only access.",
       "A prioritised report: risks, quick wins, estimated savings and a 90-day roadmap.",
       "A walkthrough with your team. The report is yours, with no commitment afterwards.",
-      "Fixed price, agreed before we start: a reply within 24 business hours, then a proposal within 48 business hours of a free 30-minute call.",
+      "Free of charge: a reply within 24 business hours, then a proposal within 48 business hours of a 30-minute call.",
     ],
-    cta: "Request the audit",
+    cta: "Request the free audit",
     wa: "Or message us on WhatsApp",
-    waText: "Hello KOYOTEC Engineering, I would like a quote for the two-week cloud & DevOps audit.",
+    waText: "Hello KOYOTEC Engineering, I would like to book the free cloud & DevOps audit.",
     note: "Reply within 24 business hours · data stays in your cloud Region",
   },
 
@@ -348,10 +350,10 @@ const en = {
     header: ["Nearshore", "From Tunis"],
     statement:
       "A DevOps and cloud team close to your working hours, speaking your language and delivering like an in-house team.",
-    copy: "We support companies worldwide (Europe, the Gulf, Asia, Africa) on their cloud infrastructure, CI/CD pipelines, costs and observability, remotely from Tunis. To start without risk: a fixed-price, two-week audit, and the report is yours to keep.",
+    copy: "We support companies worldwide (Europe, the Gulf, Asia, Africa) on their cloud infrastructure, CI/CD pipelines, costs and observability, remotely from Tunis. To start without risk: a free audit, and the report is yours to keep.",
     stats: [
       { label: "Offset Europe · Gulf", value: "0–3 h" },
-      { label: "Audit length", value: "2 wks" },
+      { label: "DevOps & cloud audit", value: "Free" },
       { label: "Public clouds", value: "03" },
       { label: "Working languages", value: "EN·FR·AR" },
     ],
@@ -359,11 +361,11 @@ const en = {
 
   nearshoreAudit: [
     {
-      title: "Week 1 · Current state",
+      title: "First · Current state",
       copy: "Read-only access, a review of your cloud, CI/CD pipelines, security, costs and monitoring, and short interviews with your team.",
     },
     {
-      title: "Week 2 · Action plan",
+      title: "Then · Action plan",
       copy: "A prioritised report: risks, quick wins, estimated cloud savings and a 90-day roadmap, with the effort for each action.",
     },
     {
@@ -387,7 +389,7 @@ const en = {
     intro: "The audit is the first step. Then you choose how we work together, and the start date is agreed with you in the proposal.",
     modelsTitle: "Ways to work together",
     embedded: "Or a dedicated DevOps engineer embedded in your team, in your tools and meetings: Slack or Teams, Jira, GitHub or GitLab.",
-    costLink: "Only need a smaller AWS bill? See our [AWS cost optimization audit](/cloud-costs/aws-cost-audit).",
+    costLink: "Only need a smaller cloud bill? On AWS, see our [AWS cost optimization audit](/cloud-costs/aws-cost-audit); on Azure or Google Cloud, write to us.",
     hoursTitle: "Close to your working hours",
     hoursCopy: "0 to 1 hour from Europe, 2 to 3 hours from the Gulf: your meetings and releases happen during your office hours.",
     dataTitle: "Your data stays in your Region",
@@ -412,14 +414,14 @@ const en = {
       {
         question: "What does the cloud cost audit deliver?",
         answer: [
-          "A review of your AWS account over two weeks: network (NAT, endpoints, cross-zone traffic), compute (sizing, Spot, Savings Plans), storage and databases.",
+          "A free review of your AWS account: network (NAT, endpoints, cross-zone traffic), compute (sizing, Spot, Savings Plans), storage and databases.",
           "You receive a prioritised list of savings with the effort, the risk and the expected monthly amount for each.",
         ],
       },
       {
         question: "Do you also work on Azure and Google Cloud?",
         answer: [
-          "Yes. The same kinds of defaults exist there (NAT, egress, zone traffic, idle capacity); the scenarios on this page use AWS because most of our clients run on it.",
+          "Yes. The same kinds of defaults exist there (NAT, egress, zone traffic, idle capacity); the scenarios on this page use AWS public prices as the example.",
         ],
       },
       {
@@ -466,7 +468,7 @@ const en = {
       {
         question: "How much does the audit cost?",
         answer: [
-          "A fixed price, agreed before we start, based on the size of your environment: number of cloud accounts, services and pipelines.",
+          "Nothing: the audit is free.",
           "After a free 30-minute call, you receive a proposal within 48 business hours.",
         ],
       },
@@ -716,7 +718,7 @@ const en = {
           ["Easier compliance", "ISO 27001, GDPR, Tunisian data law"],
         ],
         stack: ["OWASP ZAP", "Nmap", "Burp Suite", "Wazuh", "CrowdSec", "MFA"],
-        timeline: "Audit in 2 to 3 weeks, then monthly follow-up",
+        timeline: "Free audit, then monthly follow-up",
         visual: {
           found: "Flaws found",
           report: [["Critical", 2], ["High", 4], ["Medium", 6]],
@@ -2033,16 +2035,17 @@ const en = {
 
   engagements: [
     {
-      title: "Audit",
-      copy: "Two to three weeks to assess your infrastructure, security or data, ending with a prioritised action plan.",
+      title: "Free audit",
+      copy: "An assessment of your infrastructure, security or data, ending with a prioritised action plan.",
     },
     {
       title: "Project",
       copy: "A clear scope, timeline and deliverables: a migration, a platform, an AI assistant or a data warehouse.",
     },
     {
-      title: "Run",
+      title: "Managed services",
       copy: "Monthly support: monitoring, maintenance, security updates and improvements, with a dedicated contact.",
+      link: { route: "/infogerance", label: "See our managed services" },
     },
   ],
 
@@ -2071,14 +2074,14 @@ const en = {
     formNote: "2-minute form",
     kicker: "Project form",
     title: "Tell us about your project",
-    copy: "A few lines are enough: your context, what blocks you, your deadline. We reply within 24 business hours with precise questions, then a fixed-price proposal.",
+    copy: "A few lines are enough: your context, what blocks you, your deadline. We reply within 24 business hours with precise questions, then a proposal. The audit is free.",
     name: "Name",
     company: "Company",
     email: "Work email",
     need: "Your need",
     needPlaceholder: "Choose a topic",
     needs: [
-      "DevOps & cloud audit (2 weeks)",
+      "Free DevOps & cloud audit",
       "Industrial data / OEE / SCADA",
       "Energy monitoring",
       "Predictive maintenance",
@@ -2089,6 +2092,7 @@ const en = {
       "Security audit",
       "Data / BI",
       "GPU & Kubernetes cost review",
+      "Managed services / maintenance",
       "Other",
     ],
     message: "Message",
@@ -2126,7 +2130,7 @@ const en = {
       {
         question: "How do you price an engagement?",
         answer: [
-          "After a free first call, we propose a scope and a fixed price for audits and projects.",
+          "Audits are free. For projects, after a free first call, we propose a scope and a fixed price.",
           "Ongoing support (run) is billed monthly, with a set number of hours.",
         ],
       },
@@ -2149,7 +2153,7 @@ const en = {
         answer: [
           "Yes. When we handle personal data on your behalf, we sign a data processing agreement (Article 28 GDPR) before work starts.",
           "We are based in Tunisia, outside the EU, so any access from our team is covered by the European Commission's Standard Contractual Clauses.",
-          "Production data can stay in EU hosting (for example AWS Paris or Frankfurt) or on your own servers: we deploy where your compliance requires.",
+          "Production data can stay in EU hosting (for example a Paris or Frankfurt Region on AWS, Azure or Google Cloud) or on your own servers: we deploy where your compliance requires.",
         ],
       },
       {
@@ -2172,6 +2176,7 @@ const en = {
   ...enDevopsTrends,
   ...enGpuCosts,
   ...enCostAudit,
+  ...enManaged,
 };
 
 export default en;

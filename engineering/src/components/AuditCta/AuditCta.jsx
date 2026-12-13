@@ -9,7 +9,7 @@ import Button from "@/components/Button";
 import { useLang } from "@/lib/useLang";
 import { CONTACT } from "@/content/shared";
 
-// the 2-week audit offer: what you get + one primary action (the project form, topic pre-selected)
+// the free audit offer: what you get + one primary action (the project form, topic pre-selected)
 // place: where it sits on the page, sent with the click events
 export default function AuditCta({ place = "nearshore", compact = false }) {
   const { t, href } = useLang();

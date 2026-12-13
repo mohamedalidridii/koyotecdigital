@@ -33,8 +33,8 @@ export function meta(lang, page, opts = {}) {
   };
 }
 
-// metadata for pages whose title comes from the content (the AI case studies)
-export function metaFor(lang, route, title, rawDescription) {
+// metadata for pages whose title comes from the content (the AI case studies, the managed-services pages)
+export function metaFor(lang, route, title, rawDescription, type = "article") {
   const description = clip(rawDescription);
   return {
     title,
@@ -50,7 +50,7 @@ export function metaFor(lang, route, title, rawDescription) {
       siteName: "Koyotec Engineering",
       locale: lang === "en" ? "en_US" : "fr_FR",
       images: ["https://www.koyotec.digital/og/koyotec.jpg"],
-      type: "article",
+      type,
     },
   };
 }

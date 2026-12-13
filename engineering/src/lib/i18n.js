@@ -1,5 +1,6 @@
 import fr from "@/content/fr";
 import en from "@/content/en";
+import { MANAGED_BASE, MANAGED_BASE_EN, MANAGED_PAGES } from "@/lib/managedPages";
 
 export const DICTS = { fr, en };
 
@@ -8,12 +9,14 @@ export const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 export const asset = (path) => `${BASE}${path}`;
 
 // A route is always written with its French path ("/cloud/consultant-aws-france"): the code keys pages, menus and
-// hreflang pairs on it. These three pages have an English URL of their own, so English visitors and English search
+// hreflang pairs on it. These pages have an English URL of their own, so English visitors and English search
 // results never see a French slug (11 Dec 2026). The old English URLs 301 to the new ones (vercel.json).
 export const EN_SLUGS = {
   "/cloud/consultant-aws-france": "/cloud/aws-consultant-france",
   "/cloud/consultant-aws-tunisie": "/cloud/aws-consultant-tunisia",
   "/cloud/migration-cloud-tunisie": "/cloud/cloud-migration-tunisia",
+  [MANAGED_BASE]: MANAGED_BASE_EN,
+  ...Object.fromEntries(MANAGED_PAGES.map((p) => [`${MANAGED_BASE}/${p.slug}`, `${MANAGED_BASE_EN}/${p.en}`])),
 };
 const FR_SLUGS = Object.fromEntries(Object.entries(EN_SLUGS).map(([fr, en]) => [en, fr]));
 

@@ -1,19 +1,19 @@
 # KOYOTEC: full text
 
-> KOYOTEC, AWS cloud, DevOps and AI engineering and digital agency in Tunis: Koyotec Engineering worldwide, custom websites and branding.
+> KOYOTEC, cloud (AWS, Azure, Google Cloud), DevOps and AI engineering and digital agency in Tunis: Koyotec Engineering worldwide, custom websites and branding.
 
 ## KOYOTEC : ingénierie cloud, DevOps et IA | Agence web Tunis
 URL: https://www.koyotec.digital/
 
 KOYOTEC est une société d'ingénierie et une agence digitale basée à Tunis. Nous concevons des systèmes cloud, DevOps et IA pour des entreprises du monde entier, et nous créons des sites web et des identités visuelles qui attirent de vrais clients.
 
-Côté ingénierie, nous commençons par un audit de deux semaines à prix fixe : un état des lieux en accès lecture seule, puis un rapport écrit avec les risques, les gains rapides, les économies possibles et un plan sur 90 jours. Le rapport vous appartient, même si vous ne travaillez pas avec nous ensuite.
+Côté ingénierie, nous commençons par un audit gratuit : un état des lieux en accès lecture seule, puis un rapport écrit avec les risques, les gains rapides, les économies possibles et un plan sur 90 jours. Le rapport vous appartient, même si vous ne travaillez pas avec nous ensuite.
 
 Côté digital, nous prenons en charge l'ensemble du projet : logo, charte graphique, design de l'interface, développement et mise en ligne, avec des sites pensés pour Google dès le départ.
 
 Notre équipe travaille depuis Ennasr, à Tunis, avec des entreprises tunisiennes et internationales, en français, en arabe et en anglais.
 
-- Audit à prix fixe: Deux semaines, un prix annoncé avant tout travail et un rapport que vous gardez.
+- Audit gratuit: Sans engagement, avec un rapport écrit que vous gardez.
 - Votre équipe reste autonome: Tout est documenté. Vous ne dépendez jamais de nous, et rien ne vous engage au-delà de l'audit.
 - Un seul interlocuteur: Cloud, DevOps, IA, design, développement et mise en ligne : nous prenons tout en charge.
 
@@ -25,7 +25,7 @@ Notre équipe travaille depuis Ennasr, à Tunis, avec des entreprises tunisienne
 - Startups accompagnées: 38
 - Langues: Français, arabe, anglais
 - Ingénierie: IA, cloud, DevOps, IoT industriel
-- Audit cloud et DevOps: 2 semaines, prix fixe
+- Audit cloud et DevOps: Gratuit
 - Sites web: À partir de 800 DT
 
 ### Comment choisir une agence web
@@ -44,10 +44,10 @@ Comparez plusieurs agences sur ces critères. Pour préparer votre budget, lisez
 ### Questions fréquentes
 
 **Que fait Koyotec Engineering ?**
-C'est le pôle technique de KOYOTEC : cloud AWS, DevOps, IA, cybersécurité et data. Nous concevons, déployons et sécurisons les systèmes qui font tourner votre entreprise, et nous commençons par un audit de deux semaines à prix fixe.
+C'est le pôle technique de KOYOTEC : cloud (AWS, Azure, Google Cloud), DevOps, IA, cybersécurité et data. Nous concevons, déployons et sécurisons les systèmes qui font tourner votre entreprise, et nous commençons par un audit gratuit.
 
-**Que contient l'audit de deux semaines ?**
-La première semaine, en accès lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité et des coûts. La seconde, vous recevez un rapport écrit en langage simple : les risques, les gains rapides, les économies possibles et un plan sur 90 jours. Le prix est fixe et annoncé avant tout travail, après un premier appel gratuit de 30 minutes, et le rapport vous appartient.
+**Que contient l'audit gratuit ?**
+En accès lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité et des coûts. Vous recevez ensuite un rapport écrit en langage simple : les risques, les gains rapides, les économies possibles et un plan sur 90 jours. L'audit est gratuit, après un premier appel de 30 minutes, et le rapport vous appartient.
 
 **Travaillez-vous avec des entreprises hors de Tunisie ?**
 Oui. Nous avons travaillé avec des clients au Canada, en France et en Allemagne, en plus de la Tunisie. Nos ingénieurs travaillent depuis Tunis, avec 0 à 1 heure de décalage avec l'Europe et 2 ou 3 heures avec le Golfe, en français, en anglais et en arabe.
@@ -110,7 +110,7 @@ Après un premier échange, nous vous envoyons un devis détaillé et gratuit, l
 
 ### Après la mise en ligne
 
-Un site vit. Nous restons disponibles après le lancement pour les mises à jour, les nouvelles pages, la sécurité et le suivi des performances. Nous pouvons aussi vous accompagner sur le référencement dans la durée : analyse des positions, nouveaux contenus et amélioration continue des pages qui convertissent.
+Un site vit. Nous restons disponibles après le lancement pour les mises à jour, les nouvelles pages, la sécurité et le suivi des performances. Nous pouvons aussi vous accompagner sur le référencement dans la durée : analyse des positions, nouveaux contenus et amélioration continue des pages qui convertissent. La maintenance technique mensuelle est détaillée sur notre page [infogérance et maintenance de site web](/engineering/infogerance/site-web/).
 
 ### Questions fréquentes sur la création de site web
 
@@ -300,7 +300,7 @@ Après un premier échange, nous vous envoyons un devis gratuit et détaillé. P
 
 ### Après le lancement
 
-Nous restons à vos côtés après la mise en ligne : mises à jour, sécurité, nouvelles fonctionnalités, et suivi des ventes et du référencement pour améliorer les pages qui convertissent le mieux.
+Nous restons à vos côtés après la mise en ligne : mises à jour, sécurité, nouvelles fonctionnalités, et suivi des ventes et du référencement pour améliorer les pages qui convertissent le mieux. La maintenance technique mensuelle est détaillée sur notre page [infogérance e-commerce](/engineering/infogerance/e-commerce/).
 
 ### Questions fréquentes sur la création de boutique en ligne
 
@@ -658,13 +658,13 @@ URL: https://www.koyotec.digital/en/
 
 KOYOTEC is an engineering company and digital agency based in Tunis. We design cloud, DevOps and AI systems for companies worldwide, and we build websites and brand identities that bring in real customers.
 
-On the engineering side, we start with a two-week audit at a fixed price: a read-only review of where you stand, then a written report with the risks, quick wins, possible savings and a 90-day plan. The report is yours to keep, even if you never work with us afterwards.
+On the engineering side, we start with a free audit: a read-only review of where you stand, then a written report with the risks, quick wins, possible savings and a 90-day plan. The report is yours to keep, even if you never work with us afterwards.
 
 On the digital side, we handle the whole project: logo, brand guidelines, interface design, development and launch, with sites built for Google from day one.
 
 Our team works from Ennasr, Tunis, with Tunisian and international companies, in French, Arabic and English.
 
-- Fixed-price audit: Two weeks, a price announced before any work and a report you keep.
+- Free audit: No commitment, with a written report you keep.
 - Your team stays autonomous: Everything is documented. You never depend on us, and nothing binds you beyond the audit.
 - One point of contact: Cloud, DevOps, AI, design, development and launch: we take care of everything.
 
@@ -676,7 +676,7 @@ Our team works from Ennasr, Tunis, with Tunisian and international companies, in
 - Startups supported: 38
 - Languages: French, Arabic, English
 - Engineering: AI, cloud, DevOps, industrial IoT
-- Cloud & DevOps audit: 2 weeks, fixed price
+- Cloud & DevOps audit: Free
 - Websites: From $500
 
 ### How to choose a web agency
@@ -695,10 +695,10 @@ Compare several agencies on these criteria. To plan your budget, read our [websi
 ### Frequently asked questions
 
 **What does Koyotec Engineering do?**
-It is KOYOTEC's technical arm: AWS cloud, DevOps, AI, cybersecurity and data. We design, deploy and secure the systems your business runs on, and we start with a two-week audit at a fixed price.
+It is KOYOTEC's technical arm: cloud (AWS, Azure, Google Cloud), DevOps, AI, cybersecurity and data. We design, deploy and secure the systems your business runs on, and we start with a free audit.
 
-**What does the two-week audit include?**
-In week 1, with read-only access, we review your servers, data, security and costs. In week 2, you receive a report written in plain language: the risks, quick wins, possible savings and a 90-day plan. The price is fixed and announced before any work, after a free 30-minute first call, and the report is yours to keep.
+**What does the free audit include?**
+With read-only access, we review your servers, data, security and costs. You then receive a report written in plain language: the risks, quick wins, possible savings and a 90-day plan. The audit is free, after a 30-minute first call, and the report is yours to keep.
 
 **Do you work with companies outside Tunisia?**
 Yes. We have worked with clients in Canada, France and Germany, as well as in Tunisia. Our engineers work from Tunis, 0 to 1 hour from Europe and 2 to 3 hours from the Gulf, in French, English and Arabic.
@@ -761,7 +761,7 @@ After a first conversation, we send you a free, itemised quote so you know exact
 
 ### After launch
 
-A website keeps evolving. We stay available after launch for updates, new pages, security and performance monitoring. We can also support your SEO over time: ranking analysis, new content and continuous improvement of the pages that convert.
+A website keeps evolving. We stay available after launch for updates, new pages, security and performance monitoring. We can also support your SEO over time: ranking analysis, new content and continuous improvement of the pages that convert. Monthly technical maintenance is described on our [website maintenance](/engineering/en/managed-services/website/) page.
 
 ### Website design FAQ
 
@@ -951,7 +951,7 @@ After a first conversation, we send you a free, detailed quote. To plan your bud
 
 ### After launch
 
-We stay with you after launch: updates, security, new features, and tracking of sales and search performance to improve the pages that convert best.
+We stay with you after launch: updates, security, new features, and tracking of sales and search performance to improve the pages that convert best. Monthly technical maintenance is described on our [e-commerce maintenance](/engineering/en/managed-services/ecommerce/) page.
 
 ### Online store FAQ
 

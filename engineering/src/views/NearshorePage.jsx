@@ -15,7 +15,7 @@ import { CONTACT } from "@/content/shared";
 
 const ROUTE = "/nearshore";
 
-// The 2-week audit offer (the money page): value, action, reassurance, proof and the plain facts in the first
+// The free audit offer (the money page): value, action, reassurance, proof and the plain facts in the first
 // screen, the steps as a timeline beside it, then the spec sheet and the steps in full (the offer), then the team
 // side of nearshore DevOps (engagement models, shared hours, data), FAQ and contact.
 export default function NearshorePage({ lang }) {

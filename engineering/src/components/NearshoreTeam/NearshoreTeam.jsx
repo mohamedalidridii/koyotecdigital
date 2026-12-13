@@ -32,7 +32,7 @@ export default function NearshoreTeam() {
       <div className={`container ${styles.modelsHead}`}>
         <h3 className={styles.h3}>{c.modelsTitle}</h3>
       </div>
-      {/* Project and Run only: the audit card of /engagements gives another length than this page's 2-week audit */}
+      {/* Project and Run only: this page presents its own audit above */}
       <FocusAreas items="engagements" from={1} />
       <div className={`container ${styles.after}`}>
         <p className={styles.para}>{c.embedded}</p>

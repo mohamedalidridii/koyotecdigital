@@ -8,7 +8,7 @@ const cloudFr = {
     callout: {
       kicker: "Spécialité · Monde",
       title: "Le cloud est notre spécialité.",
-      copy: "Conseil AWS, migration et nearshore : quatre pages pour comprendre ce que nous faisons, expliqué simplement.",
+      copy: "AWS, Azure, Google Cloud, migration et nearshore : quatre pages pour comprendre ce que nous faisons, expliqué simplement.",
       cta: "Découvrir notre offre cloud",
     },
     common: {
@@ -22,20 +22,20 @@ const cloudFr = {
       relatedTitle: "Les autres pages cloud",
       relatedHeader: ["Cloud", "À lire aussi"],
       processHeader: ["Méthode", "Comment on démarre"],
-      processTitle: "On commence par un audit de deux semaines, à prix fixe.",
+      processTitle: "On commence par un audit gratuit.",
       processCopy:
         "Avant de toucher à quoi que ce soit, nous regardons ce que vous avez. Vous repartez avec un rapport clair, que vous gardez, même si vous ne travaillez pas avec nous ensuite.",
       process: [
         {
-          title: "Semaine 1 · État des lieux",
+          title: "D'abord · État des lieux",
           copy: "Avec un accès en lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité, des coûts et de la façon dont vous mettez vos applications en ligne. Quelques échanges courts avec votre équipe.",
         },
         {
-          title: "Semaine 2 · Plan d'action",
+          title: "Puis · Plan d'action",
           copy: "Un rapport écrit en langage simple : les risques, les gains rapides, les économies possibles et un plan sur 90 jours, avec l'effort de chaque action.",
         },
         {
-          title: "Ensuite · Vous choisissez",
+          title: "Enfin · Vous choisissez",
           copy: "Vous appliquez le plan avec votre équipe, ou nous le faisons ensemble, en projet ou en accompagnement mensuel. Sans engagement.",
         },
       ],
@@ -54,7 +54,7 @@ const cloudFr = {
         { route: "/cloud-costs/nat-instance", label: "NAT Gateway ou instance NAT", copy: "Nous comparons les coûts NAT Gateway et instance NAT par Région." },
         { route: "/devops", label: "Cas DevOps illustratifs", copy: "Autoscaling, CI/CD et astreinte, avec contexte et architecture." },
       ],
-      partner: "KOYOTEC est partenaire AWS enregistré.",
+      partner: "KOYOTEC travaille avec AWS, Azure et Google Cloud, et est partenaire AWS enregistré.",
       founder: {
         header: ["Le fondateur", "Med Ali Dridi"],
         name: "Med Ali Dridi",
@@ -74,7 +74,7 @@ const cloudFr = {
     diagrams: {
       onprem: {
         title: "Vos serveurs au bureau, ou dans le cloud",
-        desc: "Comparaison simple : un serveur acheté et gardé au bureau, contre des serveurs loués à la demande chez AWS.",
+        desc: "Comparaison simple : un serveur acheté et gardé au bureau, contre des serveurs loués à la demande chez un fournisseur cloud.",
         leftTitle: "Au bureau",
         left: ["Vous achetez la machine", "Vous payez même quand elle dort", "Une panne, et tout s'arrête"],
         rightTitle: "Dans le cloud",
@@ -83,17 +83,17 @@ const cloudFr = {
       },
       data: {
         title: "Où vivent vos données",
-        desc: "Carte simplifiée : nos ingénieurs à Tunis travaillent sur vos données dans la région AWS de votre choix, en Europe, dans le Golfe, en Asie ou en Amérique du Nord.",
+        desc: "Carte simplifiée : nos ingénieurs à Tunis travaillent sur vos données dans la région cloud de votre choix, en Europe, dans le Golfe, en Asie ou en Amérique du Nord.",
         you: "Nos ingénieurs, à Tunis",
         local: "Hébergement local",
         localNote: "si la loi garde les données dans votre pays",
         regions: [
-          { name: "Paris", code: "eu-west-3" },
-          { name: "Francfort", code: "eu-central-1" },
-          { name: "Bahreïn", code: "me-south-1" },
-          { name: "Émirats", code: "me-central-1" },
-          { name: "Virginie du Nord", code: "us-east-1" },
-          { name: "Singapour", code: "ap-southeast-1" },
+          { name: "Paris" },
+          { name: "Francfort" },
+          { name: "Bahreïn" },
+          { name: "Émirats" },
+          { name: "Virginie du Nord" },
+          { name: "Singapour" },
         ],
       },
       steps: {
@@ -134,15 +134,15 @@ const cloudFr = {
       hub: {
         scene: "globe",
         kicker: "Cloud Tunisie · France · Monde",
-        title: "Ingénierie cloud AWS",
-        subtitle: "depuis Tunis, pour des clients partout dans le monde",
+        title: "Ingénierie cloud",
+        subtitle: "AWS, Azure et Google Cloud, pour des clients partout dans le monde",
         lead: "Koyotec Engineering est une équipe d'ingénieurs cloud basée à Tunis. Nous aidons les entreprises en Tunisie, en France et partout dans le monde à installer, déplacer et sécuriser leurs applications dans le cloud, et à payer le juste prix.",
         explain: {
           header: ["01", "Le cloud, simplement"],
           title: "Le cloud, c'est louer des ordinateurs au lieu de les acheter.",
           paras: [
             "Pensez à l'électricité. Vous n'avez pas de centrale chez vous : vous branchez une prise et vous payez ce que vous consommez. Le cloud, c'est la même idée pour les ordinateurs.",
-            "Au lieu d'acheter des serveurs et de les garder dans un placard, vous louez la puissance dont vous avez besoin chez un fournisseur comme AWS (Amazon Web Services, le cloud d'Amazon). Quand votre activité grandit, la capacité suit. Quand elle baisse, la facture baisse.",
+            "Au lieu d'acheter des serveurs et de les garder dans un placard, vous louez la puissance dont vous avez besoin chez un fournisseur comme AWS (Amazon Web Services), Microsoft Azure ou Google Cloud. Quand votre activité grandit, la capacité suit. Quand elle baisse, la facture baisse.",
           ],
           diagram: "onprem",
         },
@@ -162,8 +162,8 @@ const cloudFr = {
           header: ["03", "Partout dans le monde"],
           title: "Vos données restent là où sont vos clients.",
           paras: [
-            "AWS exploite des centres de données dans des régions partout dans le monde. Nous plaçons vos données dans la région qui convient à vos clients et à votre régulateur : Paris ou Francfort pour l'Europe, Bahreïn ou les Émirats pour le Golfe, Singapour pour l'Asie, la Virginie du Nord pour l'Amérique du Nord.",
-            "Nos ingénieurs travaillent depuis Tunis avec des accès contrôlés et tracés. Vos données ne partent pas en Tunisie. Si la loi impose de garder les données dans un pays sans région AWS, la Tunisie comprise, nous utilisons un hébergeur local ou une solution hybride. Notre rôle est de vous dire honnêtement où les mettre, puis de construire l'ensemble.",
+            "AWS, Azure et Google Cloud exploitent des centres de données dans des régions partout dans le monde. Nous plaçons vos données dans la région qui convient à vos clients et à votre régulateur : Paris ou Francfort pour l'Europe, une région du Golfe pour le Moyen-Orient, Singapour pour l'Asie, la Virginie du Nord pour l'Amérique du Nord.",
+            "Nos ingénieurs travaillent depuis Tunis avec des accès contrôlés et tracés. Vos données ne partent pas en Tunisie. Si la loi impose de garder les données dans un pays où ces fournisseurs n'ont pas de région, la Tunisie comprise, nous utilisons un hébergeur local ou une solution hybride. Notre rôle est de vous dire honnêtement où les mettre, puis de construire l'ensemble.",
             "Au quotidien, nous travaillons avec vous en équipe [DevOps nearshore](/nearshore) : de 0 à 1 heure de décalage avec l'Europe, de 2 à 3 heures avec le Golfe, au plus près de vos horaires.",
           ],
           diagram: "data",
@@ -176,7 +176,7 @@ const cloudFr = {
         kicker: "Consultant AWS en Tunisie · Monde",
         title: "Consultant AWS",
         subtitle: "des ingénieurs cloud, pas une ESN de plus",
-        lead: "Vous cherchez un consultant AWS en Tunisie ? Chez KOYOTEC, vous parlez directement aux ingénieurs qui conçoivent votre infrastructure. Pas de commercial, pas d'intermédiaire.",
+        lead: "Vous cherchez un consultant AWS en Tunisie ? Chez KOYOTEC, vous parlez directement aux ingénieurs qui conçoivent votre infrastructure. Pas de commercial, pas d'intermédiaire. Vous êtes sur Azure ou Google Cloud ? Nous y travaillons aussi.",
         terminal: [
           "$ terraform plan",
           "+ aws_vpc.main",
@@ -226,7 +226,7 @@ const cloudFr = {
         kicker: "Migration cloud en Tunisie · Monde",
         title: "Migration cloud",
         subtitle: "sans arrêter votre activité",
-        lead: "Vos serveurs vieillissent, tombent en panne ou coûtent trop cher ? Nous déplaçons vos applications et vos données vers le cloud AWS, étape par étape, pendant que votre entreprise continue de tourner.",
+        lead: "Vos serveurs vieillissent, tombent en panne ou coûtent trop cher ? Nous déplaçons vos applications et vos données vers le cloud (AWS, Azure ou Google Cloud), étape par étape, pendant que votre entreprise continue de tourner.",
         explain: {
           header: ["01", "La migration, simplement"],
           title: "Migrer vers le cloud, c'est déménager. En mieux organisé.",
@@ -250,9 +250,9 @@ const cloudFr = {
         },
         market: {
           header: ["03", "Où migrer"],
-          title: "AWS ou hébergeur local : où migrer ?",
+          title: "Cloud public ou hébergeur local : où migrer ?",
           paras: [
-            "Pour la plupart des entreprises, AWS à Paris ou à Francfort offre le meilleur équilibre : fiabilité, outils et rapidité depuis Tunis. Pour des données qui doivent rester sur le territoire tunisien, un hébergeur local peut être la bonne réponse, ou un mélange des deux.",
+            "Pour la plupart des entreprises, une région de Paris ou de Francfort chez AWS, Azure ou Google Cloud offre un bon équilibre : fiabilité, outils et rapidité depuis Tunis. Pour des données qui doivent rester sur le territoire tunisien, un hébergeur local peut être la bonne réponse, ou un mélange des deux.",
             "Nous ne vendons pas d'hébergement. Nous n'avons donc aucun intérêt à vous pousser vers un fournisseur plutôt qu'un autre : nous vous recommandons ce qui vous convient, et nous faisons la migration.",
           ],
           diagram: "data",
@@ -266,7 +266,7 @@ const cloudFr = {
         title: "Consultant cloud AWS nearshore",
         subtitle: "depuis Tunis, à votre heure",
         // la première phrase répond à la recherche (« qu'est-ce qu'un consultant cloud AWS ? »), la suite garde la promesse de proximité
-        lead: "Un consultant cloud AWS conçoit, déplace, sécurise et optimise votre infrastructure sur Amazon Web Services. Nous travaillons avec des entreprises en France et partout dans le monde comme une équipe interne : horaires proches, même langue, mêmes outils. La différence se voit sur la facture, pas sur la qualité.",
+        lead: "Un consultant cloud AWS conçoit, déplace, sécurise et optimise votre infrastructure sur Amazon Web Services. Nous travaillons avec des entreprises en France et partout dans le monde comme une équipe interne : horaires proches, même langue, mêmes outils. La différence se voit sur la facture, pas sur la qualité. Vous êtes sur Azure ou Google Cloud ? Nous y travaillons aussi.",
         clocks: { paris: "Paris", tunis: "Tunis", note: "Heure en direct" },
         // premier écran : le délai de réponse sous les boutons, puis la ligne de preuves (LIFT urgence et anxiété)
         heroTrust: true,
@@ -280,7 +280,7 @@ const cloudFr = {
           paras: [
             "Offshore, c'est travailler avec une équipe à l'autre bout du monde : décalage horaire, réunions à 6 heures du matin, malentendus. Nearshore, c'est travailler avec une équipe proche, dans votre fuseau horaire et votre langue.",
             "Tunis est à environ deux heures d'avion de Paris, avec 0 heure de décalage en hiver et 1 heure en été. Nous travaillons aux mêmes heures que vous, en français, avec les mêmes outils que votre équipe.",
-            "Notre offre [DevOps nearshore](/nearshore) commence par un audit de deux semaines à prix fixe, pour juger sur pièces.",
+            "Notre offre [DevOps nearshore](/nearshore) commence par un audit gratuit, pour juger sur pièces.",
           ],
           diagram: "nearshore",
         },
@@ -323,12 +323,12 @@ const cloudFr = {
             { label: "Si la personne est absente", cells: ["La mission s'arrête (maladie, autre client).", "Un remplaçant est possible, pas toujours du même niveau.", "Un autre ingénieur reprend : tout est écrit en code et documenté."] },
             { label: "Expertise", cells: ["Une personne, forte sur ses spécialités.", "Large, mais celui qui vend n'est pas toujours celui qui réalise.", "Une équipe d'ingénieurs cloud et DevOps, qui conçoivent et livrent eux-mêmes."] },
             { label: "Horaires et langue", cells: ["Selon sa localisation et sa disponibilité.", "Les vôtres, en général.", "0 à 1 h de décalage avec Paris, en français."] },
-            { label: "Engagement", cells: ["Au jour, au forfait ou en mission longue.", "Souvent un contrat-cadre et une durée minimale.", "Un audit de deux semaines à prix fixe, puis sans engagement."] },
+            { label: "Engagement", cells: ["Au jour, au forfait ou en mission longue.", "Souvent un contrat-cadre et une durée minimale.", "Un audit gratuit, sans engagement."] },
             { label: "Ce que vous gardez", cells: ["À demander dès le départ.", "À demander dès le départ.", "L'infrastructure écrite en code, la documentation et le rapport d'audit."] },
           ],
           note: "Un freelance convient bien à une mission courte et bien cadrée. Une équipe protège mieux un projet critique ou durable, parce que le savoir ne repose pas sur une seule personne.",
         },
-        // le prix de notre audit reste annoncé après un premier appel (décision du fondateur) : on explique comment il est fixé.
+        // audit gratuit (décision du fondateur, 13 déc. 2026) ; le reste explique comment un projet est chiffré.
         // `market` est un repère public sourcé, facultatif : supprimer la clé `market` le retire de la page.
         pricing: {
           header: ["Prix", "Ce que coûte un consultant AWS"],
@@ -336,7 +336,7 @@ const cloudFr = {
           paras: [
             "Le prix d'un consultant AWS dépend surtout de son expérience et du risque que vous lui confiez. Pour vous repérer, voici les tarifs journaliers moyens relevés à Paris pour un architecte cloud en prestation de services.",
             "Le tarif par jour n'est pas le coût du projet : une journée moins chère sur une mission lente, ou dont rien n'est documenté, coûte plus cher au total. C'est pourquoi nous préférons le prix fixe.",
-            "Notre audit de deux semaines est à prix fixe, annoncé avant tout travail, après un premier appel gratuit de 30 minutes.",
+            "Notre audit est gratuit : il commence après un premier appel de 30 minutes, gratuit lui aussi.",
           ],
           market: {
             title: "Tarif journalier moyen à Paris, HT",
@@ -355,7 +355,7 @@ const cloudFr = {
           },
           modelsTitle: "Comment nous facturons",
           models: [
-            { title: "Audit de deux semaines", copy: "Un prix fixe, annoncé avant de démarrer. Le rapport vous appartient." },
+            { title: "Audit gratuit", copy: "Pour savoir d’où vous partez. Le rapport vous appartient." },
             { title: "Projet", copy: "Un périmètre écrit et un prix au forfait : vous savez ce que vous payez avant de commencer." },
             { title: "Accompagnement", copy: "Un accompagnement mensuel, ou un ingénieur DevOps dédié, intégré à votre équipe." },
           ],
@@ -369,8 +369,8 @@ const cloudFr = {
             { question: "Comment juger de son niveau ?", good: "Au-delà des certifications, demandez un livrable type : un rapport d'audit, un schéma d'architecture.", us: "Nous publions nos méthodes : un calculateur de coûts AWS, des cas types et le détail de l'audit, pour juger sur pièces." },
             { question: "Que verra-t-il de mes systèmes, et où seront mes données ?", good: "Exigez un accès limité à ce qui est nécessaire, tracé, et une région AWS que vous choisissez.", us: "Un accès en lecture seule, sur des comptes nominatifs avec authentification multifacteur, retiré à la fin de l'audit. Vos données restent dans la région de votre choix, Paris (eu-west-3) par exemple. Nous signons un accord de confidentialité avant tout accès." },
             { question: "Que me livre-t-on à la fin ?", good: "Exigez l'infrastructure décrite en code, une documentation et un rapport, qui vous appartiennent.", us: "Tout est écrit en code et documenté, et le rapport vous appartient : vous ne dépendez jamais de nous." },
-            { question: "Quel engagement me demande-t-on ?", good: "Méfiez-vous d'un contrat long dès le départ. Commencez par une mission courte, pour vous faire votre propre idée.", us: "L'audit dure deux semaines. Ensuite, vous décidez si nous continuons, sans engagement." },
-            { question: "Comment le prix est-il fixé ?", good: "Préférez un prix annoncé avant de commencer, avec un périmètre écrit.", us: "Le prix de l'audit est fixe et annoncé avant de démarrer. La suite est chiffrée au forfait ou en accompagnement mensuel." },
+            { question: "Quel engagement me demande-t-on ?", good: "Méfiez-vous d'un contrat long dès le départ. Commencez par une mission courte, pour vous faire votre propre idée.", us: "L'audit est gratuit et sans engagement. Ensuite, vous décidez si nous continuons." },
+            { question: "Comment le prix est-il fixé ?", good: "Préférez un prix annoncé avant de commencer, avec un périmètre écrit.", us: "Rien à payer pour l'audit. La suite est chiffrée avant de démarrer, au forfait ou en accompagnement mensuel." },
           ],
         },
         faqKey: "cloudFaqConsultantFr",
@@ -398,13 +398,13 @@ const cloudFr = {
       {
         question: "Quel cloud est français ?",
         answer: [
-          "Il existe des fournisseurs français, comme OVHcloud. AWS, lui, est américain mais possède une région en France, à Paris, où vos données restent sur le territoire français. Nous vous aidons à choisir selon vos obligations.",
+          "Il existe des fournisseurs français, comme OVHcloud. AWS, Microsoft Azure et Google Cloud sont américains, mais chacun a une région à Paris, où vos données restent hébergées en France. Nous vous aidons à choisir selon vos obligations.",
         ],
       },
       {
-        question: "Travaillez-vous seulement avec AWS ?",
+        question: "Avec quels clouds travaillez-vous ?",
         answer: [
-          "AWS est le cloud que nous utilisons le plus, mais nous travaillons aussi avec Azure et Google Cloud. Les principes sont les mêmes : nous choisissons l'outil selon votre besoin.",
+          "AWS, Microsoft Azure et Google Cloud, ainsi que les hébergeurs locaux. Les principes sont les mêmes : nous choisissons l'outil selon votre besoin.",
         ],
       },
       {
@@ -429,7 +429,7 @@ const cloudFr = {
       {
         question: "Combien coûte un consultant AWS en Tunisie ?",
         answer: [
-          "Nous commençons toujours par un audit de deux semaines à prix fixe, annoncé avant de démarrer. Ensuite, le projet est chiffré au forfait ou en accompagnement mensuel, selon ce que vous préférez.",
+          "Nous commençons toujours par un audit gratuit. Ensuite, le projet est chiffré au forfait ou en accompagnement mensuel, selon ce que vous préférez.",
         ],
       },
       {
@@ -460,7 +460,7 @@ const cloudFr = {
       {
         question: "Qu'est-ce que la migration cloud ?",
         answer: [
-          "C'est déplacer vos applications, vos données et vos serveurs depuis vos propres machines vers des serveurs loués dans le cloud, comme AWS.",
+          "C'est déplacer vos applications, vos données et vos serveurs depuis vos propres machines vers des serveurs loués dans le cloud, comme AWS, Azure ou Google Cloud.",
         ],
       },
       {
@@ -478,13 +478,13 @@ const cloudFr = {
       {
         question: "Combien coûte une migration cloud ?",
         answer: [
-          "Cela dépend du nombre d'applications et de leur complexité. Après l'audit de deux semaines, vous recevez un devis au forfait et une estimation de votre future facture cloud, mois par mois.",
+          "Cela dépend du nombre d'applications et de leur complexité. Après l'audit gratuit, vous recevez un devis au forfait et une estimation de votre future facture cloud, mois par mois.",
         ],
       },
       {
         question: "Mes données peuvent-elles rester en Tunisie ?",
         answer: [
-          "AWS n'a pas de centre de données en Tunisie. Si vos données doivent rester sur le territoire, nous vous orientons vers un hébergeur local ou une solution mixte, et nous nous occupons de la migration.",
+          "AWS, Azure et Google Cloud n'ont pas de centre de données en Tunisie. Si vos données doivent rester sur le territoire, nous vous orientons vers un hébergeur local ou une solution mixte, et nous nous occupons de la migration.",
         ],
       },
     ],
@@ -503,13 +503,13 @@ const cloudFr = {
       {
         question: "Comment se faire accompagner vers AWS ?",
         answer: [
-          "On commence par un audit de deux semaines, à prix fixe. En accès lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité et des coûts, puis vous recevez un rapport écrit : les risques, les gains rapides et un plan sur 90 jours. Ensuite, vous appliquez le plan avec votre équipe, ou nous le faisons ensemble, en projet au forfait ou en accompagnement mensuel. Vos données peuvent rester dans la région AWS de Paris (eu-west-3).",
+          "On commence par un audit gratuit. En accès lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité et des coûts, puis vous recevez un rapport écrit : les risques, les gains rapides et un plan sur 90 jours. Ensuite, vous appliquez le plan avec votre équipe, ou nous le faisons ensemble, en projet au forfait ou en accompagnement mensuel. Vos données peuvent rester dans la région AWS de Paris (eu-west-3).",
         ],
       },
       {
         question: "Combien coûte un consultant AWS ?",
         answer: [
-          "À Paris, un architecte cloud en prestation de services est facturé en moyenne de 580 à 780 € HT par jour selon son expérience (étude des rémunérations 2026 de Hays France). Chez KOYOTEC, l'audit de deux semaines est à prix fixe, annoncé avant tout travail, après un premier appel gratuit de 30 minutes.",
+          "À Paris, un architecte cloud en prestation de services est facturé en moyenne de 580 à 780 € HT par jour selon son expérience (étude des rémunérations 2026 de Hays France). Chez KOYOTEC, l'audit est gratuit ; il commence après un premier appel de 30 minutes.",
         ],
       },
       {
@@ -539,17 +539,17 @@ const cloudFr = {
       {
         question: "Pourquoi un consultant AWS en Tunisie plutôt qu'en France ?",
         answer: [
-          "Pour le même niveau d'ingénierie, le coût est inférieur à celui d'un consultant équivalent à Paris, avec la même langue et les mêmes horaires. Vous commencez par un audit à prix fixe pour juger sur pièces.",
+          "Pour le même niveau d'ingénierie, le coût est inférieur à celui d'un consultant équivalent à Paris, avec la même langue et les mêmes horaires. Vous commencez par un audit gratuit pour juger sur pièces.",
         ],
       },
       {
         question: "Faut-il s'engager sur la durée ?",
         answer: [
-          "Non. L'audit de deux semaines est à prix fixe et le rapport vous appartient. Ensuite, vous décidez si nous continuons ensemble, en projet ou en accompagnement mensuel.",
+          "Non. L'audit est gratuit et le rapport vous appartient. Ensuite, vous décidez si nous continuons ensemble, en projet ou en accompagnement mensuel.",
         ],
       },
       {
-        question: "Que se passe-t-il après l'audit de deux semaines ?",
+        question: "Que se passe-t-il après l'audit gratuit ?",
         answer: [
           "Vous recevez un rapport écrit en langage simple, avec les risques, les gains rapides, les économies possibles et un plan sur 90 jours. Vous l'appliquez avec votre équipe, ou nous le faisons ensemble, en projet ou en accompagnement mensuel.",
         ],

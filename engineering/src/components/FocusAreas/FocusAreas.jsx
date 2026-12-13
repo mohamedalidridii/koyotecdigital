@@ -2,6 +2,8 @@
 
 import styles from "./FocusAreas.module.css";
 
+import Link from "next/link";
+
 import { TensorIcon, GradientCheckIcon, LockIcon } from "@unlocalhosted/dither-icons";
 
 import { useLang } from "@/lib/useLang";
@@ -17,7 +19,7 @@ const LOOKS = [
 // offset: start the colour sequence later (under a red hero, start with the white card)
 // from: skip the first cards (the nearshore page shows the engagements after its own audit offer)
 export default function FocusAreas({ items, offset = 0, from = 0 }) {
-  const { t } = useLang();
+  const { t, href } = useLang();
   const CARDS = (items ? t[items] : t.focus).slice(from).map((card, i) => ({
     ...card,
     ...LOOKS[(i + offset) % LOOKS.length],
@@ -27,7 +29,7 @@ export default function FocusAreas({ items, offset = 0, from = 0 }) {
   return (
     <section className={styles.focusAreas}>
       <div className={`container ${styles.inner}`}>
-        {CARDS.map(({ index, title, copy, Icon, cardClass }) => (
+        {CARDS.map(({ index, title, copy, link, Icon, cardClass }) => (
           <div key={index} className={`${styles.area} ${cardClass}`}>
             <div className={styles.top}>
               <div className={styles.icon} aria-hidden="true">
@@ -38,6 +40,11 @@ export default function FocusAreas({ items, offset = 0, from = 0 }) {
             <div className={styles.copy}>
               <p className="lg">{title}</p>
               <p>{copy}</p>
+              {link ? (
+                <Link href={href(link.route)} className={styles.more}>
+                  {link.label} <span aria-hidden="true">→</span>
+                </Link>
+              ) : null}
             </div>
           </div>
         ))}

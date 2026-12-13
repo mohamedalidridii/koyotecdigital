@@ -75,8 +75,8 @@
     },
     "home": {
       "title": "KOYOTEC : ingénierie cloud, DevOps et IA | Agence web Tunis",
-      "desc": "Ingénierie cloud AWS, DevOps et IA dans le monde, avec un audit de 2 semaines à prix fixe. Sites web dès 800 DT, logos, branding. 50+ projets depuis 2022.",
-      "org_desc": "KOYOTEC, ingénierie cloud AWS, DevOps et IA, et agence digitale à Tunis : Koyotec Engineering dans le monde entier, sites web sur mesure et branding.",
+      "desc": "Cloud (AWS, Azure, Google Cloud), DevOps et IA dans le monde, avec un audit gratuit. Sites web dès 800 DT, logos, branding. 50+ projets depuis 2022.",
+      "org_desc": "KOYOTEC, ingénierie cloud (AWS, Azure, Google Cloud), DevOps et IA, et agence digitale à Tunis : Koyotec Engineering dans le monde entier, sites web sur mesure et branding.",
       "eyebrow": "KOYOTEC · Ingénierie cloud et agence digitale à Tunis",
       "h1": "Création de site web et branding à Tunis",
       "sub": "Nous concevons votre site internet, votre logo et votre identité visuelle, du design à la mise en ligne. Devis gratuit.",
@@ -126,13 +126,13 @@
         "lead": "Nous concevons, déployons et sécurisons les systèmes qui font tourner votre entreprise, partout dans le monde.",
         "items": [
           [
-            "Cloud AWS et migration",
+            "Cloud et migration",
             "Migration et architectures AWS, Azure ou GCP, coûts maîtrisés.",
             "cloud/"
           ],
           [
-            "Réduction de la facture AWS",
-            "Un audit chiffré à partir de votre facture réelle, puis les corrections dans le code.",
+            "Réduction de la facture cloud",
+            "Un audit gratuit à partir de votre facture réelle, économies chiffrées, puis les corrections dans le code.",
             "cloud-costs/"
           ],
           [
@@ -203,14 +203,14 @@
       "why_kicker": "Pourquoi nous",
       "lead": "KOYOTEC est une société d'ingénierie et une agence digitale basée à Tunis. Nous concevons des systèmes [[cloud, DevOps et IA]] pour des entreprises du monde entier, et nous créons des [[sites web]] et des [[identités visuelles]] qui attirent de vrais clients.",
       "about": [
-        "Côté ingénierie, nous commençons par un audit de deux semaines à prix fixe : un état des lieux en accès lecture seule, puis un rapport écrit avec les risques, les gains rapides, les économies possibles et un plan sur 90 jours. Le rapport vous appartient, même si vous ne travaillez pas avec nous ensuite.",
+        "Côté ingénierie, nous commençons par un audit gratuit : un état des lieux en accès lecture seule, puis un rapport écrit avec les risques, les gains rapides, les économies possibles et un plan sur 90 jours. Le rapport vous appartient, même si vous ne travaillez pas avec nous ensuite.",
         "Côté digital, nous prenons en charge l'ensemble du projet : logo, charte graphique, design de l'interface, développement et mise en ligne, avec des sites pensés pour Google dès le départ.",
         "Notre équipe travaille depuis Ennasr, à Tunis, avec des entreprises tunisiennes et internationales, en français, en arabe et en anglais."
       ],
       "points": [
         [
-          "Audit à prix fixe",
-          "Deux semaines, un prix annoncé avant tout travail et un rapport que vous gardez."
+          "Audit gratuit",
+          "Sans engagement, avec un rapport écrit que vous gardez."
         ],
         [
           "Votre équipe reste autonome",
@@ -249,7 +249,7 @@
         ],
         [
           "Audit cloud et DevOps",
-          "2 semaines, prix fixe"
+          "Gratuit"
         ],
         [
           "Sites web",
@@ -260,11 +260,11 @@
       "process": [
         [
           "1. État des lieux",
-          "Semaine 1 : en accès lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité et des coûts."
+          "En accès lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité et des coûts."
         ],
         [
           "2. Plan d'action",
-          "Semaine 2 : un rapport écrit en langage simple, avec les risques, les gains rapides et un plan sur 90 jours."
+          "Ensuite, un rapport écrit en langage simple, avec les risques, les gains rapides et un plan sur 90 jours."
         ],
         [
           "3. Mise en œuvre",
@@ -279,11 +279,11 @@
       "faq": [
         [
           "Que fait Koyotec Engineering ?",
-          "C'est le pôle technique de KOYOTEC : cloud AWS, DevOps, IA, cybersécurité et data. Nous concevons, déployons et sécurisons les systèmes qui font tourner votre entreprise, et nous commençons par un audit de deux semaines à prix fixe."
+          "C'est le pôle technique de KOYOTEC : cloud (AWS, Azure, Google Cloud), DevOps, IA, cybersécurité et data. Nous concevons, déployons et sécurisons les systèmes qui font tourner votre entreprise, et nous commençons par un audit gratuit."
         ],
         [
-          "Que contient l'audit de deux semaines ?",
-          "La première semaine, en accès lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité et des coûts. La seconde, vous recevez un rapport écrit en langage simple : les risques, les gains rapides, les économies possibles et un plan sur 90 jours. Le prix est fixe et annoncé avant tout travail, après un premier appel gratuit de 30 minutes, et le rapport vous appartient."
+          "Que contient l'audit gratuit ?",
+          "En accès lecture seule, nous faisons le tour de vos serveurs, de vos données, de la sécurité et des coûts. Vous recevez ensuite un rapport écrit en langage simple : les risques, les gains rapides, les économies possibles et un plan sur 90 jours. L'audit est gratuit, après un premier appel de 30 minutes, et le rapport vous appartient."
         ],
         [
           "Travaillez-vous avec des entreprises hors de Tunisie ?",
@@ -330,7 +330,7 @@
         "engineering": "Postuler côté Engineering",
         "cta": "Voir la page carrières"
       },
-      "keywords": "ingénierie cloud, consultant AWS Tunisie, migration cloud, DevOps, Kubernetes, intelligence artificielle, Koyotec Engineering, agence web Tunis, création site web Tunisie, identité visuelle, branding, stratégie digitale, KOYOTEC",
+      "keywords": "ingénierie cloud, AWS, Azure, Google Cloud, consultant AWS Tunisie, migration cloud, DevOps, Kubernetes, intelligence artificielle, Koyotec Engineering, agence web Tunis, création site web Tunisie, identité visuelle, branding, stratégie digitale, KOYOTEC",
       "hero_note": "Sites web à partir de 800 DT · devis gratuit sous 24 h",
       "doors": {
         "h1": "Ingénierie cloud, DevOps et IA, sites web et branding",
@@ -342,8 +342,8 @@
         "eng": {
           "kicker": "KOYOTEC Engineering · partout dans le monde",
           "h": "Cloud, DevOps et IA",
-          "note": "Audit de 2 semaines à prix fixe · réponse sous 24 h ouvrées",
-          "cta": "Demander l’audit"
+          "note": "Audit gratuit · réponse sous 24 h ouvrées",
+          "cta": "Demander l’audit gratuit"
         },
         "proof": [
           "50+ projets livrés depuis 2022",
@@ -593,7 +593,7 @@
         ],
         [
           "Après la mise en ligne",
-          "Un site vit. Nous restons disponibles après le lancement pour les mises à jour, les nouvelles pages, la sécurité et le suivi des performances. Nous pouvons aussi vous accompagner sur le référencement dans la durée : analyse des positions, nouveaux contenus et amélioration continue des pages qui convertissent."
+          "Un site vit. Nous restons disponibles après le lancement pour les mises à jour, les nouvelles pages, la sécurité et le suivi des performances. Nous pouvons aussi vous accompagner sur le référencement dans la durée : analyse des positions, nouveaux contenus et amélioration continue des pages qui convertissent. La maintenance technique mensuelle est détaillée sur notre page [infogérance et maintenance de site web](/engineering/infogerance/site-web/)."
         ]
       ],
       "process_h": "Comment se déroule la création de votre site",
@@ -901,7 +901,7 @@
         ],
         [
           "Après le lancement",
-          "Nous restons à vos côtés après la mise en ligne : mises à jour, sécurité, nouvelles fonctionnalités, et suivi des ventes et du référencement pour améliorer les pages qui convertissent le mieux."
+          "Nous restons à vos côtés après la mise en ligne : mises à jour, sécurité, nouvelles fonctionnalités, et suivi des ventes et du référencement pour améliorer les pages qui convertissent le mieux. La maintenance technique mensuelle est détaillée sur notre page [infogérance e-commerce](/engineering/infogerance/e-commerce/)."
         ]
       ],
       "process_h": "Comment nous créons votre boutique",
@@ -1241,7 +1241,7 @@
         ],
         [
           "KOYOTEC",
-          "KOYOTEC est une agence digitale qui livre des solutions web créatives dans le monde entier. Avec l'équipe, nous avons livré plus de 50 projets pour des startups, et accompagné 38 startups de bout en bout comme partenaire technique de la Westerwelle Foundation, entre Tunis, Kigali et Arusha. Côté infrastructure, je conçois des architectures cloud qui tiennent la charge : Kubernetes, Kafka, PostgreSQL, Terraform, CI/CD. C'est aujourd'hui la spécialité de [Koyotec Engineering : l'ingénierie cloud AWS, partout dans le monde](/engineering/cloud/)."
+          "KOYOTEC est une agence digitale qui livre des solutions web créatives dans le monde entier. Avec l'équipe, nous avons livré plus de 50 projets pour des startups, et accompagné 38 startups de bout en bout comme partenaire technique de la Westerwelle Foundation, entre Tunis, Kigali et Arusha. Côté infrastructure, je conçois des architectures cloud qui tiennent la charge : Kubernetes, Kafka, PostgreSQL, Terraform, CI/CD. C'est aujourd'hui la spécialité de [Koyotec Engineering : l'ingénierie cloud (AWS, Azure, Google Cloud), partout dans le monde](/engineering/cloud/)."
         ],
         [
           "Revenir aux bancs de l'école",
@@ -1621,8 +1621,8 @@
     },
     "home": {
       "title": "KOYOTEC: Cloud, DevOps & AI Engineering | Web Agency Tunis",
-      "desc": "AWS cloud, DevOps and AI engineering worldwide, starting with a fixed-price 2-week audit. Plus websites from $500, logos, branding. 50+ projects since 2022.",
-      "org_desc": "KOYOTEC, AWS cloud, DevOps and AI engineering and digital agency in Tunis: Koyotec Engineering worldwide, custom websites and branding.",
+      "desc": "AWS, Azure and Google Cloud, DevOps and AI worldwide, starting with a free audit. Plus websites from $500, logos, branding. 50+ projects since 2022.",
+      "org_desc": "KOYOTEC, cloud (AWS, Azure, Google Cloud), DevOps and AI engineering and digital agency in Tunis: Koyotec Engineering worldwide, custom websites and branding.",
       "eyebrow": "KOYOTEC · Cloud engineering and digital agency in Tunis",
       "h1": "Web design and branding agency in Tunis",
       "sub": "We design your website, logo and brand identity, from first sketch to launch. Free quote.",
@@ -1672,13 +1672,13 @@
         "lead": "We design, deploy and secure the systems your business runs on, worldwide.",
         "items": [
           [
-            "AWS cloud and migration",
+            "Cloud and migration",
             "Migration and AWS, Azure or GCP architectures, with costs under control.",
             "cloud/"
           ],
           [
-            "A smaller AWS bill",
-            "An audit priced from your real bill, then the fixes written in code.",
+            "A smaller cloud bill",
+            "A free audit based on your real bill, savings quantified, then the fixes written in code.",
             "cloud-costs/"
           ],
           [
@@ -1749,14 +1749,14 @@
       "why_kicker": "Why us",
       "lead": "KOYOTEC is an engineering company and digital agency based in Tunis. We design [[cloud, DevOps and AI]] systems for companies worldwide, and we build [[websites]] and [[brand identities]] that bring in real customers.",
       "about": [
-        "On the engineering side, we start with a two-week audit at a fixed price: a read-only review of where you stand, then a written report with the risks, quick wins, possible savings and a 90-day plan. The report is yours to keep, even if you never work with us afterwards.",
+        "On the engineering side, we start with a free audit: a read-only review of where you stand, then a written report with the risks, quick wins, possible savings and a 90-day plan. The report is yours to keep, even if you never work with us afterwards.",
         "On the digital side, we handle the whole project: logo, brand guidelines, interface design, development and launch, with sites built for Google from day one.",
         "Our team works from Ennasr, Tunis, with Tunisian and international companies, in French, Arabic and English."
       ],
       "points": [
         [
-          "Fixed-price audit",
-          "Two weeks, a price announced before any work and a report you keep."
+          "Free audit",
+          "No commitment, with a written report you keep."
         ],
         [
           "Your team stays autonomous",
@@ -1795,7 +1795,7 @@
         ],
         [
           "Cloud & DevOps audit",
-          "2 weeks, fixed price"
+          "Free"
         ],
         [
           "Websites",
@@ -1806,11 +1806,11 @@
       "process": [
         [
           "1. Where you stand",
-          "Week 1: with read-only access, we review your servers, data, security and costs."
+          "With read-only access, we review your servers, data, security and costs."
         ],
         [
           "2. Action plan",
-          "Week 2: a report in plain language with the risks, quick wins and a 90-day plan."
+          "Then, a report in plain language with the risks, quick wins and a 90-day plan."
         ],
         [
           "3. Delivery",
@@ -1825,11 +1825,11 @@
       "faq": [
         [
           "What does Koyotec Engineering do?",
-          "It is KOYOTEC's technical arm: AWS cloud, DevOps, AI, cybersecurity and data. We design, deploy and secure the systems your business runs on, and we start with a two-week audit at a fixed price."
+          "It is KOYOTEC's technical arm: cloud (AWS, Azure, Google Cloud), DevOps, AI, cybersecurity and data. We design, deploy and secure the systems your business runs on, and we start with a free audit."
         ],
         [
-          "What does the two-week audit include?",
-          "In week 1, with read-only access, we review your servers, data, security and costs. In week 2, you receive a report written in plain language: the risks, quick wins, possible savings and a 90-day plan. The price is fixed and announced before any work, after a free 30-minute first call, and the report is yours to keep."
+          "What does the free audit include?",
+          "With read-only access, we review your servers, data, security and costs. You then receive a report written in plain language: the risks, quick wins, possible savings and a 90-day plan. The audit is free, after a 30-minute first call, and the report is yours to keep."
         ],
         [
           "Do you work with companies outside Tunisia?",
@@ -1876,7 +1876,7 @@
         "engineering": "Apply to Engineering",
         "cta": "See the careers page"
       },
-      "keywords": "cloud engineering, AWS consultant Tunisia, cloud migration, DevOps, Kubernetes, artificial intelligence, Koyotec Engineering, web design agency Tunis, website design Tunisia, brand identity, branding, digital strategy, KOYOTEC",
+      "keywords": "cloud engineering, AWS, Azure, Google Cloud, AWS consultant Tunisia, cloud migration, DevOps, Kubernetes, artificial intelligence, Koyotec Engineering, web design agency Tunis, website design Tunisia, brand identity, branding, digital strategy, KOYOTEC",
       "hero_note": "Websites from $500 · free quote within 24 h",
       "doors": {
         "h1": "Cloud, DevOps and AI engineering, websites and branding",
@@ -1888,8 +1888,8 @@
         "eng": {
           "kicker": "KOYOTEC Engineering · worldwide",
           "h": "Cloud, DevOps and AI",
-          "note": "Fixed-price 2-week audit · reply within 24 business hours",
-          "cta": "Request the audit"
+          "note": "Free audit · reply within 24 business hours",
+          "cta": "Request the free audit"
         },
         "proof": [
           "50+ projects delivered since 2022",
@@ -2139,7 +2139,7 @@
         ],
         [
           "After launch",
-          "A website keeps evolving. We stay available after launch for updates, new pages, security and performance monitoring. We can also support your SEO over time: ranking analysis, new content and continuous improvement of the pages that convert."
+          "A website keeps evolving. We stay available after launch for updates, new pages, security and performance monitoring. We can also support your SEO over time: ranking analysis, new content and continuous improvement of the pages that convert. Monthly technical maintenance is described on our [website maintenance](/engineering/en/managed-services/website/) page."
         ]
       ],
       "process_h": "How we build your website",
@@ -2447,7 +2447,7 @@
         ],
         [
           "After launch",
-          "We stay with you after launch: updates, security, new features, and tracking of sales and search performance to improve the pages that convert best."
+          "We stay with you after launch: updates, security, new features, and tracking of sales and search performance to improve the pages that convert best. Monthly technical maintenance is described on our [e-commerce maintenance](/engineering/en/managed-services/ecommerce/) page."
         ]
       ],
       "process_h": "How we build your store",
@@ -2787,7 +2787,7 @@
         ],
         [
           "KOYOTEC",
-          "KOYOTEC is a digital agency delivering creative web solutions worldwide. With the team, we have delivered more than 50 projects for startups, and supported 38 startups end to end as the technical partner of the Westerwelle Foundation across Tunis, Kigali and Arusha. On the infrastructure side, I design cloud architectures that hold under load: Kubernetes, Kafka, PostgreSQL, Terraform, CI/CD. Today that is the specialty of [Koyotec Engineering: AWS cloud engineering, worldwide](/engineering/en/cloud/)."
+          "KOYOTEC is a digital agency delivering creative web solutions worldwide. With the team, we have delivered more than 50 projects for startups, and supported 38 startups end to end as the technical partner of the Westerwelle Foundation across Tunis, Kigali and Arusha. On the infrastructure side, I design cloud architectures that hold under load: Kubernetes, Kafka, PostgreSQL, Terraform, CI/CD. Today that is the specialty of [Koyotec Engineering: cloud engineering on AWS, Azure and Google Cloud, worldwide](/engineering/en/cloud/)."
         ],
         [
           "Back to school",

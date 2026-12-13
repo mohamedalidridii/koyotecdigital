@@ -93,7 +93,7 @@ function DataMap({ d }) {
     <div className={styles.map}>
       <svg className={styles.mapLines} viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
         {regions.map((r) => (
-          <line key={r.code} x1={MAP.you[0]} y1={MAP.you[1]} x2={r.pos[0]} y2={r.pos[1]} data-line />
+          <line key={r.name} x1={MAP.you[0]} y1={MAP.you[1]} x2={r.pos[0]} y2={r.pos[1]} data-line />
         ))}
         <line x1={MAP.you[0]} y1={MAP.you[1]} x2={MAP.local[0]} y2={MAP.local[1]} className={styles.dashed} data-line />
       </svg>
@@ -107,10 +107,9 @@ function DataMap({ d }) {
         <p className={styles.nodeNote}>{d.localNote}</p>
       </div>
       {regions.map((r) => (
-        <div key={r.code} className={`${styles.node}${r.pos[0] >= 80 ? ` ${styles.nodeEnd}` : ""}`} style={{ left: `${r.pos[0]}%`, top: `${r.pos[1]}%` }} data-reveal>
+        <div key={r.name} className={`${styles.node}${r.pos[0] >= 80 ? ` ${styles.nodeEnd}` : ""}`} style={{ left: `${r.pos[0]}%`, top: `${r.pos[1]}%` }} data-reveal>
           <i />
-          <p className="mono">AWS {r.name}</p>
-          <p className={styles.nodeNote}>{r.code}</p>
+          <p className="mono">{r.name}</p>
         </div>
       ))}
     </div>

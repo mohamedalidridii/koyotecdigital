@@ -118,14 +118,6 @@
   margin-top: 2rem;
 }
 
-.portrait {
-  position: relative;
-  width: 100%;
-  max-width: 420px;
-  aspect-ratio: 1 / 1;
-  margin-top: 2.5rem;
-}
-
 /* phones and tablets: the photo is too short to hold the text, so it shows whole, with the text below */
 @media (max-width: 1000px) {
   .veil {
@@ -266,50 +258,7 @@
   font-size: 1.05rem;
 }
 
-/* ---------- timeline and talks ---------- */
-.split {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: clamp(2rem, 5vw, 6rem);
-  align-items: start;
-}
-
-.timeline {
-  list-style: none;
-  padding-top: clamp(1.5rem, 3vw, 3rem);
-  border-left: 1px solid rgba(13, 13, 13, 0.16);
-}
-
-.timeline li {
-  position: relative;
-  display: grid;
-  grid-template-columns: 7.5rem 1fr;
-  gap: 1rem;
-  padding: 0 0 1.75rem 1.5rem;
-}
-
-.timeline li::before {
-  content: "";
-  position: absolute;
-  left: -5px;
-  top: 0.45em;
-  width: 9px;
-  height: 9px;
-  background: var(--base-300);
-}
-
-.year {
-  font-family: var(--font-google-sans-code), monospace;
-  font-size: 0.9rem;
-  color: var(--base-300);
-  padding-top: 0.15em;
-}
-
-.timeline p {
-  font-size: 1.1rem;
-  line-height: 1.55;
-}
-
+/* ---------- talks ---------- */
 
 .talks {
   list-style: none;
@@ -390,7 +339,6 @@
 }
 
 @media (max-width: 1000px) {
-  .split,
   .jobs {
     grid-template-columns: 1fr;
   }
@@ -404,10 +352,6 @@
   .jobNo {
     padding-bottom: 1rem;
   }
-  .timeline li {
-    grid-template-columns: 1fr;
-    gap: 0.25rem;
-  }
   .profiles a {
     grid-template-columns: 2.25rem minmax(0, 1fr) 1.5rem;
   }
@@ -420,15 +364,6 @@
   .ctas {
     grid-template-columns: 1fr 1fr;
   }
-}
-
-.photo {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
 }
 
 .talks {

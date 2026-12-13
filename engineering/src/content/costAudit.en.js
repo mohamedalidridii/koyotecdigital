@@ -10,11 +10,10 @@ const costAuditEn = {
     facts: {
       title: "The audit at a glance",
       items: [
-        ["Length", "2 weeks"],
         ["Starting point", "Your Cost and Usage Report"],
         ["Access", "Read-only, named accounts with MFA"],
         ["You receive", "Savings ranked by effort, risk and monthly amount"],
-        ["Price", "Fixed, proposed after a free first call"],
+        ["Price", "Free"],
       ],
     },
     header: ["01", "The audit"],
@@ -23,7 +22,7 @@ const costAuditEn = {
       {
         title: "What we review",
         paras: [
-          "Your AWS account, over two weeks: network (NAT, endpoints, cross-zone traffic), compute (sizing, Spot, Savings Plans), storage and databases.",
+          "Your AWS account: network (NAT, endpoints, cross-zone traffic), compute (sizing, Spot, Savings Plans), storage and databases.",
           "We start from your Cost and Usage Report, so the figures are yours, not estimates.",
         ],
       },
@@ -50,10 +49,10 @@ const costAuditEn = {
     ],
     compare: {
       header: ["02", "Tools, scan or audit"],
-      title: "AWS’s own tools, an automated scan or our 2-week audit",
+      title: "AWS’s own tools, an automated scan or our free audit",
       intro: "Three ways to look for savings on an AWS bill. They answer different questions, and they can be combined.",
       corner: "Criterion",
-      cols: ["", "AWS’s own tools", "An automated scan", "Our 2-week audit"],
+      cols: ["", "AWS’s own tools", "An automated scan", "Our free audit"],
       colNotes: ["", "Cost Explorer, Compute Optimizer, Cost Optimization Hub", "Software that runs a fixed set of rules", "Engineers, from your Cost and Usage Report"],
       rows: [
         [
@@ -84,7 +83,7 @@ const costAuditEn = {
           "Cost",
           "The Cost Explorer interface is free of charge. Compute Optimizer’s default recommendations come at no additional cost.",
           "Depends on the tool.",
-          "A fixed price, proposed after a free first call.",
+          "Free.",
         ],
       ],
       note: "Never opened Cost Explorer? Start there: its interface is free of charge. Call us when you want engineers to go further.",
@@ -110,7 +109,7 @@ const costAuditEn = {
       {
         question: "What does the AWS cost audit cover?",
         answer: [
-          "A review of your AWS account over two weeks: network (NAT, endpoints, cross-zone traffic), compute (sizing, Spot, Savings Plans), storage and databases.",
+          "A review of your AWS account: network (NAT, endpoints, cross-zone traffic), compute (sizing, Spot, Savings Plans), storage and databases.",
           "We work from your Cost and Usage Report, so the figures are yours, not estimates.",
         ],
       },
@@ -120,7 +119,7 @@ const costAuditEn = {
       },
       {
         question: "How much does the audit cost?",
-        answer: ["A fixed price: after a free first call, we propose the scope and the price before any work starts. We reply within 24 business hours."],
+        answer: ["Nothing: the audit is free. After a first call, we agree the scope before any work starts. We reply within 24 business hours."],
       },
       {
         question: "What access do you need?",
@@ -138,7 +137,7 @@ const costAuditEn = {
       {
         question: "Do you also work on Azure and Google Cloud?",
         answer: [
-          "Yes. The same kinds of defaults exist there (NAT, egress, zone traffic, idle capacity); this page uses AWS because most of our clients run on it.",
+          "Yes. The same kinds of defaults exist there (NAT, egress, zone traffic, idle capacity); this page details the AWS version of the audit; for Azure or Google Cloud, write to us.",
         ],
       },
     ],

@@ -17,6 +17,7 @@ import LangSwitch from "@/components/LangSwitch";
 import { useLang } from "@/lib/useLang";
 import { CLOUD_PAGES } from "@/lib/cloudPages";
 import { CLOUD_COSTS } from "@/content/cloudCosts";
+import { MANAGED_BASE, MANAGED_PAGES, managedRoute } from "@/lib/managedPages";
 
 
 gsap.registerPlugin(useGSAP, SplitText);
@@ -32,7 +33,7 @@ const HOVER_STAGGER = 0.035;
 
 // desktop bar: these routes are always visible; WIDE_ONLY ones move into "More" on medium screens;
 // every other route lives in the "More" dropdown
-const PRIMARY = ["/cloud", "/cloud-costs", "/nearshore", "/devops", "/medalydridi"];
+const PRIMARY = ["/cloud", MANAGED_BASE, "/cloud-costs", "/nearshore", "/devops", "/medalydridi"];
 const WIDE_ONLY = ["/devops"];
 
 // what each desktop link previews on hover: the content of the page it leads to
@@ -42,6 +43,8 @@ function previewItems(r, t, lang) {
       return t.areas.map((a) => ({ label: a.title, sub: a.description, to: "/expertise" }));
     case "/cloud":
       return CLOUD_PAGES.map((p) => ({ label: t.cloud.pages[p.key].title, sub: t.cloud.pages[p.key].subtitle, to: p.route }));
+    case MANAGED_BASE:
+      return MANAGED_PAGES.map((p) => ({ label: t.managed.pages[p.key].short, sub: t.managed.pages[p.key].card, to: managedRoute(p) }));
     case "/nearshore":
       return t.nearshoreAudit.map((step) => ({ label: step.title, sub: step.copy, to: "/nearshore" }));
     case "/cloud-costs":
@@ -354,9 +357,9 @@ function MenuPanel() {
                 {items ? (
                   <div className={styles.mega} data-lenis-prevent>
                     <div className={styles.megaIntro}>
-                      <p className={styles.megaPath}>{link.route}/</p>
+                      <p className={styles.megaPath}>{link.href.replace(/^\/en(?=\/)/, "")}/</p>
                       <p className={styles.megaTitle}>{link.label}</p>
-                      <p className={styles.megaDesc}>{t.meta.descriptions[link.route.slice(1)]}</p>
+                      <p className={styles.megaDesc}>{link.route === MANAGED_BASE ? t.managed.hub.metaDescription : t.meta.descriptions[link.route.slice(1)]}</p>
                       <Link href={link.href} className={styles.megaAll}>
                         {t.menu.viewPage} <FiArrowRight aria-hidden="true" />
                       </Link>

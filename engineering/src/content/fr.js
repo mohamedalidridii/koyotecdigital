@@ -6,6 +6,7 @@ import frNatInstance from "./natInstance.fr";
 import frDevopsTrends from "./devopsTrends.fr";
 import frGpuCosts from "./gpuCosts.fr";
 import frCostAudit from "./costAudit.fr";
+import frManaged from "./managed.fr";
 
 const fr = {
   lang: "fr",
@@ -22,17 +23,17 @@ const fr = {
       studio: "Le studio | Koyotec Engineering",
       engagements: "Modes d’engagement | Koyotec Engineering",
       contact: "Nous contacter | Koyotec Engineering",
-      nearshore: "Audit DevOps & cloud nearshore en 2 semaines | Koyotec",
-      "cloud": "Cloud Tunisie et France : ingénieur cloud AWS | Koyotec",
+      nearshore: "Audit DevOps & cloud nearshore gratuit | Koyotec",
+      "cloud": "Cloud Tunisie et France : AWS, Azure, Google Cloud | Koyotec",
       "cloud/consultant-aws-tunisie": "Consultant AWS en Tunisie · Ingénieur cloud | Koyotec",
-      "cloud/migration-cloud-tunisie": "Migration cloud en Tunisie vers AWS | Koyotec",
+      "cloud/migration-cloud-tunisie": "Migration cloud en Tunisie : AWS, Azure, GCP | Koyotec",
       medalydridi: "Mohamed Ali Dridi (Med Ali Dridi) · Fondateur de KOYOTEC", // 56 chars: the name people search, both spellings
       "cloud-costs": "Coûts AWS : NAT, inter-zones, Spot | Koyotec",
       "cloud-costs/nat-instance": "NAT Gateway ou instance NAT : le vrai coût par Région AWS",
       "cloud-costs/kubernetes-gpu": "Coûts GPU sur Kubernetes : MIG, time-slicing et DRA",
-      "cloud-costs/aws-cost-audit": "Audit des coûts AWS en 2 semaines | Koyotec",
+      "cloud-costs/aws-cost-audit": "Audit des coûts AWS gratuit | Koyotec",
       "devops-trends-2027": "Tendances DevOps 2027–2028 : 6 changements à préparer",
-      "cloud/consultant-aws-france": "Consultant cloud AWS : accompagnement & audit en 2 semaines", // 59 chars
+      "cloud/consultant-aws-france": "Consultant cloud AWS : accompagnement & audit gratuit",
       "cloud-costs/nat-instance": "NAT Gateway AWS ou instance NAT (fck-nat) : coût par Région", // 59 chars
       "devops-trends-2027": "Tendances DevOps 2027–2028 : 6 changements & feuille de route", // 61 chars
       architecture: "Architecture cloud de référence en 3D | Koyotec",
@@ -59,22 +60,22 @@ const fr = {
       "cloud-costs/kubernetes-gpu":
         "Réduire les coûts GPU sur Kubernetes : mesurer les GPU inactifs avec DCGM, les partager (MIG, time-slicing, DRA), éteindre les nœuds. Avec un calculateur.",
       "cloud-costs/aws-cost-audit":
-        "Audit des coûts AWS en 2 semaines, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Prix fixe.",
+        "Audit gratuit des coûts AWS, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Accès en lecture seule.",
       "devops-trends-2027":
         "Tendances et feuille de route DevOps 2027–2028 : coûts GPU Kubernetes (DRA), identité des agents IA, TLS post-quantique, CEL, eBPF et confidential compute.", // 155 chars
       "cloud-costs/nat-instance":
         "NAT Gateways en dev/staging ou instance NAT t4g.nano (fck-nat) : prix vérifiés pour 5 Régions AWS, exemple chiffré, calculateur et pièges.", // 138 chars
       "cloud/consultant-aws-france":
-        "Combien coûte un consultant AWS en France ? Repères 2026 à Paris : 580 à 780 € HT/j. Accompagnement vers AWS et audit de 2 semaines à prix fixe.", // 144 chars
+        "Combien coûte un consultant AWS en France ? Repères 2026 à Paris : 580 à 780 € HT/j. Accompagnement vers AWS et audit gratuit.",
         
       nearshore:
-        "Une équipe DevOps et cloud nearshore à Tunis, pour des entreprises partout dans le monde : Europe, Golfe, Asie, Afrique. Audit de 2 semaines à prix fixe.",
+        "Une équipe DevOps et cloud nearshore à Tunis, pour des entreprises partout dans le monde : Europe, Golfe, Asie, Afrique. Audit gratuit.",
       "cloud":
-        "Cloud en Tunisie, en France et partout dans le monde : nous concevons, migrons et sécurisons votre infrastructure AWS, expliquée simplement.",
+        "Cloud en Tunisie, en France et partout dans le monde : nous concevons, migrons et sécurisons votre infrastructure AWS, Azure ou Google Cloud.",
       "cloud/consultant-aws-tunisie":
-        "Consultant AWS en Tunisie : des ingénieurs cloud qui conçoivent et livrent eux-mêmes votre infrastructure, pour le monde entier. Audit à prix fixe.",
+        "Consultant AWS en Tunisie : des ingénieurs cloud qui conçoivent et livrent eux-mêmes votre infrastructure, pour le monde entier. Audit gratuit.",
       "cloud/migration-cloud-tunisie":
-        "Migration cloud en Tunisie et partout dans le monde vers AWS, étape par étape et sans arrêter votre activité : inventaire, plan, bascule. Audit à prix fixe.",
+        "Migration cloud en Tunisie et dans le monde vers AWS, Azure ou Google Cloud, sans arrêter votre activité : inventaire, plan, bascule. Audit gratuit.",
       medalydridi:
         "Mohamed Ali Dridi (Med Ali Dridi), fondateur de KOYOTEC : double ingénieur, cloud et DevOps, stratège IA et cloud. Parcours, conférences et profils.",
     },
@@ -84,8 +85,9 @@ const fr = {
   nav: [
     { route: "/", label: "Accueil" },
     { route: "/cloud", label: "Cloud" },
+    { route: "/infogerance", label: "Infogérance" },
     { route: "/cloud-costs", label: "Coûts cloud" },
-    { route: "/nearshore", label: "Audit 2 semaines" },
+    { route: "/nearshore", label: "Audit gratuit" },
     { route: "/devops", label: "Cas DevOps" },
     { route: "/ai", label: "Cas IA" },
     { route: "/medalydridi", label: "Le fondateur" },
@@ -140,11 +142,11 @@ const fr = {
   home: {
     header: ["IA · Cloud · DevOps · Sécurité · Data", "Tunis, Tunisie"],
     title: "Cloud, DevOps et IA, conçus pour tenir.",
-    lede: "Une équipe d’ingénieurs à Tunis, pour des entreprises partout dans le monde : un audit de deux semaines à prix fixe, puis la mise en production avec vous.",
-    ctaPrimary: "Demander l’audit",
-    ctaSecondary: "L’audit en 2 semaines",
+    lede: "Une équipe d’ingénieurs à Tunis, pour des entreprises partout dans le monde : un audit gratuit, puis la mise en production avec vous.",
+    ctaPrimary: "Demander l’audit gratuit",
+    ctaSecondary: "Ce que contient l’audit",
     // facts already published on the site (cloud and founder pages): proof next to the main action
-    proof: ["Partenaire AWS enregistré", "50+ projets livrés depuis 2022", "Fondé par un double ingénieur (informatique, électromécanique)", "Français · anglais · arabe"],
+    proof: ["AWS · Azure · Google Cloud", "Partenaire AWS enregistré", "50+ projets livrés depuis 2022", "Fondé par un double ingénieur (informatique, électromécanique)", "Français · anglais · arabe"],
     casesHeader: ["Ce que nous construisons", "Études de cas"],
     casesTitle: "Des systèmes concrets, du besoin à la production.",
     aboutHeader: ["Qui nous sommes", "Le pôle technique"],
@@ -225,15 +227,15 @@ const fr = {
     },
     "cloud-costs/aws-cost-audit": {
       title: "Audit des coûts AWS,",
-      subtitle: "en 2 semaines",
+      subtitle: "gratuit",
       description: "À partir de votre propre Cost and Usage Report : une liste priorisée d’économies, avec pour chacune l’effort, le risque et le montant mensuel attendu.",
     },
     // le H1 dit la même chose que la balise title ; le lieu va dans le surtitre
     nearshore: {
       kicker: "Depuis Tunis · 0–1 h de l’Europe, 2–3 h du Golfe",
       title: "Audit DevOps & cloud",
-      subtitle: "nearshore, en 2 semaines",
-      description: "Une équipe DevOps et cloud à Tunis, pour des entreprises partout dans le monde. On commence par un audit de deux semaines, à prix fixe.",
+      subtitle: "nearshore gratuit",
+      description: "Une équipe DevOps et cloud à Tunis, pour des entreprises partout dans le monde. On commence par un audit gratuit.",
     },
     contact: {
       title: "Construisons",
@@ -257,8 +259,8 @@ const fr = {
     pickHint: "Cliquez sur un bloc pour le détail.",
     outroKicker: "Et la vôtre ?",
     outroTitle: "Votre plateforme ressemble-t-elle à ça ?",
-    outroCopy: "En deux semaines, nous auditons chaque couche de votre infrastructure et vous remettons un plan d’action priorisé.",
-    ctaAudit: "L’audit en 2 semaines",
+    outroCopy: "Nous auditons gratuitement chaque couche de votre infrastructure et vous remettons un plan d’action priorisé.",
+    ctaAudit: "L’audit gratuit",
     ctaContact: "Parlons-en",
     noGl: "Votre navigateur n’affiche pas la 3D : voici les cinq couches de la plateforme.",
     layers: [
@@ -336,17 +338,17 @@ const fr = {
   },
 
   auditCta: {
-    kicker: "L’offre · Audit de 2 semaines",
-    title: "Un audit cloud & DevOps en deux semaines, à prix fixe.",
+    kicker: "L’offre · Audit gratuit",
+    title: "Un audit cloud & DevOps gratuit, avant tout engagement.",
     points: [
       "Revue de votre cloud, de vos pipelines CI/CD, de la sécurité, des coûts et de la supervision, en accès lecture seule.",
       "Un rapport priorisé : risques, gains rapides, économies estimées et feuille de route sur 90 jours.",
       "Une restitution à votre équipe. Le rapport vous appartient, sans engagement pour la suite.",
-      "Prix fixe, annoncé avant de commencer : réponse sous 24 h ouvrées, puis proposition sous 48 h ouvrées après un appel gratuit de 30 minutes.",
+      "Gratuit : réponse sous 24 h ouvrées, puis proposition sous 48 h ouvrées après un appel de 30 minutes.",
     ],
-    cta: "Demander l’audit",
+    cta: "Demander l’audit gratuit",
     wa: "Ou écrire sur WhatsApp",
-    waText: "Bonjour KOYOTEC Engineering, je souhaite un devis pour l’audit cloud & DevOps de deux semaines.",
+    waText: "Bonjour KOYOTEC Engineering, je souhaite réserver l’audit cloud & DevOps gratuit.",
     note: "Réponse sous 24 h ouvrées · données dans votre Région cloud",
   },
 
@@ -354,10 +356,10 @@ const fr = {
     header: ["Nearshore", "Depuis Tunis"],
     statement:
       "Une équipe DevOps et cloud proche de vos horaires, qui parle votre langue et livre comme une équipe interne.",
-    copy: "Nous accompagnons des entreprises partout dans le monde (Europe, Golfe, Asie, Afrique) sur leur infrastructure cloud, leurs chaînes CI/CD, leurs coûts et leur observabilité, à distance depuis Tunis. Pour commencer sans risque : un audit de deux semaines, à prix fixe, dont le rapport vous appartient.",
+    copy: "Nous accompagnons des entreprises partout dans le monde (Europe, Golfe, Asie, Afrique) sur leur infrastructure cloud, leurs chaînes CI/CD, leurs coûts et leur observabilité, à distance depuis Tunis. Pour commencer sans risque : un audit gratuit, dont le rapport vous appartient.",
     stats: [
       { label: "Décalage Europe · Golfe", value: "0–3 h" },
-      { label: "Durée de l’audit", value: "2 sem." },
+      { label: "Audit DevOps & cloud", value: "Gratuit" },
       { label: "Clouds publics", value: "03" },
       { label: "Langues de travail", value: "FR·EN·AR" },
     ],
@@ -365,11 +367,11 @@ const fr = {
 
   nearshoreAudit: [
     {
-      title: "Semaine 1 · État des lieux",
+      title: "D’abord · État des lieux",
       copy: "Accès en lecture seule, revue de votre cloud, de vos pipelines CI/CD, de la sécurité, des coûts et de la supervision, et entretiens courts avec votre équipe.",
     },
     {
-      title: "Semaine 2 · Plan d’action",
+      title: "Puis · Plan d’action",
       copy: "Un rapport priorisé : risques, gains rapides, économies cloud estimées et feuille de route sur 90 jours, avec l’effort de chaque action.",
     },
     {
@@ -393,7 +395,7 @@ const fr = {
     intro: "L’audit est la première étape. Ensuite, vous choisissez comment nous travaillons ensemble, et la date de démarrage est fixée avec vous dans la proposition.",
     modelsTitle: "Les façons de travailler ensemble",
     embedded: "Ou un ingénieur DevOps dédié, intégré à votre équipe, dans vos outils et vos réunions : Slack ou Teams, Jira, GitHub ou GitLab.",
-    costLink: "Vous voulez seulement réduire votre facture AWS ? Découvrez notre [audit des coûts AWS](/cloud-costs/aws-cost-audit).",
+    costLink: "Vous voulez seulement réduire votre facture cloud ? Sur AWS, découvrez notre [audit des coûts AWS](/cloud-costs/aws-cost-audit) ; sur Azure ou Google Cloud, écrivez-nous.",
     hoursTitle: "Proches de vos horaires",
     hoursCopy: "De 0 à 1 heure de décalage avec l’Europe, de 2 à 3 heures avec le Golfe : vos réunions et vos mises en production se font pendant vos heures de bureau.",
     dataTitle: "Vos données restent dans votre Région",
@@ -418,14 +420,14 @@ const fr = {
       {
         question: "Que livre l'audit des coûts cloud ?",
         answer: [
-          "Une revue de votre compte AWS en deux semaines : réseau (NAT, endpoints, trafic inter-zones), calcul (dimensionnement, Spot, Savings Plans), stockage et bases de données.",
+          "Une revue gratuite de votre compte AWS : réseau (NAT, endpoints, trafic inter-zones), calcul (dimensionnement, Spot, Savings Plans), stockage et bases de données.",
           "Vous recevez une liste priorisée d'économies, avec pour chacune l'effort, le risque et le montant mensuel attendu.",
         ],
       },
       {
         question: "Travaillez-vous aussi sur Azure et Google Cloud ?",
         answer: [
-          "Oui. Les mêmes réglages par défaut existent (NAT, sortie de données, trafic entre zones, capacité inutilisée) ; les scénarios de cette page utilisent AWS car la plupart de nos clients y sont.",
+          "Oui. Les mêmes réglages par défaut existent (NAT, sortie de données, trafic entre zones, capacité inutilisée) ; les scénarios de cette page prennent les prix publics d’AWS comme exemple.",
         ],
       },
       {
@@ -472,7 +474,7 @@ const fr = {
       {
         question: "Combien coûte l’audit ?",
         answer: [
-          "Un forfait fixe, annoncé avant de commencer, selon la taille de votre environnement : nombre de comptes cloud, de services et de pipelines.",
+          "Rien : l’audit est gratuit.",
           "Après un premier appel gratuit de 30 minutes, vous recevez une proposition sous 48 heures ouvrées.",
         ],
       },
@@ -722,7 +724,7 @@ const fr = {
           ["Conformité facilitée", "ISO 27001, RGPD, loi tunisienne sur les données"],
         ],
         stack: ["OWASP ZAP", "Nmap", "Burp Suite", "Wazuh", "CrowdSec", "MFA"],
-        timeline: "Audit en 2 à 3 semaines, puis suivi mensuel",
+        timeline: "Audit gratuit, puis suivi mensuel",
         visual: {
           found: "Failles trouvées",
           report: [["Critique", 2], ["Élevée", 4], ["Moyenne", 6]],
@@ -2039,8 +2041,8 @@ const fr = {
 
   engagements: [
     {
-      title: "Audit",
-      copy: "Deux à trois semaines pour faire l’état des lieux de votre infrastructure, de votre sécurité ou de vos données, avec un plan d’action priorisé.",
+      title: "Audit gratuit",
+      copy: "Un état des lieux de votre infrastructure, de votre sécurité ou de vos données, avec un plan d’action priorisé.",
     },
     {
       title: "Projet",
@@ -2049,6 +2051,7 @@ const fr = {
     {
       title: "Infogérance",
       copy: "Au mois, pour vos applications et votre cloud : supervision, maintenance, mises à jour de sécurité et évolutions, avec un interlocuteur dédié.",
+      link: { route: "/infogerance", label: "Voir nos offres d’infogérance" },
     },
   ],
 
@@ -2077,14 +2080,14 @@ const fr = {
     formNote: "Formulaire de 2 minutes",
     kicker: "Formulaire projet",
     title: "Parlez-nous de votre projet",
-    copy: "Quelques lignes suffisent : votre contexte, ce qui bloque, votre échéance. Nous répondons sous 24 h ouvrées avec des questions précises, puis une proposition à prix fixe.",
+    copy: "Quelques lignes suffisent : votre contexte, ce qui bloque, votre échéance. Nous répondons sous 24 h ouvrées avec des questions précises, puis une proposition. L’audit est gratuit.",
     name: "Nom",
     company: "Entreprise",
     email: "E-mail professionnel",
     need: "Votre besoin",
     needPlaceholder: "Choisissez un sujet",
     needs: [
-      "Audit DevOps & cloud (2 semaines)",
+      "Audit DevOps & cloud gratuit",
       "Données industrielles / TRS / SCADA",
       "Suivi énergétique",
       "Maintenance prédictive",
@@ -2095,6 +2098,7 @@ const fr = {
       "Audit de sécurité",
       "Data / BI",
       "Revue des coûts GPU et Kubernetes",
+      "Infogérance / maintenance",
       "Autre",
     ],
     message: "Message",
@@ -2132,7 +2136,7 @@ const fr = {
       {
         question: "Comment chiffrez-vous une mission ?",
         answer: [
-          "Après un premier échange gratuit, nous proposons un périmètre et un prix fixe pour les audits et les projets.",
+          "Les audits sont gratuits. Pour les projets, après un premier échange gratuit, nous proposons un périmètre et un prix fixe.",
           "L’accompagnement continu (run) est facturé au mois, avec un volume d’heures défini.",
         ],
       },
@@ -2155,7 +2159,7 @@ const fr = {
         answer: [
           "Oui. Lorsque nous traitons des données personnelles pour votre compte, nous signons un accord de traitement des données (article 28 du RGPD) avant le début des travaux.",
           "Nous sommes basés en Tunisie, hors de l’UE : tout accès de notre équipe est encadré par les clauses contractuelles types de la Commission européenne.",
-          "Les données de production peuvent rester hébergées dans l’UE (par exemple AWS Paris ou Francfort) ou sur vos propres serveurs : nous déployons là où votre conformité l’exige.",
+          "Les données de production peuvent rester hébergées dans l’UE (par exemple dans une région de Paris ou de Francfort chez AWS, Azure ou Google Cloud) ou sur vos propres serveurs : nous déployons là où votre conformité l’exige.",
         ],
       },
       {
@@ -2178,6 +2182,7 @@ const fr = {
   ...frDevopsTrends,
   ...frGpuCosts,
   ...frCostAudit,
+  ...frManaged,
 };
 
 export default fr;

@@ -169,7 +169,7 @@ const natInstanceFr = {
       {
         question: "Pouvez-vous le faire dans nos comptes ?",
         answer: [
-          "Oui. C’est l’un des contrôles de notre audit de coûts AWS en deux semaines : nous mesurons d’abord le trafic NAT de chaque compte, puis livrons le changement Terraform que vous pouvez relire.",
+          "Oui. C’est l’un des contrôles de notre audit gratuit des coûts AWS : nous mesurons d’abord le trafic NAT de chaque compte, puis livrons le changement Terraform que vous pouvez relire.",
         ],
       },
     ],

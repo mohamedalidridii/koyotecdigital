@@ -127,28 +127,6 @@ export default function FounderProfile() {
       </section>
 
       <section className={styles.section}>
-        <Head header={f.timeline.header} />
-        <div className={`container ${styles.split}`}>
-          <div>
-            <Copy>
-              <h2 className={styles.h2}>{f.timeline.title}</h2>
-            </Copy>
-            <div className={styles.portrait}>
-              <img src={asset("/images/founder/portrait.webp")} alt={f.portraitAlt} className={styles.photo} width="1280" height="1280" loading="lazy" />
-            </div>
-          </div>
-          <ol className={styles.timeline}>
-            {f.timeline.items.map((item) => (
-              <li key={item.year + item.text.slice(0, 12)}>
-                <span className={styles.year}>{item.year}</span>
-                <p>{item.text}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <section className={styles.section}>
         <Head header={f.photos.header} />
         <div className="container">
           {/* the photos live on the main site (/founder), same domain: one copy for the whole website */}
