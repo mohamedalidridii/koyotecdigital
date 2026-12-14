@@ -1275,6 +1275,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koyotec.digital/engineering/en/managed-services/ai-mlops/"/>
   </url>
   <url>
+    <loc>https://www.koyotec.digital/engineering/logiciel-sur-mesure/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.koyotec.digital/engineering/logiciel-sur-mesure/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koyotec.digital/engineering/en/custom-software-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koyotec.digital/engineering/en/custom-software-development/"/>
+  </url>
+  <url>
+    <loc>https://www.koyotec.digital/engineering/en/custom-software-development/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.koyotec.digital/engineering/logiciel-sur-mesure/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koyotec.digital/engineering/en/custom-software-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koyotec.digital/engineering/en/custom-software-development/"/>
+  </url>
+  <url>
+    <loc>https://www.koyotec.digital/engineering/application-mobile/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.koyotec.digital/engineering/application-mobile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koyotec.digital/engineering/en/mobile-app-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koyotec.digital/engineering/en/mobile-app-development/"/>
+  </url>
+  <url>
+    <loc>https://www.koyotec.digital/engineering/en/mobile-app-development/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.koyotec.digital/engineering/application-mobile/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koyotec.digital/engineering/en/mobile-app-development/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koyotec.digital/engineering/en/mobile-app-development/"/>
+  </url>
+  <url>
     <loc>https://www.koyotec.digital/blog/certification-aws-gratuite</loc>
     <lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.koyotec.digital/blog/certification-aws-gratuite"/>

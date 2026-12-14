@@ -99,6 +99,16 @@ const enManaged = {
           ],
           tools: ["AWS", "Azure", "Google Cloud", "Terraform", "Ansible", "Prometheus", "Grafana"],
         },
+        updated: "2026-12-14",
+        extra: {
+          header: ["Dedicated servers", "Linux"],
+          title: "Server management for your dedicated Linux servers.",
+          paras: [
+            "A dedicated server at a hosting provider or a machine on your premises: we take on the administration of your Linux servers.",
+            "Updates and security patches, backups with a restore procedure, monitoring and alerts, accounts and access, documented changes.",
+            "The free read-only audit first tells you what we can take over.",
+          ],
+        },
         when: {
           title: "Your cloud runs, but nobody has time to look after it.",
           paras: [
@@ -184,6 +194,7 @@ const enManaged = {
           paras: [
             "Outdated dependencies, no documentation, the only developer who knew the code has left: the classic story of an application a few years old.",
             "We start by reading the code and getting it running, then agree with you on what is urgent.",
+            "Starting from scratch? See [custom software development](/logiciel-sur-mesure) and [mobile app development](/application-mobile).",
           ],
         },
         faq: {
@@ -315,8 +326,9 @@ const enManaged = {
       },
 
       security: {
-        metaTitle: "Managed server and cloud security | Koyotec",
-        metaDescription: "Managed security: hardening, patching, access reviews, log monitoring with Wazuh and penetration tests for your servers and cloud.",
+        metaTitle: "Managed security and SOC for servers and cloud | Koyotec",
+        metaDescription: "Managed security: SOC and SIEM with Wazuh, patching, access reviews, penetration tests and NIS2 preparation for your servers and cloud.",
+        updated: "2026-12-14",
         short: "Server and cloud security",
         card: "Patches, access, logs and penetration tests.",
         kicker: "Managed IT security",
@@ -329,11 +341,20 @@ const enManaged = {
             { title: "Hardening", copy: "Server and cloud configurations reduced to what is needed." },
             { title: "Patching", copy: "Security updates for systems and dependencies." },
             { title: "Identity and access", copy: "Review of accounts, rights and keys." },
-            { title: "Logs and alerts", copy: "Collected and monitored with Wazuh." },
+            { title: "SOC and SIEM", copy: "Logs collected in a SIEM (Wazuh), alerts monitored by our SOC." },
             { title: "Testing, to a written scope", copy: "Audits and penetration tests, with ZAP scans of your web applications." },
             { title: "ISO 27001 preparation", copy: "Inventory, risk assessment, procedures and evidence to gather before the certification audit." },
           ],
           tools: ["Wazuh", "ZAP", "Terraform", "Ansible", "AWS", "Azure", "Google Cloud"],
+        },
+        extra: {
+          header: ["NIS2", "Getting ready"],
+          title: "NIS2 readiness: your systems and your evidence.",
+          paras: [
+            "The EU’s NIS2 directive extends cybersecurity duties to companies classed as “essential” or “important” by sector and size. As of 14 December 2026, the French law transposing it has not been promulgated (a joint parliamentary committee agreed its text on 10 December); implementing decrees will follow.",
+            "It asks for risk analysis, incident handling, business continuity including backups, access control and supplier security, and for significant incidents to be reported: an early warning within 24 hours and a notification within 72 hours of becoming aware, then a final report within a month.",
+            "We take on the technical side (hardening, patching, access, logs, testing) and prepare the inventory, risk assessment, procedures and evidence with you. Whether NIS2 applies to you is a question for your legal adviser.",
+          ],
         },
         when: {
           title: "An audit report nobody acts on protects nobody.",
@@ -346,6 +367,7 @@ const enManaged = {
           header: ["FAQ / Security", "Common questions"],
           title: "Your questions about managed security",
           items: [
+            { question: "Do you offer a managed SOC?", answer: ["Yes, with a SIEM (Wazuh) for the logs of your servers and cloud. The hours covered and how you are alerted are written in the proposal."] },
             { question: "Do you run penetration tests?", answer: ["Yes, on a written scope and with your authorisation before we start."] },
             { question: "Do you help us get ISO 27001?", answer: ["We help you prepare: inventory, risk assessment, procedures and evidence. The certificate itself is issued by an accredited body."] },
             { question: "How do you access our systems?", answer: ["With controlled, logged access, and read-only during the audit."] },

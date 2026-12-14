@@ -42,8 +42,8 @@ const MESH = {
   },
   security: {
     edges: [[0, 1], [0, 2], [2, 3], [3, 4], [0, 4], [2, 5], [3, 5], [1, 5]],
-    fr: { title: SCOPE_FR, center: "Serveurs et cloud", nodes: ["Durcissement", "Correctifs", "Identités et accès", "Journaux et alertes", "Tests d’intrusion", "ISO 27001"] },
-    en: { title: SCOPE_EN, center: "Servers and cloud", nodes: ["Hardening", "Patching", "Identity and access", "Logs and alerts", "Penetration tests", "ISO 27001"] },
+    fr: { title: SCOPE_FR, center: "Serveurs et cloud", nodes: ["Durcissement", "Correctifs", "Identités et accès", "SOC et SIEM", "Tests d’intrusion", "ISO 27001"] },
+    en: { title: SCOPE_EN, center: "Servers and cloud", nodes: ["Hardening", "Patching", "Identity and access", "SOC and SIEM", "Penetration tests", "ISO 27001"] },
   },
   ai: {
     edges: [[0, 1], [1, 2], [2, 3], [1, 5], [1, 4], [3, 4], [3, 5]],

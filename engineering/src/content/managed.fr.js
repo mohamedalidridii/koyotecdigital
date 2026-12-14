@@ -38,8 +38,9 @@ const frManaged = {
     },
 
     hub: {
-      metaTitle: "Infogérance PME : cloud, applications et sites | Koyotec",
-      metaDescription: "Prestataire d’infogérance : supervision, maintenance et mises à jour de sécurité de votre cloud, de vos applications, de vos sites et de vos données.",
+      metaTitle: "Infogérance informatique PME : cloud, apps, sites | Koyotec",
+      metaDescription: "Prestataire informatique et d’infogérance : supervision, maintenance et mises à jour de sécurité de votre cloud, de vos applications et de vos sites.",
+      updated: "2026-12-14",
       kicker: "Prestataire d’infogérance · PME et startups",
       title: "Infogérance",
       subtitle: "cloud, applications, sites et données",
@@ -50,7 +51,7 @@ const frManaged = {
         header: ["L’infogérance", "En clair"],
         title: "Nous faisons tourner vos systèmes, vous décidez.",
         paras: [
-          "L’infogérance consiste à confier à un prestataire l’exploitation d’une partie de votre informatique : la surveiller, la tenir à jour, la réparer et la faire évoluer.",
+          "L’infogérance informatique consiste à confier à un prestataire l’exploitation d’une partie de vos systèmes : la surveiller, la tenir à jour, la réparer et la faire évoluer.",
           "Nous écrivons le périmètre avant de commencer. Ce que nous construisons est écrit en code et documenté : votre équipe peut le reprendre.",
         ],
       },
@@ -69,6 +70,7 @@ const frManaged = {
         title: "Vos questions sur l’infogérance",
         items: [
           { question: "Quelle différence entre infogérance et TMA ?", answer: ["La TMA (tierce maintenance applicative) porte sur les applications. L’infogérance peut aussi couvrir le cloud, les sites web et les données."] },
+          { question: "Êtes-vous un prestataire informatique pour les PME ?", answer: ["Oui, pour vos serveurs Linux, votre cloud, vos applications, vos sites et vos données, à distance depuis Tunis. Le périmètre est écrit avant de commencer."] },
           { question: "Combien coûte l’infogérance ?", answer: ["Cela dépend du périmètre : nombre d’applications et d’environnements, rythme des évolutions, niveau de suivi attendu.", "Après un premier appel gratuit de 30 minutes, vous recevez une proposition sous 48 heures ouvrées."] },
           { question: "Reprenez-vous un système construit par d’autres ?", answer: ["Oui, après un audit gratuit en accès lecture seule : il dit ce que nous pouvons reprendre. Pour un site web, c’est un état des lieux du code, de la performance et du référencement."] },
           { question: "L’audit nous engage-t-il pour la suite ?", answer: ["Non. L’audit est gratuit et le rapport vous appartient. Ensuite, vous décidez si nous continuons ensemble, en projet ou en accompagnement mensuel."] },
@@ -98,6 +100,17 @@ const frManaged = {
             { title: "Interlocuteur dédié", copy: "Un ingénieur qui connaît votre plateforme et travaille dans vos outils : Slack ou Teams, Jira, GitHub ou GitLab." },
           ],
           tools: ["AWS", "Azure", "Google Cloud", "Terraform", "Ansible", "Prometheus", "Grafana"],
+        },
+        updated: "2026-12-14",
+        // serveurs Linux confirmés par le fondateur le 14 déc. ; rien sur Windows
+        extra: {
+          header: ["Serveurs dédiés", "Linux"],
+          title: "Infogérance serveur dédié : vos serveurs Linux administrés.",
+          paras: [
+            "Serveur dédié chez un hébergeur ou machine dans vos locaux : nous prenons en charge l’administration de vos serveurs Linux.",
+            "Mises à jour et correctifs de sécurité, sauvegardes avec la procédure de restauration, supervision et alertes, comptes et accès, changements documentés.",
+            "L’audit gratuit, en lecture seule, dit d’abord ce que nous pouvons reprendre.",
+          ],
         },
         when: {
           title: "Votre cloud tourne, mais personne n’a le temps de s’en occuper.",
@@ -184,6 +197,7 @@ const frManaged = {
           paras: [
             "Dépendances dépassées, documentation absente, un seul développeur qui connaissait le code et qui est parti : c’est le cas classique d’une application de quelques années.",
             "Nous commençons par lire le code et faire tourner l’application, puis nous fixons avec vous ce qui est urgent.",
+            "Vous partez d’une page blanche ? Voyez nos pages [logiciel sur mesure](/logiciel-sur-mesure) et [application mobile](/application-mobile).",
           ],
         },
         faq: {
@@ -316,8 +330,9 @@ const frManaged = {
       },
 
       security: {
-        metaTitle: "Infogérance sécurité serveurs et cloud | Koyotec",
-        metaDescription: "Infogérance sécurité : durcissement, correctifs, accès, journaux surveillés avec Wazuh et tests d’intrusion pour vos serveurs et votre cloud.",
+        metaTitle: "Infogérance sécurité et SOC : serveurs et cloud | Koyotec",
+        metaDescription: "Infogérance sécurité : SOC et SIEM avec Wazuh, correctifs, accès, tests d’intrusion et préparation NIS2 pour vos serveurs et votre cloud.",
+        updated: "2026-12-14",
         short: "Sécurité serveurs et cloud",
         card: "Correctifs, accès, journaux et tests d’intrusion.",
         kicker: "Infogérance sécurité informatique",
@@ -330,11 +345,22 @@ const frManaged = {
             { title: "Durcissement", copy: "Des configurations de serveurs et de cloud réduites au nécessaire." },
             { title: "Correctifs", copy: "Mises à jour de sécurité des systèmes et des dépendances." },
             { title: "Identités et accès", copy: "Revue des comptes, des droits et des clés." },
-            { title: "Journaux et alertes", copy: "Collecte et surveillance avec Wazuh." },
+            { title: "SOC et SIEM", copy: "Journaux collectés dans un SIEM (Wazuh), alertes suivies par notre SOC." },
             { title: "Tests, sur périmètre écrit", copy: "Audits et tests d’intrusion, avec des analyses ZAP sur vos applications web." },
             { title: "Préparation ISO 27001", copy: "Inventaire, analyse des risques, procédures et preuves à réunir avant l’audit de certification." },
           ],
           tools: ["Wazuh", "ZAP", "Terraform", "Ansible", "AWS", "Azure", "Google Cloud"],
+        },
+        // NIS2 : SOC, SIEM et accompagnement confirmés le 14 déc. Aucune heure de couverture donnée : ne rien dire du 24 h/24.
+        // La phrase sur la loi française est datée : à relire dès sa promulgation.
+        extra: {
+          header: ["NIS2", "Se préparer"],
+          title: "Accompagnement NIS2 : préparer vos systèmes et vos preuves.",
+          paras: [
+            "La directive européenne NIS2 étend les obligations de cybersécurité à des entreprises classées « essentielles » ou « importantes » selon leur secteur et leur taille. Au 14 décembre 2026, la loi française qui la transpose n’est pas encore promulguée (texte arrêté en commission mixte paritaire le 10 décembre) ; des décrets d’application suivront.",
+            "Elle demande notamment d’analyser les risques, de traiter les incidents, d’assurer la continuité et les sauvegardes, de maîtriser les accès et la sécurité des fournisseurs, et de signaler les incidents importants : première alerte sous 24 heures et notification sous 72 heures après en avoir eu connaissance, puis un rapport final dans le mois qui suit.",
+            "Nous prenons en charge la partie technique (durcissement, correctifs, accès, journaux, tests) et préparons avec vous l’inventaire, l’analyse des risques, les procédures et les preuves. Votre conseil juridique pourra confirmer si NIS2 s’applique à vous.",
+          ],
         },
         when: {
           title: "Un rapport d’audit sans suite ne protège personne.",
@@ -347,6 +373,7 @@ const frManaged = {
           header: ["FAQ / Sécurité", "Questions fréquentes"],
           title: "Vos questions sur l’infogérance sécurité",
           items: [
+            { question: "Proposez-vous un SOC managé ?", answer: ["Oui, avec un SIEM (Wazuh) pour les journaux de vos serveurs et de votre cloud. Les heures couvertes et la façon de vous prévenir sont écrites dans la proposition."] },
             { question: "Faites-vous des tests d’intrusion ?", answer: ["Oui, sur un périmètre écrit et avec votre autorisation avant de commencer."] },
             { question: "Nous aidez-vous à obtenir l’ISO 27001 ?", answer: ["Nous vous aidons à la préparer : inventaire, analyse des risques, procédures et preuves. La certification elle-même est délivrée par un organisme accrédité."] },
             { question: "Comment accédez-vous à nos systèmes ?", answer: ["Avec des accès contrôlés et tracés, et en lecture seule pendant l’audit."] },

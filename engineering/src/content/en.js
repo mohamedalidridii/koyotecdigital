@@ -6,6 +6,7 @@ import enDevopsTrends from "./devopsTrends.en";
 import enGpuCosts from "./gpuCosts.en";
 import enCostAudit from "./costAudit.en";
 import enManaged from "./managed.en";
+import enSoftware from "./software.en";
 
 const en = {
   lang: "en",
@@ -82,6 +83,8 @@ const en = {
     { route: "/", label: "Home" },
     { route: "/cloud", label: "Cloud" },
     { route: "/infogerance", label: "Managed services" },
+    { route: "/logiciel-sur-mesure", label: "Custom software" },
+    { route: "/application-mobile", label: "Mobile apps" },
     { route: "/cloud-costs", label: "Cloud costs" },
     { route: "/nearshore", label: "Free audit" },
     { route: "/devops", label: "DevOps cases" },
@@ -2093,6 +2096,7 @@ const en = {
       "Data / BI",
       "GPU & Kubernetes cost review",
       "Managed services / maintenance",
+      "Custom software / mobile app",
       "Other",
     ],
     message: "Message",
@@ -2177,6 +2181,7 @@ const en = {
   ...enGpuCosts,
   ...enCostAudit,
   ...enManaged,
+  ...enSoftware,
 };
 
 export default en;

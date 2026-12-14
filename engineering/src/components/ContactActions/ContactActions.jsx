@@ -67,9 +67,9 @@ const REQUIRED = ["name", "email", "message"];
 // ?need=… on links to this page pre-selects the topic (index into contactForm.needs, same order in fr/en).
 // devops-audit = the free DevOps & cloud audit (the offer); audit = the cloud cost audit (cost pages);
 // gpu-cost = the GPU & Kubernetes cost review (GPU guide, DevOps trends guide, GPU case); infogerance = the
-// managed-services pages. New topics go just
+// managed-services pages; software and mobile = the custom-software and mobile-app pages. New topics go just
 // before "Other", which stays last.
-const NEED_KEYS = { "devops-audit": 0, iiot: 1, energy: 2, maintenance: 3, ai: 4, cloud: 5, devops: 5, kubernetes: 6, audit: 7, security: 8, data: 9, "gpu-cost": 10, infogerance: 11 };
+const NEED_KEYS = { "devops-audit": 0, iiot: 1, energy: 2, maintenance: 3, ai: 4, cloud: 5, devops: 5, kubernetes: 6, audit: 7, security: 8, data: 9, "gpu-cost": 10, infogerance: 11, software: 12, mobile: 12 };
 
 // reads ?need=… (useSearchParams must sit under a Suspense boundary in a prerendered page)
 function NeedFromUrl({ needs, onNeed }) {

@@ -7,6 +7,7 @@ import frDevopsTrends from "./devopsTrends.fr";
 import frGpuCosts from "./gpuCosts.fr";
 import frCostAudit from "./costAudit.fr";
 import frManaged from "./managed.fr";
+import frSoftware from "./software.fr";
 
 const fr = {
   lang: "fr",
@@ -86,6 +87,8 @@ const fr = {
     { route: "/", label: "Accueil" },
     { route: "/cloud", label: "Cloud" },
     { route: "/infogerance", label: "Infogérance" },
+    { route: "/logiciel-sur-mesure", label: "Logiciel sur mesure" },
+    { route: "/application-mobile", label: "Application mobile" },
     { route: "/cloud-costs", label: "Coûts cloud" },
     { route: "/nearshore", label: "Audit gratuit" },
     { route: "/devops", label: "Cas DevOps" },
@@ -2099,6 +2102,7 @@ const fr = {
       "Data / BI",
       "Revue des coûts GPU et Kubernetes",
       "Infogérance / maintenance",
+      "Logiciel sur mesure / application mobile",
       "Autre",
     ],
     message: "Message",
@@ -2183,6 +2187,7 @@ const fr = {
   ...frGpuCosts,
   ...frCostAudit,
   ...frManaged,
+  ...frSoftware,
 };
 
 export default fr;

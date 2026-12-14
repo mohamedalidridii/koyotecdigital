@@ -33,7 +33,7 @@ export default function ManagedPage({ lang, pageKey }) {
     { name: common.hubName, route: MANAGED_BASE },
   ];
   if (entry) crumbs.push({ name: page.short, route });
-  const schema = serviceSchema({ lang, route, name, serviceType: common.hubName, description: page.metaDescription, areaServed: AREA, crumbs, dateModified: UPDATED });
+  const schema = serviceSchema({ lang, route, name, serviceType: common.hubName, description: page.metaDescription, areaServed: AREA, crumbs, dateModified: page.updated || UPDATED });
 
   const cta = {
     href: localize(lang, "/contact/?need=infogerance#project-form"),
@@ -78,6 +78,7 @@ export default function ManagedPage({ lang, pageKey }) {
       {entry ? null : <Explainer block={page.explain} />}
       <Services block={{ header: common.includedHeader, ...page.services, tools: toolsOf(page, lang) }} />
       {entry ? <Explainer block={{ header: common.whenHeader, ...page.when }} /> : null}
+      {page.extra ? <Explainer block={page.extra} /> : null}
       <Process block={entry?.web ? common.processWeb : common.processAudit} />
       {entry ? null : <Founder />}
       <FAQ block={page.faq} />

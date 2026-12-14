@@ -1,6 +1,7 @@
 import fr from "@/content/fr";
 import en from "@/content/en";
 import { MANAGED_BASE, MANAGED_BASE_EN, MANAGED_PAGES } from "@/lib/managedPages";
+import { SOFTWARE_PAGES } from "@/lib/softwarePages";
 
 export const DICTS = { fr, en };
 
@@ -17,6 +18,7 @@ export const EN_SLUGS = {
   "/cloud/migration-cloud-tunisie": "/cloud/cloud-migration-tunisia",
   [MANAGED_BASE]: MANAGED_BASE_EN,
   ...Object.fromEntries(MANAGED_PAGES.map((p) => [`${MANAGED_BASE}/${p.slug}`, `${MANAGED_BASE_EN}/${p.en}`])),
+  ...Object.fromEntries(SOFTWARE_PAGES.map((p) => [p.slug, p.en])),
 };
 const FR_SLUGS = Object.fromEntries(Object.entries(EN_SLUGS).map(([fr, en]) => [en, fr]));
 

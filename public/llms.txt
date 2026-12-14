@@ -27,6 +27,8 @@ Full text of the main pages: https://www.koyotec.digital/llms-full.txt
 - [Koyotec Engineering](https://www.koyotec.digital/engineering/en/): Our technical arm designs, ships and secures the systems your business runs on.
 - [Cloud in Tunisia & France](https://www.koyotec.digital/engineering/en/cloud/): AWS, Azure and Google Cloud: migration, AWS consulting in Tunisia and a nearshore team for France, explained plainly.
 - [Managed services](https://www.koyotec.digital/engineering/en/managed-services/): AWS, Azure and GCP cloud, Kubernetes and DevOps, application maintenance, websites, e-commerce, data and BI, security and AI: one page per need.
+- [Custom software development](https://www.koyotec.digital/engineering/en/custom-software-development/): Business applications, client portals, dashboards, integrations and takeover of existing software: written scope, fixed price, code handed over.
+- [Mobile app development](https://www.koyotec.digital/engineering/en/mobile-app-development/): Custom iOS and Android apps, from mockup to publication on the App Store and Google Play, with maintenance.
 - [AWS cost optimization audit](https://www.koyotec.digital/engineering/en/cloud-costs/aws-cost-audit/): A free AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access.
 - [Med Ali Dridi, founder](https://www.koyotec.digital/engineering/en/medalydridi/): Founder of KOYOTEC, cloud & DevOps engineer and AI/cloud business strategist: path, talks and public profiles.
 
@@ -58,6 +60,8 @@ Full text of the main pages: https://www.koyotec.digital/llms-full.txt
 - [Koyotec Engineering](https://www.koyotec.digital/engineering/): Notre pôle technique conçoit, déploie et sécurise les systèmes qui font tourner votre entreprise.
 - [Cloud Tunisie & France](https://www.koyotec.digital/engineering/cloud/): Cloud AWS, Azure et Google Cloud : migration, consultant AWS en Tunisie et équipe nearshore pour la France, expliqués simplement.
 - [Infogérance](https://www.koyotec.digital/engineering/infogerance/): Cloud AWS, Azure et GCP, Kubernetes et DevOps, applications (TMA), sites web, e-commerce, data et BI, sécurité et IA : une page par besoin.
+- [Logiciel sur mesure](https://www.koyotec.digital/engineering/logiciel-sur-mesure/): Applications métier, portails clients, tableaux de bord, intégrations et reprise d’applications : périmètre écrit, prix fixe, code remis au client.
+- [Application mobile](https://www.koyotec.digital/engineering/application-mobile/): Applications iOS et Android sur mesure, de la maquette à la publication sur l’App Store et Google Play, avec maintenance.
 - [Audit des coûts AWS](https://www.koyotec.digital/engineering/cloud-costs/aws-cost-audit/): Audit gratuit des coûts AWS, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Accès en lecture seule.
 - [Med Ali Dridi, fondateur](https://www.koyotec.digital/engineering/medalydridi/): Fondateur de KOYOTEC, ingénieur cloud et DevOps, stratège business IA et cloud : parcours, conférences et profils.
 

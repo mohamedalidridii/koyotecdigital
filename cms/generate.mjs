@@ -53,13 +53,15 @@ const AI_CASES = [
 const DEVOPS_CASES = ["oncall-copilot", "predictive-autoscaling", "iac-security-review", "self-healing-ci", "idp-scaffolder", "gpu-cost-optimization"];
 // the managed-services pages, [French slug, English slug]: same list as engineering/src/lib/managedPages.js
 const MANAGED = [["cloud", "cloud"], ["devops-kubernetes", "devops-kubernetes"], ["applicative", "applications"], ["site-web", "website"], ["e-commerce", "ecommerce"], ["data-bi", "data-bi"], ["securite", "security"], ["ia-mlops", "ai-mlops"]];
-const ENGINEERING_ROUTES = ["", "expertise", "cloud", "cloud/consultant-aws-tunisie", "cloud/migration-cloud-tunisie", "cloud/consultant-aws-france", "medalydridi", "systems", "ai", ...AI_CASES.map((s) => `ai/${s}`), "devops", ...DEVOPS_CASES.map((s) => `devops/${s}`), "work", "studio", "engagements", "nearshore", "cloud-costs", "cloud-costs/nat-instance", "cloud-costs/aws-cost-audit", "cloud-costs/kubernetes-gpu", "devops-trends-2027", "architecture", "contact", "infogerance", ...MANAGED.map(([fr]) => `infogerance/${fr}`)];
+const ENGINEERING_ROUTES = ["", "expertise", "cloud", "cloud/consultant-aws-tunisie", "cloud/migration-cloud-tunisie", "cloud/consultant-aws-france", "medalydridi", "systems", "ai", ...AI_CASES.map((s) => `ai/${s}`), "devops", ...DEVOPS_CASES.map((s) => `devops/${s}`), "work", "studio", "engagements", "nearshore", "cloud-costs", "cloud-costs/nat-instance", "cloud-costs/aws-cost-audit", "cloud-costs/kubernetes-gpu", "devops-trends-2027", "architecture", "contact", "infogerance", ...MANAGED.map(([fr]) => `infogerance/${fr}`), "logiciel-sur-mesure", "application-mobile"];
 // some Engineering pages have an English URL of their own (same map as EN_SLUGS in engineering/src/lib/i18n.js)
 const ENG_EN_SLUG = {
   "cloud/consultant-aws-france": "cloud/aws-consultant-france",
   "cloud/consultant-aws-tunisie": "cloud/aws-consultant-tunisia",
   "cloud/migration-cloud-tunisie": "cloud/cloud-migration-tunisia",
   infogerance: "managed-services",
+  "logiciel-sur-mesure": "custom-software-development",
+  "application-mobile": "mobile-app-development",
   ...Object.fromEntries(MANAGED.map(([fr, en]) => [`infogerance/${fr}`, `managed-services/${en}`])),
 };
 const engEn = (r) => { const bare = r.replace(/^\/|\/$/g, ""); return ENG_EN_SLUG[bare] ? r.replace(bare, ENG_EN_SLUG[bare]) : r; };
@@ -89,6 +91,8 @@ const SERVICES_MEGA = {
         ["/devops/", "Cas DevOps", "CI/CD, autoscaling, IaC, coûts GPU"],
       ] },
       { title: "IA et systèmes", items: [
+        ["/logiciel-sur-mesure/", "Logiciel sur mesure", "Applications métier, portails, intégrations"],
+        ["/application-mobile/", "Application mobile", "iOS et Android, de la maquette aux stores"],
         ["/ai/", "Cas IA", "Assistants RAG, agents, extraction de documents"],
         ["/systems/", "Systèmes", "Plateformes cloud, données et IoT industriel"],
         ["/architecture/", "Architecture", "Une plateforme cloud complète en 3D"],
@@ -123,6 +127,8 @@ const SERVICES_MEGA = {
         ["/devops/", "DevOps cases", "CI/CD, autoscaling, IaC, GPU costs"],
       ] },
       { title: "AI and systems", items: [
+        ["/logiciel-sur-mesure/", "Custom software", "Business apps, portals, integrations"],
+        ["/application-mobile/", "Mobile apps", "iOS and Android, from mockup to store"],
         ["/ai/", "AI cases", "RAG assistants, agents, document extraction"],
         ["/systems/", "Systems", "Cloud platforms, data and industrial IoT"],
         ["/architecture/", "Architecture", "A complete cloud platform in 3D"],
@@ -248,6 +254,10 @@ const SERVICE_ICON = {
   "/cloud-costs/": `<path d="${CLOUD}"/><path d="M12 8.5v8M13.8 10.4c-.3-.6-1-1-1.8-1-1 0-1.8.5-1.8 1.3 0 1.9 3.6.9 3.6 2.8 0 .8-.8 1.3-1.8 1.3-.8 0-1.5-.4-1.8-1"/>`,
   // DevOps: a git branch
   "/devops/": '<circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="8" r="2"/><path d="M6 8v8M18 10v1c0 3-3 5-10 6"/>',
+  // custom software: an app window with its modules
+  "/logiciel-sur-mesure/": '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h4v4H7zM14 13h3M14 17h3"/>',
+  // mobile app: a phone
+  "/application-mobile/": '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2M10 5.5h4"/>',
   // AI: sparkles
   "/ai/": '<path d="m11 3 2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/>',
   // systems: a database
@@ -1660,12 +1670,16 @@ ${bodyTracked}
     fr: [
       ["/engineering/cloud/", "Cloud Tunisie & France", "Cloud AWS, Azure et Google Cloud : migration, consultant AWS en Tunisie et équipe nearshore pour la France, expliqués simplement."],
       ["/engineering/infogerance/", "Infogérance", "Cloud AWS, Azure et GCP, Kubernetes et DevOps, applications (TMA), sites web, e-commerce, data et BI, sécurité et IA : une page par besoin."],
+      ["/engineering/logiciel-sur-mesure/", "Logiciel sur mesure", "Applications métier, portails clients, tableaux de bord, intégrations et reprise d’applications : périmètre écrit, prix fixe, code remis au client."],
+      ["/engineering/application-mobile/", "Application mobile", "Applications iOS et Android sur mesure, de la maquette à la publication sur l’App Store et Google Play, avec maintenance."],
       ["/engineering/cloud-costs/aws-cost-audit/", "Audit des coûts AWS", "Audit gratuit des coûts AWS, à partir de votre Cost and Usage Report : économies classées par effort, risque et montant mensuel. Accès en lecture seule."],
       ["/engineering/medalydridi/", "Med Ali Dridi, fondateur", "Fondateur de KOYOTEC, ingénieur cloud et DevOps, stratège business IA et cloud : parcours, conférences et profils."],
     ],
     en: [
       ["/engineering/en/cloud/", "Cloud in Tunisia & France", "AWS, Azure and Google Cloud: migration, AWS consulting in Tunisia and a nearshore team for France, explained plainly."],
       ["/engineering/en/managed-services/", "Managed services", "AWS, Azure and GCP cloud, Kubernetes and DevOps, application maintenance, websites, e-commerce, data and BI, security and AI: one page per need."],
+      ["/engineering/en/custom-software-development/", "Custom software development", "Business applications, client portals, dashboards, integrations and takeover of existing software: written scope, fixed price, code handed over."],
+      ["/engineering/en/mobile-app-development/", "Mobile app development", "Custom iOS and Android apps, from mockup to publication on the App Store and Google Play, with maintenance."],
       ["/engineering/en/cloud-costs/aws-cost-audit/", "AWS cost optimization audit", "A free AWS cost optimization audit from your Cost and Usage Report: savings ranked by effort, risk and monthly amount. Read-only access."],
       ["/engineering/en/medalydridi/", "Med Ali Dridi, founder", "Founder of KOYOTEC, cloud & DevOps engineer and AI/cloud business strategist: path, talks and public profiles."],
     ],
