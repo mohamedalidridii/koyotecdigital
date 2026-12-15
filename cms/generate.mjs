@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync, exists
 import { dirname, join, resolve } from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { softwareLlmsSections } from "./llms-engineering.mjs";
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -1755,6 +1756,9 @@ ${bodyTracked}
           `### ${plain(l.faq_h)}`, "", qa(l.faq), "",
         );
       }
+      // Engineering pages whose copy lives in engineering/src/content (cms/llms-engineering.mjs)
+      const engUrl = (r) => url("engineering", lang) + (lang === "fr" ? r : engEn(r)) + "/";
+      out.push(...softwareLlmsSections(root, lang, { software: engUrl("logiciel-sur-mesure"), mobile: engUrl("application-mobile") }));
       for (const a of blog[lang]) {
         out.push(
           `## ${plain(a.title)}`, `URL: ${SITE + artPath(lang, a)}`, `Date: ${a.updated || a.date}`, "",

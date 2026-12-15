@@ -402,6 +402,156 @@ Oui. Nous faisons d'abord un état des lieux (code, performance, SEO), puis nous
 **Dans quelles langues livrez-vous ?**
 En français, en anglais et en arabe, y compris les versions arabes de droite à gauche, avec les balises hreflang pour Google.
 
+## Logiciel sur mesure et applications métier
+URL: https://www.koyotec.digital/engineering/logiciel-sur-mesure/
+
+Quand les tableurs et les outils prêts à l’emploi ne correspondent plus à votre façon de travailler, nous développons une application sur mesure qui s’y adapte, pour des entreprises partout dans le monde.
+
+Réponse sous 24 h ouvrées · appel gratuit de 30 minutes · proposition sous 48 h ouvrées
+
+### Un logiciel métier qui suit vos règles.
+
+- Applications métier: Commandes, interventions, stocks ou dossiers : des écrans et des droits adaptés à chaque rôle de votre équipe.
+- Portails clients et partenaires: Vos clients et partenaires suivent leurs demandes et leurs documents en ligne.
+- Tableaux de bord: Vos données réunies au même endroit, avec des indicateurs définis avec vous.
+- Intégrations et API: Le logiciel échange avec votre site, vos outils existants ou vos équipements.
+- Reprise et modernisation: Une application vieillissante à reprendre, à moderniser ou à remplacer par étapes.
+- Fonctions d’IA: Recherche dans vos documents, extraction de données ou assistant, là où cela fait gagner du temps.
+
+### Vos équipes doivent contourner vos outils.
+
+Une même information saisie plusieurs fois, un tableur central qu’une seule personne comprend, des exports faits à la main chaque semaine, des abonnements qui ne communiquent pas entre eux : voilà les signes.
+
+C’est le moment d’écrire ce qu’un logiciel devrait faire pour vous. Si un outil existant suffit, nous vous le disons.
+
+### Faut-il vraiment du sur mesure ?
+
+Pas toujours. Pour un besoin courant, un logiciel existant démarre plus vite et coûte souvent moins cher.
+
+- Votre façon de travailler
+  - Logiciel prêt à l’emploi: Vous vous adaptez à l’outil.
+  - Logiciel sur mesure: L’outil suit vos règles.
+- Démarrage
+  - Logiciel prêt à l’emploi: Rapide : il existe déjà.
+  - Logiciel sur mesure: Après la conception et le développement.
+- Coût
+  - Logiciel prêt à l’emploi: Un abonnement ou une licence, souvent par utilisateur.
+  - Logiciel sur mesure: Un projet à prix fixe, puis l’hébergement et la maintenance.
+- Code source
+  - Logiciel prêt à l’emploi: Il reste en général à l’éditeur.
+  - Logiciel sur mesure: Il vous est remis.
+- À choisir quand
+  - Logiciel prêt à l’emploi: Le besoin est le même que partout : comptabilité, paie, messagerie.
+  - Logiciel sur mesure: Le besoin vous est propre, ou aucun outil ne le couvre correctement.
+
+Les deux se combinent : un logiciel du marché peut être relié à ce que nous développons.
+
+### Un périmètre écrit avant la première ligne de code.
+
+Vous savez ce que vous aurez, et à quel prix, avant de vous engager.
+
+1. Premier échange: 30 minutes gratuites pour comprendre votre métier et le problème à résoudre. Réponse sous 24 h ouvrées.
+2. Périmètre et prix fixe: Nous décrivons par écrit les fonctionnalités de la première version, le calendrier et les livrables. Proposition sous 48 h ouvrées.
+3. Développement et livraison: Vous validez les maquettes, puis suivez l’avancement en préproduction. Le code, les accès et la documentation vous sont remis.
+
+### Vos questions sur le développement sur mesure
+
+**Combien coûte un logiciel sur mesure ?**
+Cela dépend des fonctions, du nombre de rôles et des systèmes à relier. Après un premier appel gratuit de 30 minutes, vous recevez un périmètre écrit et un prix fixe.
+Pour limiter le risque, vous pouvez commencer par une première version réduite.
+
+**Combien de temps faut-il ?**
+Cela dépend du périmètre. La proposition fixe le calendrier et les livrables avant le début.
+
+**Recevons-nous le code source ?**
+Oui. Le code source, les accès et la documentation vous sont remis.
+
+**Reprenez-vous un logiciel développé par d’autres ?**
+Oui, après un audit gratuit en accès lecture seule : code, dépendances et mise en production. Si la technologie n’est pas dans nos compétences, nous vous le disons avant de commencer.
+
+**Nos données peuvent-elles être hébergées en Europe ?**
+Oui, si vous le souhaitez : dans une région européenne d’AWS, d’Azure ou de Google Cloud, par exemple à Paris.
+Nous y accédons à distance depuis Tunis, avec des accès contrôlés et tracés. Pour des données personnelles, le RGPD considère cet accès comme un transfert hors de l’Union européenne, à encadrer par contrat.
+
+**Travaillez-vous avec des entreprises en France ?**
+Oui. Nous travaillons depuis Tunis avec des entreprises en Europe, dans le Golfe, en Asie et en Afrique ; les clients de KOYOTEC sont notamment en France, en Allemagne et au Canada. Tunis est à la même heure que Paris en hiver, avec une heure de moins en été.
+
+## Agence application mobile iOS et Android
+URL: https://www.koyotec.digital/engineering/application-mobile/
+
+Nous concevons et développons l’application que vos clients ou vos équipes ouvrent sur leur téléphone, avec l’API, la base de données et le back-office qui vont avec, pour des entreprises partout dans le monde.
+
+Réponse sous 24 h ouvrées · appel gratuit de 30 minutes · proposition sous 48 h ouvrées
+
+### Ce que comprend le développement de votre application.
+
+- Parcours et maquettes: Les écrans et les parcours, validés avec vous avant le code.
+- iOS et Android: Une application pour les iPhone et pour les téléphones Android.
+- API et données: Les comptes utilisateurs, la base de données et les échanges avec vos systèmes.
+- Back-office: Une interface web pour gérer le contenu, les utilisateurs et les demandes.
+- Publication sur les stores: Fiches App Store et Google Play, comptes développeur à votre nom, envoi en validation.
+- Maintenance: Correctifs, adaptation aux nouvelles versions d’iOS et d’Android et évolutions, au mois si vous le souhaitez.
+
+### Quand une application vaut mieux qu’un site.
+
+Vos clients reviennent souvent, vos équipes travaillent sur le terrain, vous avez besoin de l’appareil photo, de la position ou d’un mode hors ligne, ou de prévenir vos utilisateurs au bon moment.
+
+Sinon, un site rapide et adapté au mobile suffit souvent, et coûte moins cher. Nous vous le disons au premier échange.
+
+### Site web ou application mobile ?
+
+Les deux s’ouvrent sur un téléphone, mais ne rendent pas les mêmes services.
+
+- Installation
+  - Site web adapté au mobile: Aucune : un lien suffit.
+  - Application mobile: Depuis l’App Store ou Google Play.
+- Être trouvé
+  - Site web adapté au mobile: Sur Google, page par page.
+  - Application mobile: Par sa fiche dans les stores et par votre communication.
+- Notifications
+  - Site web adapté au mobile: Possibles ; sur iPhone, le site doit d’abord être ajouté à l’écran d’accueil.
+  - Application mobile: Natives, avec l’accord de l’utilisateur.
+- Hors ligne et fonctions du téléphone
+  - Site web adapté au mobile: Possible, mais limité.
+  - Application mobile: Mode hors ligne, appareil photo, position, Bluetooth.
+- À choisir quand
+  - Site web adapté au mobile: Il s’agit de présenter, de vendre ou de recevoir des demandes.
+  - Application mobile: L’usage est fréquent, sur le terrain, ou dépend du téléphone.
+
+Les deux peuvent partager la même base de données et le même back-office.
+
+### Des écrans validés avant le code.
+
+Vous savez ce que l’application fera, et à quel prix, avant de vous engager.
+
+1. Premier échange: 30 minutes gratuites pour comprendre qui utilisera l’application, et pourquoi. Réponse sous 24 h ouvrées.
+2. Périmètre et prix fixe: Nous décrivons par écrit les écrans et les fonctionnalités de la première version, le calendrier et les livrables. Proposition sous 48 h ouvrées.
+3. Maquettes, tests et publication: Vous validez les maquettes et essayez les versions de test sur votre téléphone, puis nous préparons la publication sur les stores.
+
+### Vos questions sur la création d’application mobile
+
+**Combien coûte la création d’une application mobile ?**
+Cela dépend des écrans, des fonctions (paiement, carte, mode hors ligne) et du serveur à construire. Après un premier appel gratuit de 30 minutes, vous recevez un périmètre écrit et un prix fixe.
+
+**Faut-il développer pour iOS, Android ou les deux ?**
+Les deux dans la plupart des cas, car vos utilisateurs n’ont pas tous le même téléphone. Si les vôtres utilisent tous le même système, une seule version peut suffire : nous en parlons au premier échange.
+
+**Avec quelle technologie ?**
+Nous la choisissons selon l’application et nous l’expliquons dans la proposition, avec ce que ce choix implique pour la maintenance.
+
+**Faut-il des comptes développeur Apple et Google ?**
+Oui, pour publier : l’Apple Developer Program coûte 99 USD par an et le compte Google Play 25 USD, une seule fois.
+Pour un compte au nom de votre entreprise, les deux demandent un numéro D-U-N-S, gratuit dans la plupart des pays. Son obtention peut prendre quelques semaines : il faut le demander tôt.
+
+**Peut-on publier notre site web sous forme d’application ?**
+Rarement tel quel : Apple demande qu’une application apporte plus qu’un site web réemballé (règle 4.2 de ses directives). Si votre besoin tient dans un site, un bon site mobile suffit.
+
+**Recevons-nous le code source ?**
+Oui. Le code source, les accès et la documentation vous sont remis.
+
+**Que se passe-t-il après la publication ?**
+iOS et Android changent chaque année : une application doit être tenue à jour. Nous pouvons en assurer la maintenance au mois.
+
 ## Certification AWS gratuite en 2026 : les programmes officiels pour obtenir un voucher
 URL: https://www.koyotec.digital/blog/certification-aws-gratuite
 Date: 2026-11-14
@@ -1052,6 +1202,156 @@ Yes. We first review the code, speed and SEO, then suggest fixing, extending or 
 
 **Can you build Arabic (right-to-left) websites?**
 Yes. We build Arabic right-to-left versions alongside English and French, with hreflang tags for Google.
+
+## Custom software development company
+URL: https://www.koyotec.digital/engineering/en/custom-software-development/
+
+When spreadsheets and off-the-shelf tools stop matching how your team works, we build the application that does, for companies anywhere in the world.
+
+Reply within 24 business hours · free 30-minute call · proposal within 48 business hours
+
+### Business software that follows your rules.
+
+- Business applications: Orders, field jobs, stock or case files: screens and permissions shaped around each role in your team.
+- Client and partner portals: Your clients and partners follow their requests and documents online.
+- Dashboards: Your data in one place, with indicators we define with you.
+- Integrations and APIs: The software exchanges data with your website, your existing tools or your equipment.
+- Takeover and modernisation: An ageing application to take over, modernise or replace step by step.
+- AI features: Search across your documents, data extraction or an assistant, where it saves time.
+
+### Your team has to work around its tools.
+
+The same information typed in several places, one master spreadsheet only one person understands, manual exports every week, subscriptions that don’t talk to each other.
+
+That is the moment to write down what your software should do for you. If an existing tool is enough, we’ll tell you.
+
+### Do you really need custom software?
+
+Not always. For a common need, an existing product starts faster and often costs less.
+
+- How you work
+  - Off-the-shelf software: You adapt to the tool.
+  - Custom software: The tool follows your rules.
+- Getting started
+  - Off-the-shelf software: Fast: it already exists.
+  - Custom software: After design and development.
+- Cost
+  - Off-the-shelf software: A subscription or licence, often per user.
+  - Custom software: A fixed-price project, then hosting and maintenance.
+- Source code
+  - Off-the-shelf software: Usually stays with the vendor.
+  - Custom software: Handed over to you.
+- Choose it when
+  - Off-the-shelf software: Your need is the same as everyone’s: accounting, payroll, email.
+  - Custom software: Your need is specific, or no tool covers it properly.
+
+The two can be combined: an existing product can be connected to what we build.
+
+### A written scope before the first line of code.
+
+You know what you get, and for how much, before you commit.
+
+1. First call: 30 minutes, free, to understand your business and the problem to solve. Reply within 24 business hours.
+2. Scope and fixed price: We write down the features of the first version, the timeline and the deliverables. Proposal within 48 business hours.
+3. Build and handover: You approve the mockups, then follow progress on a staging environment. Code, access and documentation are handed over.
+
+### Your questions about custom software development
+
+**How much does custom software cost?**
+It depends on the features, the number of roles and the systems to connect. After a free 30-minute call, you receive a written scope and a fixed price.
+To limit the risk, you can start with a smaller first version.
+
+**How long does it take?**
+It depends on the scope. The proposal sets the timeline and the deliverables before we start.
+
+**Do we get the source code?**
+Yes. The source code, access and documentation are handed over to you.
+
+**Can you take over software built by someone else?**
+Yes, after a free audit with read-only access: code, dependencies and deployment. If the technology is outside our skills, we’ll tell you before we start.
+
+**Can our data be hosted in Europe?**
+Yes, if you want: in a European region of AWS, Azure or Google Cloud, for example in Paris.
+We access it remotely from Tunis, with controlled, logged access. For personal data, the GDPR treats that access as a transfer outside the EU, to be covered by contract.
+
+**Do you work with companies abroad?**
+Yes. We work from Tunis with companies in Europe, the Gulf, Asia and Africa. KOYOTEC’s clients include companies in France, Germany and Canada. Tunis is on Paris time in winter and one hour behind in summer.
+
+## Mobile app development company: iOS and Android
+URL: https://www.koyotec.digital/engineering/en/mobile-app-development/
+
+We design and build the app your customers or teams open on their phones, with the API, database and back office behind it, for companies anywhere in the world.
+
+Reply within 24 business hours · free 30-minute call · proposal within 48 business hours
+
+### What your app development covers.
+
+- Flows and mockups: Screens and user flows, approved by you before any code.
+- iOS and Android: An app for iPhone and for Android phones.
+- API and data: User accounts, the database and integrations with your systems.
+- Back office: A web interface to manage content, users and requests.
+- Store publication: App Store and Google Play listings, developer accounts in your name, submission for review.
+- Maintenance: Fixes, updates for new iOS and Android versions and improvements, as monthly support if you want.
+
+### When an app beats a website.
+
+Your customers come back often, your teams work in the field, you need the camera, location or an offline mode, or you need to reach people at the right moment.
+
+Otherwise a fast, mobile-friendly website is often enough, and costs less. We’ll tell you on the first call.
+
+### Website or mobile app?
+
+Both open on a phone, but they don’t do the same job.
+
+- Installation
+  - Mobile-friendly website: None: a link is enough.
+  - Mobile app: From the App Store or Google Play.
+- Being found
+  - Mobile-friendly website: On Google, page by page.
+  - Mobile app: Through its store listing and your marketing.
+- Notifications
+  - Mobile-friendly website: Possible; on iPhone the site must first be added to the Home Screen.
+  - Mobile app: Native, with the user’s permission.
+- Offline and phone features
+  - Mobile-friendly website: Possible, but limited.
+  - Mobile app: Offline mode, camera, location, Bluetooth.
+- Choose it when
+  - Mobile-friendly website: You need to present, sell or take requests.
+  - Mobile app: Use is frequent, in the field, or depends on the phone.
+
+Both can share the same database and back office.
+
+### Screens approved before the code.
+
+You know what the app will do, and for how much, before you commit.
+
+1. First call: 30 minutes, free, to understand who will use the app and why. Reply within 24 business hours.
+2. Scope and fixed price: We write down the screens and features of the first version, the timeline and the deliverables. Proposal within 48 business hours.
+3. Mockups, testing and release: You approve the mockups and try test builds on your own phone, then we prepare the store release.
+
+### Your questions about mobile app development
+
+**How much does it cost to build a mobile app?**
+It depends on the screens, the features (payment, maps, offline mode) and the server to build. After a free 30-minute call, you receive a written scope and a fixed price.
+
+**Should we build for iOS, Android or both?**
+Both in most cases, because your users don’t all carry the same phone. If yours all use the same system, one version may be enough: we settle that on the first call.
+
+**Which technology do you use?**
+We choose it to fit the app and explain it in the proposal, with what that choice means for maintenance.
+
+**Do we need Apple and Google developer accounts?**
+Yes, to publish: the Apple Developer Program costs USD 99 a year and a Google Play account USD 25, once.
+For an account in your company’s name, both ask for a D-U-N-S number, free in most countries. Getting one can take a few weeks, so request it early.
+
+**Can you turn our website into an app?**
+Rarely as it is: Apple asks for apps that go beyond a repackaged website (App Review Guideline 4.2). If your need fits in a website, a good mobile site is enough.
+
+**Do we get the source code?**
+Yes. The source code, access and documentation are handed over to you.
+
+**What happens after the release?**
+iOS and Android change every year, so an app has to be kept up to date. We can maintain it with monthly support.
 
 ## Free AWS certification in 2026: the official programs that give you a voucher
 URL: https://www.koyotec.digital/en/blog/free-aws-certification-voucher
