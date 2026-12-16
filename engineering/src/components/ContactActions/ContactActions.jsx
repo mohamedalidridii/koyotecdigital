@@ -55,14 +55,11 @@ function validate(name, value, e) {
     if (!v) return e.emailRequired;
     if (!EMAIL_RE.test(v)) return e.emailInvalid;
   }
-  if (name === "message") {
-    // no minimum length: the topic is often pre-selected (?need=), so "audit please" is a valid request
-    if (!v) return e.messageRequired;
-  }
   return "";
 }
 
-const REQUIRED = ["name", "email", "message"];
+// the message is optional: a name and an e-mail are enough to write back
+const REQUIRED = ["name", "email"];
 
 // ?need=… on links to this page pre-selects the topic (index into contactForm.needs, same order in fr/en).
 // devops-audit = the free DevOps & cloud audit (the offer); audit = the cloud cost audit (cost pages);
@@ -134,8 +131,8 @@ export default function ContactActions() {
     const report = () => {
       if (!started.current || finished.current) return;
       finished.current = true;
-      const filled = ["name", "email", "message"].filter((n) => String(valuesRef.current[n] || "").trim()).length;
-      track("eng-form-abandon", { field: lastField.current || "none", filled: `${filled}/3`, lang: langRef.current });
+      const filled = REQUIRED.filter((n) => String(valuesRef.current[n] || "").trim()).length;
+      track("eng-form-abandon", { field: lastField.current || "none", filled: `${filled}/${REQUIRED.length}`, lang: langRef.current });
       writeDraft(null);
     };
     window.addEventListener("pagehide", report);
@@ -199,7 +196,8 @@ export default function ContactActions() {
     const body = {
       name: values.name.trim(),
       email: values.email.trim(),
-      message: `${values.message.trim()}\n\n${c.mailCompany}: ${company || "-"}\n${c.mailNeed}: ${need || "-"}\n(Koyotec Engineering)`,
+      // never empty: the API refuses an empty message
+      message: `${values.message.trim() || c.mailNoMessage}\n\n${c.mailCompany}: ${company || "-"}\n${c.mailNeed}: ${need || "-"}\n(Koyotec Engineering)`,
       type: [`Engineering: ${need || "-"}`],
       lang,
       website: String(f.get("website") || ""), // honeypot
@@ -229,9 +227,12 @@ export default function ContactActions() {
 
   const badLabels = REQUIRED.filter((n) => errors[n]).map((n) => c[n]);
 
+  // no tick on an empty field: the optional message can be touched and left blank
+  const okOf = (n) => touched[n] && !errors[n] && values[n].trim() !== "";
+
   const field = (n) => {
     const err = errorOf(n);
-    const ok = touched[n] && !errors[n];
+    const ok = okOf(n);
     return {
       name: n,
       value: values[n],
@@ -245,7 +246,7 @@ export default function ContactActions() {
 
   const hint = (n) => {
     const err = errorOf(n);
-    const ok = touched[n] && !errors[n];
+    const ok = okOf(n);
     return (
       <span id={`${n}-hint`} className={err ? styles.hintError : styles.hintOk} aria-live="polite">
         {err || (ok ? c.errors.ok : "")}
@@ -302,7 +303,7 @@ export default function ContactActions() {
                 </select>
               </label>
               <label className={`${styles.field} ${styles.full}`}>
-                <span>{c.message} *</span>
+                <span>{c.message}</span>
                 <textarea rows={5} maxLength={5000} placeholder={c.messagePlaceholder} {...field("message")} />
                 {hint("message")}
               </label>
